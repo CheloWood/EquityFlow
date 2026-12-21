@@ -1,0 +1,29 @@
+{
+  "AN201704260533856140_91_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM 摘要完整覆盖了所有标准三元组的实体与关系，未遗漏；持股比例与方向均与标准一致，无数值偏差或方向错误；层级关系从股东到子公司再到下级实体的拓扑结构清晰、无错配或嫁接，整体表现完备且准确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 摘要完整覆盖了所有标准三元组的实体与关系，未遗漏；持股比例与方向均与标准一致，无数值偏差或方向错误；层级关系从股东到子公司再到下级实体的拓扑结构清晰、无错配或嫁接，整体表现完备且准确。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201901131284463222_78_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有标准三元组，所有持股比例与方向均与标准一致，层级与控股拓扑关系清晰且无错配或颠倒，未发现遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有标准三元组，所有持股比例与方向均与标准一致，层级与控股拓扑关系清晰且无错配或颠倒，未发现遗漏或错误。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201702210355872433_74_1": {
+    "coverage_score": 100,
+    "accuracy_score": 97,
+    "topology_score": 100,
+    "overall_score": 99.00999999999999,
+    "reasoning_summary": "摘要完整覆盖了所有标准三元组的实体与关系，未见遗漏；方向关系均正确，持股比例数值基本准确，仅将“陈雅卿”写作“陈雁卿”存在姓名差异，视为轻微错误，对比例准确性影响极小；整体层级从股东→集团→子公司→孙公司结构清晰无错配，拓扑逻辑正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 97,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有标准三元组的实体与关系，未见遗漏；方向关系均正确，持股比例数值基本准确，仅将“陈雅卿”写作“陈雁卿”存在姓名差异，视为轻微错误，对比例准确性影响极小；整体层级从股东→集团→子公司→孙公司结构清晰无错配，拓扑逻辑正确。\",\n  \"hallucination_detected\": false\n}"
+  }
+}

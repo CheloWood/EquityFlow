@@ -1,0 +1,72 @@
+nohup: ignoring input
+/data/wufanghao/AAAI_2025/benchmark/spatial_bias/test.py:26: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  acc = df.groupby("bin")["correct"].mean()
+/data/wufanghao/AAAI_2025/benchmark/spatial_bias/test.py:27: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  cnt = df.groupby("bin")["correct"].count()
+/data/wufanghao/AAAI_2025/benchmark/spatial_bias/test.py:26: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  acc = df.groupby("bin")["correct"].mean()
+/data/wufanghao/AAAI_2025/benchmark/spatial_bias/test.py:27: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  cnt = df.groupby("bin")["correct"].count()
+/data/wufanghao/AAAI_2025/benchmark/spatial_bias/test.py:26: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  acc = df.groupby("bin")["correct"].mean()
+/data/wufanghao/AAAI_2025/benchmark/spatial_bias/test.py:27: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  cnt = df.groupby("bin")["correct"].count()
+Total samples: 2807
+                     image_id  image_size_x  ...    d_x    d_y
+0  AN202204221560874899_112_1          1824  ...    0.5  192.0
+1  AN202204221560874899_112_1          1824  ...    1.0  189.0
+2  AN202204221560874899_112_1          1824  ...  207.5  190.0
+3  AN202204221560874899_112_1          1824  ...    4.0  378.5
+4  AN202204221560874899_112_1          1824  ...  205.5  189.0
+
+[5 rows x 9 columns]
+Accuracy by Euclidean Distance Bin:
+                     accuracy  count
+bin                                 
+(94.148, 224.527]    0.482955    352
+(224.527, 295.544]   0.472934    351
+(295.544, 364.111]   0.405714    350
+(364.111, 438.201]   0.470085    351
+(438.201, 539.876]   0.422857    350
+(539.876, 652.08]    0.435897    351
+(652.08, 798.885]    0.358974    351
+(798.885, 1634.334]  0.273504    351
+<class 'pandas.core.series.Series'>
+0       1824
+1       1824
+2       1824
+3       1824
+4       1824
+        ... 
+2802    1661
+2803    1661
+2804    1661
+2805    1661
+2806    1661
+Name: image_size_x, Length: 2807, dtype: int64
+Point-Biserial Correlation Results:
+Euclidean: r=-0.1100, p=5.1649e-09
+Horizontal(dx): r=-0.0232, p=2.1854e-01
+Vertical(dy): r=-0.2036, p=1.1819e-27
+Optimization terminated successfully.
+         Current function value: 0.663194
+         Iterations 5
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                correct   No. Observations:                 2807
+Model:                          Logit   Df Residuals:                     2804
+Method:                           MLE   Df Model:                            2
+Date:                Fri, 16 Jan 2026   Pseudo R-squ.:                 0.02293
+Time:                        11:11:35   Log-Likelihood:                -1861.6
+converged:                       True   LL-Null:                       -1905.3
+Covariance Type:            nonrobust   LLR p-value:                 1.057e-19
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.4485      0.097      4.604      0.000       0.258       0.640
+d_x           -0.0003      0.000     -2.362      0.018      -0.001   -5.56e-05
+d_y           -0.0023      0.000     -8.288      0.000      -0.003      -0.002
+==============================================================================
+Saved: /data/wufanghao/AAAI_2025/benchmark/spatial_bias/figures/acc_vs_euclidean_distance.png
+Saved: /data/wufanghao/AAAI_2025/benchmark/spatial_bias/figures/horizontal_vs_vertical_bias.png
+Saved: /data/wufanghao/AAAI_2025/benchmark/spatial_bias/figures/correctness_dx_dy_scatter.png

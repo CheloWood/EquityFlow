@@ -1,0 +1,479 @@
+{
+  "AN201901131284463222_78_1_reproduced2": {
+    "coverage_score": 50,
+    "accuracy_score": 60,
+    "topology_score": 20,
+    "overall_score": 43.099999999999994,
+    "reasoning_summary": "摘要覆盖不完整，缺少多个实体和关系；持股比例存在错误且偏差较大；层级结构描述混乱，多个关系错配。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 50,\n  \"accuracy_score\": 60,\n  \"topology_score\": 20,\n  \"reasoning_summary\": \"摘要覆盖不完整，缺少多个实体和关系；持股比例存在错误且偏差较大；层级结构描述混乱，多个关系错配。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201702210355872433_74_1": {
+    "coverage_score": 35,
+    "accuracy_score": 40,
+    "topology_score": 20,
+    "overall_score": 31.55,
+    "reasoning_summary": "摘要中遗漏了大量实体和关系，并且在持股比例、控制方向以及层级结构方面存在显著错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 35,\n  \"accuracy_score\": 40,\n  \"topology_score\": 20,\n  \"reasoning_summary\": \"摘要中遗漏了大量实体和关系，并且在持股比例、控制方向以及层级结构方面存在显著错误。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201612260219288060_101_1": {
+    "coverage_score": 60,
+    "accuracy_score": 50,
+    "topology_score": 70,
+    "overall_score": 60.099999999999994,
+    "reasoning_summary": "摘要中存在多个实体和关系遗漏，持股比例及方向出现多次错误，层级结构描述不清晰。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 50,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要中存在多个实体和关系遗漏，持股比例及方向出现多次错误，层级结构描述不清晰。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201903191307421891_92_1": {
+    "coverage_score": 60,
+    "accuracy_score": 50,
+    "topology_score": 60,
+    "overall_score": 56.7,
+    "reasoning_summary": "摘要中存在多个实体和关系的遗漏，且持股比例数值有多处错误，层级结构也未能完整反映股权关系。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 50,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要中存在多个实体和关系的遗漏，且持股比例数值有多处错误，层级结构也未能完整反映股权关系。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201803191106486042_88_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了一些关键关系。持股比例和控制方向基本准确，但存在一些细节上的错误。层级结构总体上保持了正确的顺序，但在某些地方出现了混淆。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了一些关键关系。持股比例和控制方向基本准确，但存在一些细节上的错误。层级结构总体上保持了正确的顺序，但在某些地方出现了混淆。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202411091640803605_78_1": {
+    "coverage_score": 60,
+    "accuracy_score": 70,
+    "topology_score": 80,
+    "overall_score": 70.10000000000001,
+    "reasoning_summary": "摘要中遗漏了多个实体和关系，持股比例存在多个错误且部分控制方向不准确，层级结构总体上保持了大部分正确性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 70,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要中遗漏了多个实体和关系，持股比例存在多个错误且部分控制方向不准确，层级结构总体上保持了大部分正确性。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201801021072728925_135_1_reproduced2": {
+    "coverage_score": 50,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 60.099999999999994,
+    "reasoning_summary": "摘要存在多个实体和关系遗漏，且持股比例及方向出现错误，层级结构也有混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 50,\n  \"accuracy_score\": 60,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要存在多个实体和关系遗漏，且持股比例及方向出现错误，层级结构也有混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202501251642553576_181_1_reproduced2": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要与提供的Ground Truth数据在实体、关系及持股比例方面存在重大差异。摘要中涉及的实体和持股比例与Ground Truth数据不符，且层级结构混乱，无法反映正确的股权结构。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要与提供的Ground Truth数据在实体、关系及持股比例方面存在重大差异。摘要中涉及的实体和持股比例与Ground Truth数据不符，且层级结构混乱，无法反映正确的股权结构。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202403041625379637_140_1_reproduced2": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要与提供的Ground Truth中的实体、关系及持股比例均不匹配，且描述的企业名称与Ground Truth中完全不同，完全未涵盖Ground Truth中的任何信息。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要与提供的Ground Truth中的实体、关系及持股比例均不匹配，且描述的企业名称与Ground Truth中完全不同，完全未涵盖Ground Truth中的任何信息。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202411091640803605_78_1_reproduced2": {
+    "coverage_score": 55,
+    "accuracy_score": 50,
+    "topology_score": 60,
+    "overall_score": 55.05000000000001,
+    "reasoning_summary": "摘要存在多个实体和关系遗漏，比例数值和控制方向也有多处错误，层级顺序部分混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 55,\n  \"accuracy_score\": 50,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要存在多个实体和关系遗漏，比例数值和控制方向也有多处错误，层级顺序部分混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202501251642553576_117_1": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要与Ground Truth中的实体和关系存在重大不符，不仅缺少多个实体和关系，还出现了大量的持股比例错误和控制方向反转，且描述的层级结构混乱，无法反映正确的股权结构。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要与Ground Truth中的实体和关系存在重大不符，不仅缺少多个实体和关系，还出现了大量的持股比例错误和控制方向反转，且描述的层级结构混乱，无法反映正确的股权结构。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202411091640803605_78_1_reproduced1": {
+    "coverage_score": 45,
+    "accuracy_score": 60,
+    "topology_score": 40,
+    "overall_score": 48.25000000000001,
+    "reasoning_summary": "摘要存在多个实体和关系遗漏，持股比例有多处错误且偏差较大，层级结构混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 45,\n  \"accuracy_score\": 60,\n  \"topology_score\": 40,\n  \"reasoning_summary\": \"摘要存在多个实体和关系遗漏，持股比例有多处错误且偏差较大，层级结构混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201705030551860447_137_1": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "生成的摘要存在严重的实体和关系遗漏，持股比例数值错误，且层级结构完全混乱，无任何正确的信息。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"生成的摘要存在严重的实体和关系遗漏，持股比例数值错误，且层级结构完全混乱，无任何正确的信息。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201512220012283123_60_1_reproduced2": {
+    "coverage_score": 55,
+    "accuracy_score": 50,
+    "topology_score": 60,
+    "overall_score": 55.05000000000001,
+    "reasoning_summary": "摘要在覆盖率、准确率和拓扑逻辑上均有较大问题。主要表现为多个实体和关系未被覆盖，持股比例数值有误且存在控制方向错误，层级结构描述不清。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 55,\n  \"accuracy_score\": 50,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要在覆盖率、准确率和拓扑逻辑上均有较大问题。主要表现为多个实体和关系未被覆盖，持股比例数值有误且存在控制方向错误，层级结构描述不清。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202403041625379637_138_1": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要内容与提供的标准实体-关系三元组数据完全不匹配，没有提及任何标准数据中出现的实体和关系，且描述的内容都是错误的持股关系和比例。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要内容与提供的标准实体-关系三元组数据完全不匹配，没有提及任何标准数据中出现的实体和关系，且描述的内容都是错误的持股关系和比例。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201511300011613392_63_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 100,
+    "topology_score": 70,
+    "overall_score": 79.9,
+    "reasoning_summary": "摘要中遗漏了多个实体和关系，尤其是关于道森投资、宝业锻造以及道森阀门的部分持股关系未被提及。持股比例和控制方向均正确，但层级结构和分支组织存在一些混乱。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 100,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要中遗漏了多个实体和关系，尤其是关于道森投资、宝业锻造以及道森阀门的部分持股关系未被提及。持股比例和控制方向均正确，但层级结构和分支组织存在一些混乱。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201803191106486042_88_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 70,
+    "topology_score": 85,
+    "overall_score": 75.10000000000001,
+    "reasoning_summary": "摘要中遗漏了多个股东与上海爱婴室商务服务股份有限公司的关系，且在描述上海亲蓓持有的公司时，将'上海力涌'误写为'上海力浦'，同时遗漏了上海力涌持有爱婴室物流的10%股权的信息。层级结构基本保持正确，但存在一些细节上的错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 70,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要中遗漏了多个股东与上海爱婴室商务服务股份有限公司的关系，且在描述上海亲蓓持有的公司时，将'上海力涌'误写为'上海力浦'，同时遗漏了上海力涌持有爱婴室物流的10%股权的信息。层级结构基本保持正确，但存在一些细节上的错误。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201505010009458158_72_1_reproduced2": {
+    "coverage_score": 55,
+    "accuracy_score": 50,
+    "topology_score": 60,
+    "overall_score": 55.05000000000001,
+    "reasoning_summary": "摘要在覆盖率、准确率和拓扑逻辑方面均有明显不足。遗漏了多个实体和关系，持股比例存在较大误差，并且层级结构描述混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 55,\n  \"accuracy_score\": 50,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要在覆盖率、准确率和拓扑逻辑方面均有明显不足。遗漏了多个实体和关系，持股比例存在较大误差，并且层级结构描述混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201703060388426619_64_2": {
+    "coverage_score": 35,
+    "accuracy_score": 20,
+    "topology_score": 30,
+    "overall_score": 28.35,
+    "reasoning_summary": "摘要中存在多个实体和关系遗漏，持股比例及控制方向存在多处错误，且层级结构混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 35,\n  \"accuracy_score\": 20,\n  \"topology_score\": 30,\n  \"reasoning_summary\": \"摘要中存在多个实体和关系遗漏，持股比例及控制方向存在多处错误，且层级结构混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201708220820696305_84_2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本涵盖了所有的实体和关系，但在一些持股比例上存在轻微的误差。层级结构描述较为清晰，但存在一些持股比例的不精确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本涵盖了所有的实体和关系，但在一些持股比例上存在轻微的误差。层级结构描述较为清晰，但存在一些持股比例的不精确。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201603070013799031_105_1_reproduced2": {
+    "coverage_score": 65,
+    "accuracy_score": 50,
+    "topology_score": 70,
+    "overall_score": 61.75,
+    "reasoning_summary": "摘要在覆盖率上遗漏了多个实体和关系；准确性方面存在多个持股比例错误及方向反转；层级结构描述不完全准确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 65,\n  \"accuracy_score\": 50,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要在覆盖率上遗漏了多个实体和关系；准确性方面存在多个持股比例错误及方向反转；层级结构描述不完全准确。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201707240741082869_81_2": {
+    "coverage_score": 60,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 63.400000000000006,
+    "reasoning_summary": "摘要在覆盖率、准确率和拓扑逻辑上均存在不同程度的问题。主要问题是遗漏了多个实体和关系，并且持股比例数值和控制方向出现错误，层级结构也存在混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 60,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要在覆盖率、准确率和拓扑逻辑上均存在不同程度的问题。主要问题是遗漏了多个实体和关系，并且持股比例数值和控制方向出现错误，层级结构也存在混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201709260913011650_65_2": {
+    "coverage_score": 65,
+    "accuracy_score": 70,
+    "topology_score": 80,
+    "overall_score": 71.75,
+    "reasoning_summary": "摘要在覆盖率上存在较大不足，缺少多个重要关系和实体。准确性方面，出现了持股比例数值错误及方向反转。层级结构描述尚可，但有部分顺序颠倒。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 65,\n  \"accuracy_score\": 70,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要在覆盖率上存在较大不足，缺少多个重要关系和实体。准确性方面，出现了持股比例数值错误及方向反转。层级结构描述尚可，但有部分顺序颠倒。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202411091640803605_90_1_reproduced2": {
+    "coverage_score": 60,
+    "accuracy_score": 50,
+    "topology_score": 70,
+    "overall_score": 60.099999999999994,
+    "reasoning_summary": "摘要中遗漏了多个实体和关系，且持股比例和控制方向存在错误，层级结构描述不准确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 50,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要中遗漏了多个实体和关系，且持股比例和控制方向存在错误，层级结构描述不准确。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201703060388426619_64_2_reproduced1": {
+    "coverage_score": 45,
+    "accuracy_score": 60,
+    "topology_score": 60,
+    "overall_score": 55.05000000000001,
+    "reasoning_summary": "摘要在覆盖率方面存在严重不足，缺少多个实体和关系；准确性上有多处持股比例错误且出现控制方向反转；层级结构描述也存在明显混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 45,\n  \"accuracy_score\": 60,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要在覆盖率方面存在严重不足，缺少多个实体和关系；准确性上有多处持股比例错误且出现控制方向反转；层级结构描述也存在明显混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201511300011613392_63_1": {
+    "coverage_score": 65,
+    "accuracy_score": 70,
+    "topology_score": 80,
+    "overall_score": 71.75,
+    "reasoning_summary": "摘要在覆盖率方面存在较多遗漏，包括多个实体和关系未被提及。持股比例和控制方向基本正确，但存在少量数值偏差。层级结构描述总体上较为清晰，但存在一些顺序上的混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 65,\n  \"accuracy_score\": 70,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要在覆盖率方面存在较多遗漏，包括多个实体和关系未被提及。持股比例和控制方向基本正确，但存在少量数值偏差。层级结构描述总体上较为清晰，但存在一些顺序上的混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201511300011613392_63_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 60,
+    "topology_score": 85,
+    "overall_score": 71.80000000000001,
+    "reasoning_summary": "摘要遗漏了多个实体和关系，包括“道森投资”、“宝业锻造”、“宝业公司”的详细持股信息，且在某些持股比例上存在错误。层级结构描述基本正确，但部分实体和关系的缺失导致整体信息不完整。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 60,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要遗漏了多个实体和关系，包括“道森投资”、“宝业锻造”、“宝业公司”的详细持股信息，且在某些持股比例上存在错误。层级结构描述基本正确，但部分实体和关系的缺失导致整体信息不完整。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201801291083703484_107_2": {
+    "coverage_score": 60,
+    "accuracy_score": 70,
+    "topology_score": 80,
+    "overall_score": 70.10000000000001,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了一些关键实体和关系；持股比例存在一定的误差；层级结构基本正确，但存在一些混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 70,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了一些关键实体和关系；持股比例存在一定的误差；层级结构基本正确，但存在一些混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201901131284463222_78_1": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要与Ground Truth中的实体、关系以及持股比例完全不同，没有覆盖任何Ground Truth中的关键信息，且层级结构和逻辑关系均严重错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要与Ground Truth中的实体、关系以及持股比例完全不同，没有覆盖任何Ground Truth中的关键信息，且层级结构和逻辑关系均严重错误。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201702210355872433_74_1_reproduced1": {
+    "coverage_score": 60,
+    "accuracy_score": 70,
+    "topology_score": 70,
+    "overall_score": 66.7,
+    "reasoning_summary": "摘要中遗漏了多个实体和关系，包括吕艳与圣龙集团、圣达尔投资的关系，以及多个子公司之间的控股关系。持股比例存在一些错误，且描述的层级结构不够清晰。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 70,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要中遗漏了多个实体和关系，包括吕艳与圣龙集团、圣达尔投资的关系，以及多个子公司之间的控股关系。持股比例存在一些错误，且描述的层级结构不够清晰。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201702210355872433_74_1_reproduced2": {
+    "coverage_score": 65,
+    "accuracy_score": 70,
+    "topology_score": 85,
+    "overall_score": 73.45,
+    "reasoning_summary": "摘要在覆盖率上有所不足，缺少多个实体和关系的描述；准确率方面，虽然大部分持股比例正确，但存在一些名称错误及比例偏差；拓扑逻辑上，层级顺序基本正确，但存在少量混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 65,\n  \"accuracy_score\": 70,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要在覆盖率上有所不足，缺少多个实体和关系的描述；准确率方面，虽然大部分持股比例正确，但存在一些名称错误及比例偏差；拓扑逻辑上，层级顺序基本正确，但存在少量混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202204221560874899_112_1_reproduced1": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要与提供的标准实体-关系三元组几乎完全不同。摘要中提到的实体和关系与给定的Ground Truth没有任何交集，且包含了大量不存在的实体和关系。因此，在覆盖率、准确率和拓扑逻辑方面均得0分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要与提供的标准实体-关系三元组几乎完全不同。摘要中提到的实体和关系与给定的Ground Truth没有任何交集，且包含了大量不存在的实体和关系。因此，在覆盖率、准确率和拓扑逻辑方面均得0分。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201505010009458158_72_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 80.1,
+    "reasoning_summary": "摘要在覆盖率上有所欠缺，缺少了一些关键的持股关系和实体，但在持股比例的准确性方面表现良好。层级结构和分支组织较为清晰，只是存在一些顺序上的小问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要在覆盖率上有所欠缺，缺少了一些关键的持股关系和实体，但在持股比例的准确性方面表现良好。层级结构和分支组织较为清晰，只是存在一些顺序上的小问题。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201710290990138940_78_1": {
+    "coverage_score": 55,
+    "accuracy_score": 50,
+    "topology_score": 60,
+    "overall_score": 55.05000000000001,
+    "reasoning_summary": "摘要中存在多个实体和关系的遗漏，如江苏博特与发行人之间的关系等；持股比例信息不准确，如缪昌文等人持有建科院的股权比例错误；层级结构描述混乱，如发行人与各子公司的关系描述不完整。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 55,\n  \"accuracy_score\": 50,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要中存在多个实体和关系的遗漏，如江苏博特与发行人之间的关系等；持股比例信息不准确，如缪昌文等人持有建科院的股权比例错误；层级结构描述混乱，如发行人与各子公司的关系描述不完整。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201703210425317796_141_2_reproduced2": {
+    "coverage_score": 20,
+    "accuracy_score": 40,
+    "topology_score": 30,
+    "overall_score": 30.0,
+    "reasoning_summary": "摘要覆盖严重不足，仅涵盖了部分实体和关系，且存在多个持股比例和控制方向错误。层级结构描述混乱，无法形成正确的股权层级。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 20,\n  \"accuracy_score\": 40,\n  \"topology_score\": 30,\n  \"reasoning_summary\": \"摘要覆盖严重不足，仅涵盖了部分实体和关系，且存在多个持股比例和控制方向错误。层级结构描述混乱，无法形成正确的股权层级。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201711010997649466_74_2_reproduced1": {
+    "coverage_score": 65,
+    "accuracy_score": 70,
+    "topology_score": 70,
+    "overall_score": 68.35,
+    "reasoning_summary": "摘要存在多个实体名称拼写错误，遗漏了多个实体和关系，并且持股比例数值不准确。层级结构描述混乱，有多处关系错配。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 65,\n  \"accuracy_score\": 70,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要存在多个实体名称拼写错误，遗漏了多个实体和关系，并且持股比例数值不准确。层级结构描述混乱，有多处关系错配。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202411091640803605_90_1": {
+    "coverage_score": 50,
+    "accuracy_score": 50,
+    "topology_score": 60,
+    "overall_score": 53.400000000000006,
+    "reasoning_summary": "摘要在覆盖率、准确率和拓扑逻辑上均有显著问题。主要遗漏多个实体和关系，持股比例及控制方向存在错误，层级顺序混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 50,\n  \"accuracy_score\": 50,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要在覆盖率、准确率和拓扑逻辑上均有显著问题。主要遗漏多个实体和关系，持股比例及控制方向存在错误，层级顺序混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202204221560874899_112_1_reproduced2": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要与提供的Ground Truth数据完全不同。摘要中提到的实体和关系均未在Ground Truth中出现，且其描述的持股比例、控制方向以及层级结构均不符合实际情况。因此，在所有评分维度上都得分为0。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要与提供的Ground Truth数据完全不同。摘要中提到的实体和关系均未在Ground Truth中出现，且其描述的持股比例、控制方向以及层级结构均不符合实际情况。因此，在所有评分维度上都得分为0。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202501251642553576_189_1": {
+    "coverage_score": 20,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 6.6000000000000005,
+    "reasoning_summary": "摘要存在严重的实体遗漏、比例数值错误及控制方向反转问题。此外，层级结构混乱且关系错配现象严重。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 20,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"摘要存在严重的实体遗漏、比例数值错误及控制方向反转问题。此外，层级结构混乱且关系错配现象严重。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201612260219288060_101_1_reproduced1": {
+    "coverage_score": 50,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 60.099999999999994,
+    "reasoning_summary": "摘要中遗漏了多个实体和关系，包括均瑞投资、安泰控股等实体及其关联关系，且存在多个持股比例错误及公司名称混淆的问题，如“均瑶投资”、“安赛控股”、“天龙股份”的子公司名称不准确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 50,\n  \"accuracy_score\": 60,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要中遗漏了多个实体和关系，包括均瑞投资、安泰控股等实体及其关联关系，且存在多个持股比例错误及公司名称混淆的问题，如“均瑶投资”、“安赛控股”、“天龙股份”的子公司名称不准确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201703220428974523_77_2": {
+    "coverage_score": 40,
+    "accuracy_score": 50,
+    "topology_score": 0,
+    "overall_score": 29.700000000000003,
+    "reasoning_summary": "摘要严重偏离了Ground Truth的内容，不仅遗漏了大量实体和关系，而且在持股比例上有多处错误。层级结构混乱，完全无法反映正确的股权结构。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 40,\n  \"accuracy_score\": 50,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"摘要严重偏离了Ground Truth的内容，不仅遗漏了大量实体和关系，而且在持股比例上有多处错误。层级结构混乱，完全无法反映正确的股权结构。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201512220012283123_60_1": {
+    "coverage_score": 65,
+    "accuracy_score": 70,
+    "topology_score": 60,
+    "overall_score": 64.95,
+    "reasoning_summary": "摘要存在多个实体和关系的遗漏，持股比例的准确性较差，且层级结构和分支组织的描述不准确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 65,\n  \"accuracy_score\": 70,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要存在多个实体和关系的遗漏，持股比例的准确性较差，且层级结构和分支组织的描述不准确。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201612260219288060_101_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 70,
+    "topology_score": 80,
+    "overall_score": 73.4,
+    "reasoning_summary": "摘要中遗漏了多个实体和关系，例如'均瑞投资'与'天龙股份'之间的关系被误写为'均瑶投资'，且'喻雅华'被误写为'喻耀华'，'安泰控股'被误写为'安吉控股'等。此外，持股比例存在错误，如'东莞天龙'的比例被误写为73%，而实际应为75%。层级结构基本正确，但存在一定的混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 70,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要中遗漏了多个实体和关系，例如'均瑞投资'与'天龙股份'之间的关系被误写为'均瑶投资'，且'喻雅华'被误写为'喻耀华'，'安泰控股'被误写为'安吉控股'等。此外，持股比例存在错误，如'东莞天龙'的比例被误写为73%，而实际应为75%。层级结构基本正确，但存在一定的混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201903191307421891_92_1_reproduced1": {
+    "coverage_score": 30,
+    "accuracy_score": 50,
+    "topology_score": 30,
+    "overall_score": 36.6,
+    "reasoning_summary": "摘要在覆盖率、准确率和拓扑逻辑方面均有较大问题。实体和关系覆盖不全，存在多个遗漏；持股比例和控制方向有误；层级结构混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 30,\n  \"accuracy_score\": 50,\n  \"topology_score\": 30,\n  \"reasoning_summary\": \"摘要在覆盖率、准确率和拓扑逻辑方面均有较大问题。实体和关系覆盖不全，存在多个遗漏；持股比例和控制方向有误；层级结构混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201903191307421891_92_1_reproduced2": {
+    "coverage_score": 55,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 61.75,
+    "reasoning_summary": "摘要遗漏了多个实体及其关系，且存在多个持股比例错误和层级顺序混乱的情况。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 55,\n  \"accuracy_score\": 60,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要遗漏了多个实体及其关系，且存在多个持股比例错误和层级顺序混乱的情况。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202411091640803605_90_1_reproduced1": {
+    "coverage_score": 50,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 60.099999999999994,
+    "reasoning_summary": "摘要遗漏了多个实体和关系，且持股比例存在较大偏差，层级顺序部分混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 50,\n  \"accuracy_score\": 60,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要遗漏了多个实体和关系，且持股比例存在较大偏差，层级顺序部分混乱。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201803191106486042_88_1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 76.7,
+    "reasoning_summary": "摘要在覆盖率上有所不足，遗漏了一些实体和关系。准确率方面大部分持股比例正确，但在一些实体名称上存在拼写错误。拓扑逻辑基本正确，但有些子公司的持股关系描述不准确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要在覆盖率上有所不足，遗漏了一些实体和关系。准确率方面大部分持股比例正确，但在一些实体名称上存在拼写错误。拓扑逻辑基本正确，但有些子公司的持股关系描述不准确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201711010997649466_74_2": {
+    "coverage_score": 65,
+    "accuracy_score": 70,
+    "topology_score": 80,
+    "overall_score": 71.75,
+    "reasoning_summary": "摘要在覆盖率上存在多个实体和关系的遗漏，准确率方面存在持股比例数值错误，拓扑逻辑方面存在少量层级顺序颠倒。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 65,\n  \"accuracy_score\": 70,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要在覆盖率上存在多个实体和关系的遗漏，准确率方面存在持股比例数值错误，拓扑逻辑方面存在少量层级顺序颠倒。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN202307141592294353_77_1": {
+    "coverage_score": 50,
+    "accuracy_score": 60,
+    "topology_score": 40,
+    "overall_score": 49.9,
+    "reasoning_summary": "摘要存在多个实体名称错误、持股比例不准确以及控制方向错误的问题，且遗漏了部分实体和关系。层级结构描述混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 50,\n  \"accuracy_score\": 60,\n  \"topology_score\": 40,\n  \"reasoning_summary\": \"摘要存在多个实体名称错误、持股比例不准确以及控制方向错误的问题，且遗漏了部分实体和关系。层级结构描述混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201711010997649466_74_2_reproduced2": {
+    "coverage_score": 30,
+    "accuracy_score": 60,
+    "topology_score": 50,
+    "overall_score": 46.7,
+    "reasoning_summary": "摘要中存在多个实体和关系的遗漏，持股比例有较大偏差，并且层级结构混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 30,\n  \"accuracy_score\": 60,\n  \"topology_score\": 50,\n  \"reasoning_summary\": \"摘要中存在多个实体和关系的遗漏，持股比例有较大偏差，并且层级结构混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201610270031678793_96_1_reproduced1": {
+    "coverage_score": 0,
+    "accuracy_score": 0,
+    "topology_score": 0,
+    "overall_score": 0.0,
+    "reasoning_summary": "VLM生成的摘要与提供的股权结构图的标准标注数据完全不匹配。生成的摘要描述了一个名为'茂物'的公司体系，而标准数据涉及的是'杭州海兴电力科技股份有限公司'及其子公司和股东的信息。因此，在覆盖率、准确率和拓扑逻辑上均无法得分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 0,\n  \"accuracy_score\": 0,\n  \"topology_score\": 0,\n  \"reasoning_summary\": \"VLM生成的摘要与提供的股权结构图的标准标注数据完全不匹配。生成的摘要描述了一个名为'茂物'的公司体系，而标准数据涉及的是'杭州海兴电力科技股份有限公司'及其子公司和股东的信息。因此，在覆盖率、准确率和拓扑逻辑上均无法得分。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201707300758248985_86_2": {
+    "coverage_score": 60,
+    "accuracy_score": 60,
+    "topology_score": 60,
+    "overall_score": 60.0,
+    "reasoning_summary": "摘要遗漏了多个实体及其关系，并且在持股比例和控制方向上存在错误。层级结构也未能正确反映原股权结构。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 60,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要遗漏了多个实体及其关系，并且在持股比例和控制方向上存在错误。层级结构也未能正确反映原股权结构。\",\n  \"hallucination_detected\": true\n}\n```"
+  },
+  "AN201801021072728925_135_1": {
+    "coverage_score": 70,
+    "accuracy_score": 50,
+    "topology_score": 75,
+    "overall_score": 65.10000000000001,
+    "reasoning_summary": "摘要存在多个实体和关系遗漏，持股比例和控制方向有多处错误，层级结构部分混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 50,\n  \"topology_score\": 75,\n  \"reasoning_summary\": \"摘要存在多个实体和关系遗漏，持股比例和控制方向有多处错误，层级结构部分混乱。\",\n  \"hallucination_detected\": true\n}\n```"
+  }
+}

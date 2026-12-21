@@ -1,0 +1,95 @@
+{
+    "relations": [
+        {
+            "持有人名称": "国务院国有资产监替管理委员会",
+            "被持标的名称": "中国华润总公司( PRC )",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "中国华润总公司( PRC )",
+            "被持标的名称": "华润股份有限公司( PRC )",
+            "持有比例%": 99.996053,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "中国华润总公司( PRC )",
+            "被持标的名称": "华润国际招标有限公司( PRC )",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "华润国际招标有限公司( PRC )",
+            "被持标的名称": "华润股份有限公司( PRC )",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "华润股份有限公司( PRC )",
+            "被持标的名称": "CRC Bluesky Limited (BVI)",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "CRC Bluesky Limited (BVI)",
+            "被持标的名称": "China Resources (Holddings) Company Limited华润(集团)有限公司( HK)",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "China Resources (Holddings) Company Limited华润(集团)有限公司( HK)",
+            "被持标的名称": "CRH (Gas) Limited华润集团(燃气)有限公司(BVI)",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "CRH (Gas) Limited华润集团(燃气)有限公司(BVI)",
+            "被持标的名称": "China Resources Gas Group Limited华润燃气控股有限公司(Bermuda)港交所 1193",
+            "持有比例%": 63.3,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "China Resources Gas Group Limited华润燃气控股有限公司(Bermuda)港交所 1193",
+            "被持标的名称": "China Resources Gas Limited华润燃气有限公司(BVI)",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "China Resources Gas Limited华润燃气有限公司(BVI)",
+            "被持标的名称": "China Resources Gas (China) Investment Limited华润燃气(中国)投资有限公司(HK)",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        }
+    ],
+    "groups": []
+}

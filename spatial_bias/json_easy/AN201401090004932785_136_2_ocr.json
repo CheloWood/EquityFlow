@@ -1,0 +1,40 @@
+{
+  "AN201401090004932785_136_2": [
+    {
+      "name": "Forebright Management Limited",
+      "bbox": [
+        918.0,
+        22.0,
+        1419.0,
+        62.0
+      ]
+    },
+    {
+      "name": "CEL Machinery Investment Limited",
+      "bbox": [
+        496.0,
+        439.0,
+        1079.0,
+        474.0
+      ]
+    },
+    {
+      "name": "SeaBright SOF (I)Foundry Limited",
+      "bbox": [
+        517.0,
+        270.0,
+        1058.0,
+        305.0
+      ]
+    },
+    {
+      "name": "SeaBright China Special Opportunities (I)Limited",
+      "bbox": [
+        36.0,
+        27.0,
+        800.0,
+        59.0
+      ]
+    }
+  ]
+}

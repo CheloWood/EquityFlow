@@ -1,0 +1,221 @@
+{
+  "relations": [
+    {
+      "持有人名称": "张子",
+      "被持标的名称": "Cyril Holdings Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "倪然",
+      "被持标的名称": "Andes Global Holdings Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "薛楠蕾",
+      "被持标的名称": "Schon Holdings Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "邬英",
+      "被持标的名称": "Hermosa Holdings Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "窦彦",
+      "被持标的名称": "Basil Global Holdings Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "正德投资各合伙人",
+      "被持标的名称": "Reginald Holdings Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "其他16 位自然人股东",
+      "被持标的名称": "Gordes Holdings Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Cyril Holdings Limited",
+      "被持标的名称": "Proya International Corporation",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Andes Global Holdings Limited",
+      "被持标的名称": "Proya International Corporation",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Schon Holdings Limited",
+      "被持标的名称": "Proya International Corporation",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Hermosa Holdings Limited",
+      "被持标的名称": "Proya International Corporation",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Basil Global Holdings Limited",
+      "被持标的名称": "Proya International Corporation",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Reginald Holdings Limited",
+      "被持标的名称": "Proya International Corporation",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Gordes Holdings Limited",
+      "被持标的名称": "Proya International Corporation",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Proya International Corporation",
+      "被持标的名称": "Proya Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Proya Limited",
+      "被持标的名称": "Proya (HK)Limited",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Proya (HK)Limited",
+      "被持标的名称": "珀宇实业",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "Proya (HK)Limited",
+      "被持标的名称": "珀轩投资",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "珀宇实业",
+      "被持标的名称": "珀菜雅有限(2014)",
+      "持有比例%": 55.1137,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "珀轩投资",
+      "被持标的名称": "珀菜雅有限(2014)",
+      "持有比例%": 44.8863,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "珀菜雅有限(2014)",
+      "被持标的名称": "赵翔",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "珀菜雅有限(2014)",
+      "被持标的名称": "珀莱雅贸易",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "珀菜雅有限(2014)",
+      "被持标的名称": "美丽谷",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    },
+    {
+      "持有人名称": "赵翔",
+      "被持标的名称": "韩雅(杭州)",
+      "持有比例%": 100.0,
+      "所属连线说明": null,
+      "所属分组说明": null,
+      "是否GP": null,
+      "是否LP": null
+    }
+  ],
+  "groups": []
+}

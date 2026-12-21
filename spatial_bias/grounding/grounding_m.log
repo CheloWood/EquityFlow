@@ -1,0 +1,708 @@
+nohup: ignoring input
+/data/wufanghao/miniconda/envs/mllms_know/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:715: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[2026/01/11 22:26:19] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='/data/wufanghao/.paddleocr/whl/det/ch/ch_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='/data/wufanghao/.paddleocr/whl/rec/ch/ch_PP-OCRv3_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='/data/wufanghao/miniconda/envs/mllms_know/lib/python3.10/site-packages/paddleocr/ppocr/utils/ppocr_keys_v1.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=True, cls_model_dir='/data/wufanghao/.paddleocr/whl/cls/ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, ocr=True, recovery=False, use_pdf2docx_api=False, lang='ch', det=True, rec=True, type='ocr', ocr_version='PP-OCRv3', structure_version='PP-StructureV2')
+跳过 AN201207040005318957_51_1，该图片不宜
+[2026/01/11 22:26:20] ppocr DEBUG: dt_boxes num : 131, elapse : 0.31775903701782227
+[2026/01/11 22:26:21] ppocr DEBUG: cls num  : 131, elapse : 0.2159719467163086
+[2026/01/11 22:26:22] ppocr DEBUG: rec_res num  : 131, elapse : 1.671264886856079
+[完成] AN201401090004932785_101_2
+跳过 AN201410230007390906_55_2，该图片不宜
+跳过 AN201410230007390906_55_2_reproduced1，该图片不宜
+跳过 AN201410230007390906_55_2_reproduced2，该图片不宜
+[2026/01/11 22:26:23] ppocr DEBUG: dt_boxes num : 24, elapse : 0.13873028755187988
+[2026/01/11 22:26:23] ppocr DEBUG: cls num  : 24, elapse : 0.03521871566772461
+[2026/01/11 22:26:23] ppocr DEBUG: rec_res num  : 24, elapse : 0.4856226444244385
+[完成] AN201410240007406567_62_2
+[2026/01/11 22:26:23] ppocr DEBUG: dt_boxes num : 24, elapse : 0.09394192695617676
+[2026/01/11 22:26:23] ppocr DEBUG: cls num  : 24, elapse : 0.035375118255615234
+[2026/01/11 22:26:24] ppocr DEBUG: rec_res num  : 24, elapse : 0.4078371524810791
+[完成] AN201410240007406567_62_2_reproduced1
+[2026/01/11 22:26:24] ppocr DEBUG: dt_boxes num : 24, elapse : 0.09969496726989746
+[2026/01/11 22:26:24] ppocr DEBUG: cls num  : 24, elapse : 0.03411102294921875
+[2026/01/11 22:26:24] ppocr DEBUG: rec_res num  : 24, elapse : 0.4020228385925293
+[完成] AN201410240007406567_62_2_reproduced2
+跳过 AN201501130008118166_93_1，该图片不宜
+[2026/01/11 22:26:25] ppocr DEBUG: dt_boxes num : 32, elapse : 0.2695040702819824
+[2026/01/11 22:26:25] ppocr DEBUG: cls num  : 32, elapse : 0.06243467330932617
+[2026/01/11 22:26:25] ppocr DEBUG: rec_res num  : 32, elapse : 0.4388606548309326
+[完成] AN201502100008339410_67_1
+[2026/01/11 22:26:26] ppocr DEBUG: dt_boxes num : 32, elapse : 0.18025684356689453
+[2026/01/11 22:26:26] ppocr DEBUG: cls num  : 32, elapse : 0.049500465393066406
+[2026/01/11 22:26:26] ppocr DEBUG: rec_res num  : 32, elapse : 0.3933854103088379
+[完成] AN201502100008339410_67_1_reproduced1
+[2026/01/11 22:26:26] ppocr DEBUG: dt_boxes num : 32, elapse : 0.1797652244567871
+[2026/01/11 22:26:26] ppocr DEBUG: cls num  : 32, elapse : 0.05342507362365723
+[2026/01/11 22:26:27] ppocr DEBUG: rec_res num  : 32, elapse : 0.3940460681915283
+[完成] AN201502100008339410_67_1_reproduced2
+[2026/01/11 22:26:27] ppocr DEBUG: dt_boxes num : 43, elapse : 0.2030951976776123
+[2026/01/11 22:26:27] ppocr DEBUG: cls num  : 43, elapse : 0.08074212074279785
+[2026/01/11 22:26:28] ppocr DEBUG: rec_res num  : 43, elapse : 0.6859450340270996
+[完成] AN201503100008697085_71_1
+跳过 AN201503110008719929_67_2，该图片不宜
+[2026/01/11 22:26:28] ppocr DEBUG: dt_boxes num : 26, elapse : 0.14418339729309082
+[2026/01/11 22:26:28] ppocr DEBUG: cls num  : 26, elapse : 0.044029951095581055
+[2026/01/11 22:26:28] ppocr DEBUG: rec_res num  : 26, elapse : 0.39431166648864746
+[完成] AN201504120009168083_94_1
+[2026/01/11 22:26:29] ppocr DEBUG: dt_boxes num : 26, elapse : 0.11015033721923828
+[2026/01/11 22:26:29] ppocr DEBUG: cls num  : 26, elapse : 0.04435610771179199
+[2026/01/11 22:26:29] ppocr DEBUG: rec_res num  : 26, elapse : 0.3463864326477051
+[完成] AN201504120009168083_94_1_reproduced1
+[2026/01/11 22:26:29] ppocr DEBUG: dt_boxes num : 26, elapse : 0.10893011093139648
+[2026/01/11 22:26:29] ppocr DEBUG: cls num  : 26, elapse : 0.03901338577270508
+[2026/01/11 22:26:30] ppocr DEBUG: rec_res num  : 26, elapse : 0.3465311527252197
+[完成] AN201504120009168083_94_1_reproduced2
+[2026/01/11 22:26:30] ppocr DEBUG: dt_boxes num : 38, elapse : 0.19554758071899414
+[2026/01/11 22:26:30] ppocr DEBUG: cls num  : 38, elapse : 0.056914567947387695
+[2026/01/11 22:26:31] ppocr DEBUG: rec_res num  : 38, elapse : 0.6125607490539551
+[完成] AN201505170009648501_100_2
+[2026/01/11 22:26:31] ppocr DEBUG: dt_boxes num : 38, elapse : 0.16249442100524902
+[2026/01/11 22:26:31] ppocr DEBUG: cls num  : 38, elapse : 0.05385851860046387
+[2026/01/11 22:26:31] ppocr DEBUG: rec_res num  : 38, elapse : 0.5700817108154297
+[完成] AN201505170009648501_100_2_reproduced1
+[2026/01/11 22:26:32] ppocr DEBUG: dt_boxes num : 38, elapse : 0.16376566886901855
+[2026/01/11 22:26:32] ppocr DEBUG: cls num  : 38, elapse : 0.06125807762145996
+[2026/01/11 22:26:32] ppocr DEBUG: rec_res num  : 38, elapse : 0.5627219676971436
+[完成] AN201505170009648501_100_2_reproduced2
+[2026/01/11 22:26:33] ppocr DEBUG: dt_boxes num : 50, elapse : 0.18713974952697754
+[2026/01/11 22:26:33] ppocr DEBUG: cls num  : 50, elapse : 0.07499408721923828
+[2026/01/11 22:26:33] ppocr DEBUG: rec_res num  : 50, elapse : 0.7567367553710938
+[完成] AN201506180009956631_72_1
+跳过 AN201506180009956631_72_1_reproduced1，该图片不宜
+[2026/01/11 22:26:34] ppocr DEBUG: dt_boxes num : 48, elapse : 0.15268778800964355
+[2026/01/11 22:26:34] ppocr DEBUG: cls num  : 48, elapse : 0.0649409294128418
+[2026/01/11 22:26:34] ppocr DEBUG: rec_res num  : 48, elapse : 0.7075893878936768
+[完成] AN201506180009956631_72_1_reproduced2
+[2026/01/11 22:26:35] ppocr DEBUG: dt_boxes num : 27, elapse : 0.19090890884399414
+[2026/01/11 22:26:35] ppocr DEBUG: cls num  : 27, elapse : 0.08258748054504395
+[2026/01/11 22:26:35] ppocr DEBUG: rec_res num  : 27, elapse : 0.3596944808959961
+[完成] AN201511300011613392_64_1
+[2026/01/11 22:26:35] ppocr DEBUG: dt_boxes num : 27, elapse : 0.1553668975830078
+[2026/01/11 22:26:35] ppocr DEBUG: cls num  : 27, elapse : 0.03949427604675293
+[2026/01/11 22:26:36] ppocr DEBUG: rec_res num  : 27, elapse : 0.33468127250671387
+[完成] AN201511300011613392_64_1_reproduced1
+[2026/01/11 22:26:36] ppocr DEBUG: dt_boxes num : 27, elapse : 0.14594340324401855
+[2026/01/11 22:26:36] ppocr DEBUG: cls num  : 27, elapse : 0.04180622100830078
+[2026/01/11 22:26:36] ppocr DEBUG: rec_res num  : 27, elapse : 0.34260010719299316
+[完成] AN201511300011613392_64_1_reproduced2
+[2026/01/11 22:26:37] ppocr DEBUG: dt_boxes num : 25, elapse : 0.1691904067993164
+[2026/01/11 22:26:37] ppocr DEBUG: cls num  : 25, elapse : 0.059281110763549805
+[2026/01/11 22:26:37] ppocr DEBUG: rec_res num  : 25, elapse : 0.34995412826538086
+[完成] AN201602230013568677_67_1
+[2026/01/11 22:26:37] ppocr DEBUG: dt_boxes num : 31, elapse : 0.15724563598632812
+[2026/01/11 22:26:37] ppocr DEBUG: cls num  : 31, elapse : 0.047197580337524414
+[2026/01/11 22:26:38] ppocr DEBUG: rec_res num  : 31, elapse : 0.3925468921661377
+[完成] AN201603170013925780_46_2
+[2026/01/11 22:26:38] ppocr DEBUG: dt_boxes num : 31, elapse : 0.1553940773010254
+[2026/01/11 22:26:38] ppocr DEBUG: cls num  : 31, elapse : 0.05139422416687012
+[2026/01/11 22:26:38] ppocr DEBUG: rec_res num  : 31, elapse : 0.38616037368774414
+[完成] AN201603170013925780_46_2_reproduced1
+[2026/01/11 22:26:39] ppocr DEBUG: dt_boxes num : 31, elapse : 0.17271184921264648
+[2026/01/11 22:26:39] ppocr DEBUG: cls num  : 31, elapse : 0.05191349983215332
+[2026/01/11 22:26:39] ppocr DEBUG: rec_res num  : 31, elapse : 0.39196133613586426
+[完成] AN201603170013925780_46_2_reproduced2
+跳过 AN201604220014478271_73_1，该图片不宜
+跳过 AN201604220014478271_73_1_reproduced1，该图片不宜
+跳过 AN201604220014478271_73_1_reproduced2，该图片不宜
+跳过 AN201605190014935820_85_1，该图片不宜
+跳过 AN201605190014935820_85_1_reproduced1，该图片不宜
+[2026/01/11 22:26:39] ppocr DEBUG: dt_boxes num : 43, elapse : 0.14935970306396484
+[2026/01/11 22:26:39] ppocr DEBUG: cls num  : 43, elapse : 0.061652421951293945
+[2026/01/11 22:26:40] ppocr DEBUG: rec_res num  : 43, elapse : 0.813474178314209
+[完成] AN201605190014935820_85_1_reproduced2
+[2026/01/11 22:26:41] ppocr DEBUG: dt_boxes num : 31, elapse : 0.288238525390625
+[2026/01/11 22:26:41] ppocr DEBUG: cls num  : 31, elapse : 0.052896738052368164
+[2026/01/11 22:26:41] ppocr DEBUG: rec_res num  : 31, elapse : 0.44776010513305664
+[完成] AN201606140015217338_69_2
+跳过 AN201606140015217338_69_2_reproduced1，该图片不宜
+跳过 AN201606140015217338_69_2_reproduced2，该图片不宜
+[2026/01/11 22:26:41] ppocr DEBUG: dt_boxes num : 38, elapse : 0.19405817985534668
+[2026/01/11 22:26:41] ppocr DEBUG: cls num  : 38, elapse : 0.08310437202453613
+[2026/01/11 22:26:42] ppocr DEBUG: rec_res num  : 38, elapse : 0.7111203670501709
+[完成] AN201609220017713126_54_2
+[2026/01/11 22:26:42] ppocr DEBUG: dt_boxes num : 25, elapse : 0.11963987350463867
+[2026/01/11 22:26:42] ppocr DEBUG: cls num  : 25, elapse : 0.04598045349121094
+[2026/01/11 22:26:43] ppocr DEBUG: rec_res num  : 25, elapse : 0.32107996940612793
+[完成] AN201609260017745386_66_1
+[2026/01/11 22:26:43] ppocr DEBUG: dt_boxes num : 25, elapse : 0.10755610466003418
+[2026/01/11 22:26:43] ppocr DEBUG: cls num  : 25, elapse : 0.041605472564697266
+[2026/01/11 22:26:43] ppocr DEBUG: rec_res num  : 25, elapse : 0.3476247787475586
+[完成] AN201609260017745386_66_1_reproduced1
+[2026/01/11 22:26:43] ppocr DEBUG: dt_boxes num : 25, elapse : 0.1055917739868164
+[2026/01/11 22:26:43] ppocr DEBUG: cls num  : 25, elapse : 0.039365530014038086
+[2026/01/11 22:26:44] ppocr DEBUG: rec_res num  : 25, elapse : 0.31914353370666504
+[完成] AN201609260017745386_66_1_reproduced2
+[2026/01/11 22:26:44] ppocr DEBUG: dt_boxes num : 40, elapse : 0.18448400497436523
+[2026/01/11 22:26:44] ppocr DEBUG: cls num  : 40, elapse : 0.07600617408752441
+[2026/01/11 22:26:45] ppocr DEBUG: rec_res num  : 40, elapse : 0.5908708572387695
+[完成] AN201610130021844268_65_1
+跳过 AN201610130021844268_65_1_reproduced1，该图片不宜
+[2026/01/11 22:26:45] ppocr DEBUG: dt_boxes num : 40, elapse : 0.15602421760559082
+[2026/01/11 22:26:45] ppocr DEBUG: cls num  : 40, elapse : 0.057370901107788086
+[2026/01/11 22:26:46] ppocr DEBUG: rec_res num  : 40, elapse : 0.5731410980224609
+[完成] AN201610130021844268_65_1_reproduced2
+跳过 AN201611070072631022_98_2，该图片不宜
+跳过 AN201611080074835229_74_2，该图片不宜
+跳过 AN201611080074835229_74_2_reproduced1，该图片不宜
+跳过 AN201611080074835229_74_2_reproduced2，该图片不宜
+[2026/01/11 22:26:46] ppocr DEBUG: dt_boxes num : 30, elapse : 0.11542844772338867
+[2026/01/11 22:26:46] ppocr DEBUG: cls num  : 30, elapse : 0.04019451141357422
+[2026/01/11 22:26:46] ppocr DEBUG: rec_res num  : 30, elapse : 0.6645047664642334
+[完成] AN201611220121437031_65_1
+跳过 AN201611220121437031_65_1_reproduced1，该图片不宜
+跳过 AN201611220121437031_65_1_reproduced2，该图片不宜
+[2026/01/11 22:26:47] ppocr DEBUG: dt_boxes num : 38, elapse : 0.19228792190551758
+[2026/01/11 22:26:47] ppocr DEBUG: cls num  : 38, elapse : 0.05864143371582031
+[2026/01/11 22:26:47] ppocr DEBUG: rec_res num  : 38, elapse : 0.5447640419006348
+[完成] AN201612010144646724_69_1
+[2026/01/11 22:26:48] ppocr DEBUG: dt_boxes num : 60, elapse : 0.2279493808746338
+[2026/01/11 22:26:48] ppocr DEBUG: cls num  : 60, elapse : 0.0819392204284668
+[2026/01/11 22:26:49] ppocr DEBUG: rec_res num  : 60, elapse : 0.9055912494659424
+[完成] AN201612080172019834_49_1
+[2026/01/11 22:26:49] ppocr DEBUG: dt_boxes num : 51, elapse : 0.14521050453186035
+[2026/01/11 22:26:49] ppocr DEBUG: cls num  : 51, elapse : 0.0850515365600586
+[2026/01/11 22:26:50] ppocr DEBUG: rec_res num  : 51, elapse : 0.7773184776306152
+[完成] AN201612290221111416_78_1
+[2026/01/11 22:26:50] ppocr DEBUG: dt_boxes num : 25, elapse : 0.10658502578735352
+[2026/01/11 22:26:50] ppocr DEBUG: cls num  : 25, elapse : 0.057512521743774414
+[2026/01/11 22:26:50] ppocr DEBUG: rec_res num  : 25, elapse : 0.3765442371368408
+[完成] AN201701110260306992_54_1
+[2026/01/11 22:26:50] ppocr DEBUG: dt_boxes num : 25, elapse : 0.10134482383728027
+[2026/01/11 22:26:51] ppocr DEBUG: cls num  : 25, elapse : 0.038867950439453125
+[2026/01/11 22:26:51] ppocr DEBUG: rec_res num  : 25, elapse : 0.32531189918518066
+[完成] AN201701110260306992_54_1_reproduced1
+[2026/01/11 22:26:51] ppocr DEBUG: dt_boxes num : 25, elapse : 0.10196590423583984
+[2026/01/11 22:26:51] ppocr DEBUG: cls num  : 25, elapse : 0.038848161697387695
+[2026/01/11 22:26:51] ppocr DEBUG: rec_res num  : 25, elapse : 0.32639193534851074
+[完成] AN201701110260306992_54_1_reproduced2
+跳过 AN201701110260306994_113_1，该图片不宜
+跳过 AN201701110260306994_113_1_reproduced1，该图片不宜
+跳过 AN201701110260306994_113_1_reproduced2，该图片不宜
+[2026/01/11 22:26:52] ppocr DEBUG: dt_boxes num : 33, elapse : 0.14177489280700684
+[2026/01/11 22:26:52] ppocr DEBUG: cls num  : 33, elapse : 0.048477888107299805
+[2026/01/11 22:26:52] ppocr DEBUG: rec_res num  : 33, elapse : 0.4915745258331299
+[完成] AN201701120263455370_58_2
+[2026/01/11 22:26:52] ppocr DEBUG: dt_boxes num : 33, elapse : 0.13998770713806152
+[2026/01/11 22:26:52] ppocr DEBUG: cls num  : 33, elapse : 0.04846835136413574
+[2026/01/11 22:26:53] ppocr DEBUG: rec_res num  : 33, elapse : 0.4671041965484619
+[完成] AN201701120263455370_58_2_reproduced1
+[2026/01/11 22:26:53] ppocr DEBUG: dt_boxes num : 33, elapse : 0.13670682907104492
+[2026/01/11 22:26:53] ppocr DEBUG: cls num  : 33, elapse : 0.046768903732299805
+[2026/01/11 22:26:54] ppocr DEBUG: rec_res num  : 33, elapse : 0.46680545806884766
+[完成] AN201701120263455370_58_2_reproduced2
+[2026/01/11 22:26:54] ppocr DEBUG: dt_boxes num : 36, elapse : 0.19427251815795898
+[2026/01/11 22:26:54] ppocr DEBUG: cls num  : 36, elapse : 0.0550236701965332
+[2026/01/11 22:26:55] ppocr DEBUG: rec_res num  : 36, elapse : 0.6589820384979248
+[完成] AN201701160272431234_71_1
+跳过 AN201701160272431234_71_1_reproduced1，该图片不宜
+跳过 AN201701160272431234_71_1_reproduced2，该图片不宜
+[2026/01/11 22:26:55] ppocr DEBUG: dt_boxes num : 36, elapse : 0.1712350845336914
+[2026/01/11 22:26:55] ppocr DEBUG: cls num  : 36, elapse : 0.04833102226257324
+[2026/01/11 22:26:56] ppocr DEBUG: rec_res num  : 36, elapse : 0.605313777923584
+[完成] AN201701190280291625_64_1
+[2026/01/11 22:26:56] ppocr DEBUG: dt_boxes num : 33, elapse : 0.15969157218933105
+[2026/01/11 22:26:56] ppocr DEBUG: cls num  : 33, elapse : 0.05278348922729492
+[2026/01/11 22:26:56] ppocr DEBUG: rec_res num  : 33, elapse : 0.5357165336608887
+[完成] AN201701190280291625_64_1_reproduced1
+跳过 AN201701190280291625_64_1_reproduced2，该图片不宜
+[2026/01/11 22:26:57] ppocr DEBUG: dt_boxes num : 33, elapse : 0.2475266456604004
+[2026/01/11 22:26:57] ppocr DEBUG: cls num  : 33, elapse : 0.05120134353637695
+[2026/01/11 22:26:57] ppocr DEBUG: rec_res num  : 33, elapse : 0.45993804931640625
+[完成] AN201702050321202933_71_1
+[2026/01/11 22:26:58] ppocr DEBUG: dt_boxes num : 33, elapse : 0.19126129150390625
+[2026/01/11 22:26:58] ppocr DEBUG: cls num  : 33, elapse : 0.048467397689819336
+[2026/01/11 22:26:58] ppocr DEBUG: rec_res num  : 33, elapse : 0.45537233352661133
+[完成] AN201702050321202933_71_1_reproduced1
+[2026/01/11 22:26:58] ppocr DEBUG: dt_boxes num : 34, elapse : 0.19109535217285156
+[2026/01/11 22:26:58] ppocr DEBUG: cls num  : 34, elapse : 0.06531548500061035
+[2026/01/11 22:26:59] ppocr DEBUG: rec_res num  : 34, elapse : 0.5071768760681152
+[完成] AN201702050321202933_71_1_reproduced2
+[2026/01/11 22:26:59] ppocr DEBUG: dt_boxes num : 33, elapse : 0.2103891372680664
+[2026/01/11 22:26:59] ppocr DEBUG: cls num  : 33, elapse : 0.056464433670043945
+[2026/01/11 22:27:00] ppocr DEBUG: rec_res num  : 33, elapse : 0.6592843532562256
+[完成] AN201702060322510641_80_1
+[2026/01/11 22:27:00] ppocr DEBUG: dt_boxes num : 50, elapse : 0.17512845993041992
+[2026/01/11 22:27:00] ppocr DEBUG: cls num  : 50, elapse : 0.08328008651733398
+[2026/01/11 22:27:01] ppocr DEBUG: rec_res num  : 50, elapse : 0.6985397338867188
+[完成] AN201702270368243794_54_1
+[2026/01/11 22:27:01] ppocr DEBUG: dt_boxes num : 50, elapse : 0.1375725269317627
+[2026/01/11 22:27:01] ppocr DEBUG: cls num  : 50, elapse : 0.0710151195526123
+[2026/01/11 22:27:02] ppocr DEBUG: rec_res num  : 50, elapse : 0.6781690120697021
+[完成] AN201702270368243794_54_1_reproduced1
+跳过 AN201702270368243794_54_1_reproduced2，该图片不宜
+[2026/01/11 22:27:02] ppocr DEBUG: dt_boxes num : 17, elapse : 0.14446663856506348
+[2026/01/11 22:27:02] ppocr DEBUG: cls num  : 17, elapse : 0.04273724555969238
+[2026/01/11 22:27:03] ppocr DEBUG: rec_res num  : 17, elapse : 0.23994159698486328
+[完成] AN201703210425317748_67_1
+[2026/01/11 22:27:03] ppocr DEBUG: dt_boxes num : 17, elapse : 0.13373231887817383
+[2026/01/11 22:27:03] ppocr DEBUG: cls num  : 17, elapse : 0.028434038162231445
+[2026/01/11 22:27:03] ppocr DEBUG: rec_res num  : 17, elapse : 0.24097156524658203
+[完成] AN201703210425317748_67_1_reproduced1
+[2026/01/11 22:27:03] ppocr DEBUG: dt_boxes num : 17, elapse : 0.13176417350769043
+[2026/01/11 22:27:03] ppocr DEBUG: cls num  : 17, elapse : 0.030135393142700195
+[2026/01/11 22:27:04] ppocr DEBUG: rec_res num  : 17, elapse : 0.22272419929504395
+[完成] AN201703210425317748_67_1_reproduced2
+[2026/01/11 22:27:04] ppocr DEBUG: dt_boxes num : 35, elapse : 0.19552302360534668
+[2026/01/11 22:27:04] ppocr DEBUG: cls num  : 35, elapse : 0.05465078353881836
+[2026/01/11 22:27:04] ppocr DEBUG: rec_res num  : 35, elapse : 0.6132991313934326
+[完成] AN201703210425317748_70_1
+[2026/01/11 22:27:05] ppocr DEBUG: dt_boxes num : 35, elapse : 0.1631793975830078
+[2026/01/11 22:27:05] ppocr DEBUG: cls num  : 35, elapse : 0.05005478858947754
+[2026/01/11 22:27:05] ppocr DEBUG: rec_res num  : 35, elapse : 0.5711541175842285
+[完成] AN201703210425317748_70_1_reproduced1
+[2026/01/11 22:27:06] ppocr DEBUG: dt_boxes num : 35, elapse : 0.16092705726623535
+[2026/01/11 22:27:06] ppocr DEBUG: cls num  : 35, elapse : 0.057975053787231445
+[2026/01/11 22:27:06] ppocr DEBUG: rec_res num  : 35, elapse : 0.5674076080322266
+[完成] AN201703210425317748_70_1_reproduced2
+跳过 AN201703210425317796_138_2，该图片不宜
+跳过 AN201703210425317796_138_2_reproduced1，该图片不宜
+跳过 AN201703210425317796_138_2_reproduced2，该图片不宜
+[2026/01/11 22:27:07] ppocr DEBUG: dt_boxes num : 44, elapse : 0.33454394340515137
+[2026/01/11 22:27:07] ppocr DEBUG: cls num  : 44, elapse : 0.07652759552001953
+[2026/01/11 22:27:07] ppocr DEBUG: rec_res num  : 44, elapse : 0.5705845355987549
+[完成] AN201703280445790256_52_1
+[2026/01/11 22:27:08] ppocr DEBUG: dt_boxes num : 43, elapse : 0.2150416374206543
+[2026/01/11 22:27:08] ppocr DEBUG: cls num  : 43, elapse : 0.08983492851257324
+[2026/01/11 22:27:08] ppocr DEBUG: rec_res num  : 43, elapse : 0.5913841724395752
+[完成] AN201703280445790256_52_1_reproduced1
+[2026/01/11 22:27:09] ppocr DEBUG: dt_boxes num : 44, elapse : 0.21706700325012207
+[2026/01/11 22:27:09] ppocr DEBUG: cls num  : 44, elapse : 0.07004857063293457
+[2026/01/11 22:27:09] ppocr DEBUG: rec_res num  : 44, elapse : 0.5578155517578125
+[完成] AN201703280445790256_52_1_reproduced2
+[2026/01/11 22:27:10] ppocr DEBUG: dt_boxes num : 35, elapse : 0.3129594326019287
+[2026/01/11 22:27:10] ppocr DEBUG: cls num  : 35, elapse : 0.0662391185760498
+[2026/01/11 22:27:11] ppocr DEBUG: rec_res num  : 35, elapse : 0.6465401649475098
+[完成] AN201703290449598386_62_2
+[2026/01/11 22:27:11] ppocr DEBUG: dt_boxes num : 36, elapse : 0.21734023094177246
+[2026/01/11 22:27:11] ppocr DEBUG: cls num  : 36, elapse : 0.05259251594543457
+[2026/01/11 22:27:12] ppocr DEBUG: rec_res num  : 36, elapse : 0.6399805545806885
+[完成] AN201703290449598386_62_2_reproduced1
+[2026/01/11 22:27:12] ppocr DEBUG: dt_boxes num : 36, elapse : 0.24927186965942383
+[2026/01/11 22:27:12] ppocr DEBUG: cls num  : 36, elapse : 0.056227684020996094
+[2026/01/11 22:27:13] ppocr DEBUG: rec_res num  : 36, elapse : 0.5951371192932129
+[完成] AN201703290449598386_62_2_reproduced2
+[2026/01/11 22:27:13] ppocr DEBUG: dt_boxes num : 63, elapse : 0.24506616592407227
+[2026/01/11 22:27:13] ppocr DEBUG: cls num  : 63, elapse : 0.10983777046203613
+[2026/01/11 22:27:14] ppocr DEBUG: rec_res num  : 63, elapse : 0.9340231418609619
+[完成] AN201704170510444098_72_1
+[2026/01/11 22:27:14] ppocr DEBUG: dt_boxes num : 35, elapse : 0.27707457542419434
+[2026/01/11 22:27:15] ppocr DEBUG: cls num  : 35, elapse : 0.060631513595581055
+[2026/01/11 22:27:15] ppocr DEBUG: rec_res num  : 35, elapse : 0.5676498413085938
+[完成] AN201704260533856140_73_1
+[2026/01/11 22:27:15] ppocr DEBUG: dt_boxes num : 35, elapse : 0.21805310249328613
+[2026/01/11 22:27:15] ppocr DEBUG: cls num  : 35, elapse : 0.05753684043884277
+[2026/01/11 22:27:16] ppocr DEBUG: rec_res num  : 35, elapse : 0.5126945972442627
+[完成] AN201704260533856140_73_1_reproduced1
+[2026/01/11 22:27:16] ppocr DEBUG: dt_boxes num : 35, elapse : 0.18419480323791504
+[2026/01/11 22:27:16] ppocr DEBUG: cls num  : 35, elapse : 0.06187176704406738
+[2026/01/11 22:27:17] ppocr DEBUG: rec_res num  : 35, elapse : 0.5146973133087158
+[完成] AN201704260533856140_73_1_reproduced2
+跳过 AN201705020548787000_88_1，该图片不宜
+跳过 AN201705020548787000_88_1_reproduced1，该图片不宜
+跳过 AN201705020548787000_88_1_reproduced2，该图片不宜
+[2026/01/11 22:27:17] ppocr DEBUG: dt_boxes num : 31, elapse : 0.14236044883728027
+[2026/01/11 22:27:17] ppocr DEBUG: cls num  : 31, elapse : 0.06406807899475098
+[2026/01/11 22:27:18] ppocr DEBUG: rec_res num  : 31, elapse : 0.4192328453063965
+[完成] AN201707040689330877_80_1
+[2026/01/11 22:27:18] ppocr DEBUG: dt_boxes num : 31, elapse : 0.09965062141418457
+[2026/01/11 22:27:18] ppocr DEBUG: cls num  : 31, elapse : 0.04758334159851074
+[2026/01/11 22:27:18] ppocr DEBUG: rec_res num  : 31, elapse : 0.4021925926208496
+[完成] AN201707040689330877_80_1_reproduced1
+[2026/01/11 22:27:18] ppocr DEBUG: dt_boxes num : 31, elapse : 0.09486556053161621
+[2026/01/11 22:27:18] ppocr DEBUG: cls num  : 31, elapse : 0.04808640480041504
+[2026/01/11 22:27:19] ppocr DEBUG: rec_res num  : 31, elapse : 0.39865565299987793
+[完成] AN201707040689330877_80_1_reproduced2
+[2026/01/11 22:27:19] ppocr DEBUG: dt_boxes num : 36, elapse : 0.15228629112243652
+[2026/01/11 22:27:19] ppocr DEBUG: cls num  : 36, elapse : 0.048181772232055664
+[2026/01/11 22:27:19] ppocr DEBUG: rec_res num  : 36, elapse : 0.5031464099884033
+[完成] AN201707040692328131_84_1
+[2026/01/11 22:27:20] ppocr DEBUG: dt_boxes num : 27, elapse : 0.2977890968322754
+[2026/01/11 22:27:20] ppocr DEBUG: cls num  : 27, elapse : 0.07091546058654785
+[2026/01/11 22:27:20] ppocr DEBUG: rec_res num  : 27, elapse : 0.4024639129638672
+[完成] AN201707060699886855_106_1
+[2026/01/11 22:27:21] ppocr DEBUG: dt_boxes num : 40, elapse : 0.2322843074798584
+[2026/01/11 22:27:21] ppocr DEBUG: cls num  : 40, elapse : 0.0744020938873291
+[2026/01/11 22:27:22] ppocr DEBUG: rec_res num  : 40, elapse : 0.919741153717041
+[完成] AN201707060699886855_80_1
+[2026/01/11 22:27:22] ppocr DEBUG: dt_boxes num : 40, elapse : 0.20412993431091309
+[2026/01/11 22:27:22] ppocr DEBUG: cls num  : 40, elapse : 0.05967307090759277
+[2026/01/11 22:27:23] ppocr DEBUG: rec_res num  : 40, elapse : 0.7817633152008057
+[完成] AN201707060699886855_80_1_reproduced1
+[2026/01/11 22:27:23] ppocr DEBUG: dt_boxes num : 40, elapse : 0.1515185832977295
+[2026/01/11 22:27:23] ppocr DEBUG: cls num  : 40, elapse : 0.06665444374084473
+[2026/01/11 22:27:24] ppocr DEBUG: rec_res num  : 40, elapse : 0.828927755355835
+[完成] AN201707060699886855_80_1_reproduced2
+跳过 AN201707120714024370_70_1，该图片不宜
+[2026/01/11 22:27:24] ppocr DEBUG: dt_boxes num : 35, elapse : 0.14600610733032227
+[2026/01/11 22:27:24] ppocr DEBUG: cls num  : 35, elapse : 0.07280397415161133
+[2026/01/11 22:27:25] ppocr DEBUG: rec_res num  : 35, elapse : 0.4909021854400635
+[完成] AN201707240741736797_63_1
+跳过 AN201707240741736797_63_1_reproduced1，该图片不宜
+[2026/01/11 22:27:25] ppocr DEBUG: dt_boxes num : 34, elapse : 0.09997987747192383
+[2026/01/11 22:27:25] ppocr DEBUG: cls num  : 34, elapse : 0.05784773826599121
+[2026/01/11 22:27:25] ppocr DEBUG: rec_res num  : 34, elapse : 0.49305009841918945
+[完成] AN201707240741736797_63_1_reproduced2
+[2026/01/11 22:27:26] ppocr DEBUG: dt_boxes num : 35, elapse : 0.17485523223876953
+[2026/01/11 22:27:26] ppocr DEBUG: cls num  : 35, elapse : 0.054340362548828125
+[2026/01/11 22:27:26] ppocr DEBUG: rec_res num  : 35, elapse : 0.545013427734375
+[完成] AN201708060779939468_85_1
+[2026/01/11 22:27:27] ppocr DEBUG: dt_boxes num : 45, elapse : 0.32198190689086914
+[2026/01/11 22:27:27] ppocr DEBUG: cls num  : 45, elapse : 0.0813744068145752
+[2026/01/11 22:27:27] ppocr DEBUG: rec_res num  : 45, elapse : 0.7142302989959717
+[完成] AN201708080783159558_66_1
+[2026/01/11 22:27:28] ppocr DEBUG: dt_boxes num : 32, elapse : 0.12656164169311523
+[2026/01/11 22:27:28] ppocr DEBUG: cls num  : 32, elapse : 0.06640172004699707
+[2026/01/11 22:27:28] ppocr DEBUG: rec_res num  : 32, elapse : 0.48863720893859863
+[完成] AN201708130798758646_93_1
+跳过 AN201708270833762120_87_1，该图片不宜
+跳过 AN201708270833762120_87_1_reproduced1，该图片不宜
+跳过 AN201708270833762120_87_1_reproduced2，该图片不宜
+[2026/01/11 22:27:28] ppocr DEBUG: dt_boxes num : 22, elapse : 0.17430472373962402
+[2026/01/11 22:27:29] ppocr DEBUG: cls num  : 22, elapse : 0.03542828559875488
+[2026/01/11 22:27:29] ppocr DEBUG: rec_res num  : 22, elapse : 0.30255746841430664
+[完成] AN201709060862712649_75_1
+[2026/01/11 22:27:29] ppocr DEBUG: dt_boxes num : 22, elapse : 0.12540674209594727
+[2026/01/11 22:27:29] ppocr DEBUG: cls num  : 22, elapse : 0.03440546989440918
+[2026/01/11 22:27:29] ppocr DEBUG: rec_res num  : 22, elapse : 0.28152036666870117
+[完成] AN201709060862712649_75_1_reproduced1
+[2026/01/11 22:27:30] ppocr DEBUG: dt_boxes num : 22, elapse : 0.12575578689575195
+[2026/01/11 22:27:30] ppocr DEBUG: cls num  : 22, elapse : 0.03567242622375488
+[2026/01/11 22:27:30] ppocr DEBUG: rec_res num  : 22, elapse : 0.28192639350891113
+[完成] AN201709060862712649_75_1_reproduced2
+[2026/01/11 22:27:30] ppocr DEBUG: dt_boxes num : 26, elapse : 0.17024660110473633
+[2026/01/11 22:27:30] ppocr DEBUG: cls num  : 26, elapse : 0.04352855682373047
+[2026/01/11 22:27:31] ppocr DEBUG: rec_res num  : 26, elapse : 0.4059932231903076
+[完成] AN201710080939832632_50_1
+[2026/01/11 22:27:31] ppocr DEBUG: dt_boxes num : 26, elapse : 0.13258624076843262
+[2026/01/11 22:27:31] ppocr DEBUG: cls num  : 26, elapse : 0.045058488845825195
+[2026/01/11 22:27:31] ppocr DEBUG: rec_res num  : 26, elapse : 0.3773791790008545
+[完成] AN201710080939832632_50_1_reproduced1
+[2026/01/11 22:27:31] ppocr DEBUG: dt_boxes num : 26, elapse : 0.13961386680603027
+[2026/01/11 22:27:31] ppocr DEBUG: cls num  : 26, elapse : 0.0400080680847168
+[2026/01/11 22:27:32] ppocr DEBUG: rec_res num  : 26, elapse : 0.3643679618835449
+[完成] AN201710080939832632_50_1_reproduced2
+跳过 AN201710170958563105_76_2，该图片不宜
+[2026/01/11 22:27:32] ppocr DEBUG: dt_boxes num : 28, elapse : 0.15453100204467773
+[2026/01/11 22:27:32] ppocr DEBUG: cls num  : 28, elapse : 0.04289364814758301
+[2026/01/11 22:27:33] ppocr DEBUG: rec_res num  : 28, elapse : 0.4857819080352783
+[完成] AN201710290990138938_120_1
+[2026/01/11 22:27:33] ppocr DEBUG: dt_boxes num : 30, elapse : 0.11536240577697754
+[2026/01/11 22:27:33] ppocr DEBUG: cls num  : 30, elapse : 0.041625022888183594
+[2026/01/11 22:27:33] ppocr DEBUG: rec_res num  : 30, elapse : 0.5563242435455322
+[完成] AN201710290990138938_120_1_reproduced1
+[2026/01/11 22:27:33] ppocr DEBUG: dt_boxes num : 30, elapse : 0.11310267448425293
+[2026/01/11 22:27:33] ppocr DEBUG: cls num  : 30, elapse : 0.039902448654174805
+[2026/01/11 22:27:34] ppocr DEBUG: rec_res num  : 30, elapse : 0.5106422901153564
+[完成] AN201710290990138938_120_1_reproduced2
+[2026/01/11 22:27:34] ppocr DEBUG: dt_boxes num : 21, elapse : 0.2603187561035156
+[2026/01/11 22:27:34] ppocr DEBUG: cls num  : 21, elapse : 0.052413225173950195
+[2026/01/11 22:27:35] ppocr DEBUG: rec_res num  : 21, elapse : 0.36599254608154297
+[完成] AN201711191052425910_64_1
+跳过 AN201711191052425910_64_1_reproduced1，该图片不宜
+跳过 AN201711191052425910_64_1_reproduced2，该图片不宜
+跳过 AN201802051087490681_88_1，该图片不宜
+[2026/01/11 22:27:35] ppocr DEBUG: dt_boxes num : 31, elapse : 0.19179773330688477
+[2026/01/11 22:27:35] ppocr DEBUG: cls num  : 31, elapse : 0.07124066352844238
+[2026/01/11 22:27:36] ppocr DEBUG: rec_res num  : 31, elapse : 0.5772385597229004
+[完成] AN201804021115662185_105_1
+[2026/01/11 22:27:36] ppocr DEBUG: dt_boxes num : 31, elapse : 0.20418715476989746
+[2026/01/11 22:27:36] ppocr DEBUG: cls num  : 31, elapse : 0.0846567153930664
+[2026/01/11 22:27:37] ppocr DEBUG: rec_res num  : 31, elapse : 0.5008995532989502
+[完成] AN201804021115662185_105_1_reproduced1
+[2026/01/11 22:27:37] ppocr DEBUG: dt_boxes num : 33, elapse : 0.21091794967651367
+[2026/01/11 22:27:37] ppocr DEBUG: cls num  : 33, elapse : 0.05037212371826172
+[2026/01/11 22:27:37] ppocr DEBUG: rec_res num  : 33, elapse : 0.45703935623168945
+[完成] AN201804021115662185_105_1_reproduced2
+[2026/01/11 22:27:38] ppocr DEBUG: dt_boxes num : 31, elapse : 0.16923785209655762
+[2026/01/11 22:27:38] ppocr DEBUG: cls num  : 31, elapse : 0.052420616149902344
+[2026/01/11 22:27:38] ppocr DEBUG: rec_res num  : 31, elapse : 0.44348883628845215
+[完成] AN201804121122486186_62_1
+[2026/01/11 22:27:38] ppocr DEBUG: dt_boxes num : 32, elapse : 0.1335160732269287
+[2026/01/11 22:27:38] ppocr DEBUG: cls num  : 32, elapse : 0.0661170482635498
+[2026/01/11 22:27:39] ppocr DEBUG: rec_res num  : 32, elapse : 0.4777209758758545
+[完成] AN201804121122486186_62_1_reproduced1
+[2026/01/11 22:27:39] ppocr DEBUG: dt_boxes num : 33, elapse : 0.14051246643066406
+[2026/01/11 22:27:39] ppocr DEBUG: cls num  : 33, elapse : 0.05100440979003906
+[2026/01/11 22:27:40] ppocr DEBUG: rec_res num  : 33, elapse : 0.5132050514221191
+[完成] AN201804121122486186_62_1_reproduced2
+[2026/01/11 22:27:40] ppocr DEBUG: dt_boxes num : 29, elapse : 0.12988805770874023
+[2026/01/11 22:27:40] ppocr DEBUG: cls num  : 29, elapse : 0.07282638549804688
+[2026/01/11 22:27:40] ppocr DEBUG: rec_res num  : 29, elapse : 0.46053385734558105
+[完成] AN201806101154512389_71_1
+[2026/01/11 22:27:41] ppocr DEBUG: dt_boxes num : 29, elapse : 0.11700320243835449
+[2026/01/11 22:27:41] ppocr DEBUG: cls num  : 29, elapse : 0.045252084732055664
+[2026/01/11 22:27:41] ppocr DEBUG: rec_res num  : 29, elapse : 0.4446117877960205
+[完成] AN201806101154512389_71_1_reproduced1
+[2026/01/11 22:27:41] ppocr DEBUG: dt_boxes num : 29, elapse : 0.11447453498840332
+[2026/01/11 22:27:41] ppocr DEBUG: cls num  : 29, elapse : 0.045703887939453125
+[2026/01/11 22:27:42] ppocr DEBUG: rec_res num  : 29, elapse : 0.4452989101409912
+[完成] AN201806101154512389_71_1_reproduced2
+[2026/01/11 22:27:42] ppocr DEBUG: dt_boxes num : 43, elapse : 0.12331080436706543
+[2026/01/11 22:27:42] ppocr DEBUG: cls num  : 43, elapse : 0.07459759712219238
+[2026/01/11 22:27:43] ppocr DEBUG: rec_res num  : 43, elapse : 0.6310994625091553
+[完成] AN201806121155214710_135_1
+[2026/01/11 22:27:43] ppocr DEBUG: dt_boxes num : 31, elapse : 0.22530722618103027
+[2026/01/11 22:27:43] ppocr DEBUG: cls num  : 31, elapse : 0.052605628967285156
+[2026/01/11 22:27:43] ppocr DEBUG: rec_res num  : 31, elapse : 0.4437234401702881
+[完成] AN201807231169314578_72_1
+跳过 AN201808281184138671_79_2，该图片不宜
+[2026/01/11 22:27:44] ppocr DEBUG: dt_boxes num : 40, elapse : 0.2786531448364258
+[2026/01/11 22:27:44] ppocr DEBUG: cls num  : 40, elapse : 0.08022260665893555
+[2026/01/11 22:27:45] ppocr DEBUG: rec_res num  : 40, elapse : 0.7124865055084229
+[完成] AN201808281184138671_79_2_reproduced1
+跳过 AN201808281184138671_79_2_reproduced2，该图片不宜
+[2026/01/11 22:27:45] ppocr DEBUG: dt_boxes num : 25, elapse : 0.0849604606628418
+[2026/01/11 22:27:45] ppocr DEBUG: cls num  : 25, elapse : 0.04224133491516113
+[2026/01/11 22:27:45] ppocr DEBUG: rec_res num  : 25, elapse : 0.46419215202331543
+[完成] AN201811141245673651_94_1
+[2026/01/11 22:27:45] ppocr DEBUG: dt_boxes num : 25, elapse : 0.07477188110351562
+[2026/01/11 22:27:45] ppocr DEBUG: cls num  : 25, elapse : 0.044715166091918945
+[2026/01/11 22:27:46] ppocr DEBUG: rec_res num  : 25, elapse : 0.394183874130249
+[完成] AN201811141245673651_94_1_reproduced1
+[2026/01/11 22:27:46] ppocr DEBUG: dt_boxes num : 25, elapse : 0.07937836647033691
+[2026/01/11 22:27:46] ppocr DEBUG: cls num  : 25, elapse : 0.04490542411804199
+[2026/01/11 22:27:46] ppocr DEBUG: rec_res num  : 25, elapse : 0.40346574783325195
+[完成] AN201811141245673651_94_1_reproduced2
+[2026/01/11 22:27:47] ppocr DEBUG: dt_boxes num : 29, elapse : 0.21454501152038574
+[2026/01/11 22:27:47] ppocr DEBUG: cls num  : 29, elapse : 0.07361865043640137
+[2026/01/11 22:27:47] ppocr DEBUG: rec_res num  : 29, elapse : 0.5545578002929688
+[完成] AN201905201331024096_57_1
+[2026/01/11 22:27:48] ppocr DEBUG: dt_boxes num : 33, elapse : 0.18926167488098145
+[2026/01/11 22:27:48] ppocr DEBUG: cls num  : 33, elapse : 0.06689023971557617
+[2026/01/11 22:27:48] ppocr DEBUG: rec_res num  : 33, elapse : 0.5419619083404541
+[完成] AN201905201331024096_57_1_reproduced1
+[2026/01/11 22:27:48] ppocr DEBUG: dt_boxes num : 32, elapse : 0.19614577293395996
+[2026/01/11 22:27:49] ppocr DEBUG: cls num  : 32, elapse : 0.07701754570007324
+[2026/01/11 22:27:49] ppocr DEBUG: rec_res num  : 32, elapse : 0.5074863433837891
+[完成] AN201905201331024096_57_1_reproduced2
+[2026/01/11 22:27:49] ppocr DEBUG: dt_boxes num : 31, elapse : 0.25920557975769043
+[2026/01/11 22:27:49] ppocr DEBUG: cls num  : 31, elapse : 0.05246138572692871
+[2026/01/11 22:27:50] ppocr DEBUG: rec_res num  : 31, elapse : 0.5650250911712646
+[完成] AN201906131335002535_97_1
+[2026/01/11 22:27:50] ppocr DEBUG: dt_boxes num : 31, elapse : 0.1940174102783203
+[2026/01/11 22:27:50] ppocr DEBUG: cls num  : 31, elapse : 0.0581812858581543
+[2026/01/11 22:27:51] ppocr DEBUG: rec_res num  : 31, elapse : 0.49643659591674805
+[完成] AN201906131335002535_97_1_reproduced1
+[2026/01/11 22:27:51] ppocr DEBUG: dt_boxes num : 31, elapse : 0.19054460525512695
+[2026/01/11 22:27:51] ppocr DEBUG: cls num  : 31, elapse : 0.06949234008789062
+[2026/01/11 22:27:52] ppocr DEBUG: rec_res num  : 31, elapse : 0.5159988403320312
+[完成] AN201906131335002535_97_1_reproduced2
+[2026/01/11 22:27:52] ppocr DEBUG: dt_boxes num : 38, elapse : 0.19329285621643066
+[2026/01/11 22:27:52] ppocr DEBUG: cls num  : 38, elapse : 0.06226038932800293
+[2026/01/11 22:27:53] ppocr DEBUG: rec_res num  : 38, elapse : 0.5258948802947998
+[完成] AN201906161335286527_90_1
+[2026/01/11 22:27:53] ppocr DEBUG: dt_boxes num : 25, elapse : 0.1669459342956543
+[2026/01/11 22:27:53] ppocr DEBUG: cls num  : 25, elapse : 0.04777956008911133
+[2026/01/11 22:27:54] ppocr DEBUG: rec_res num  : 25, elapse : 0.6046862602233887
+[完成] AN202204221560874899_126_1
+[2026/01/11 22:27:54] ppocr DEBUG: dt_boxes num : 39, elapse : 0.15535664558410645
+[2026/01/11 22:27:54] ppocr DEBUG: cls num  : 39, elapse : 0.07907581329345703
+[2026/01/11 22:27:55] ppocr DEBUG: rec_res num  : 39, elapse : 0.5728316307067871
+[完成] AN202205231567421544_119_1
+[2026/01/11 22:27:55] ppocr DEBUG: dt_boxes num : 42, elapse : 0.15500521659851074
+[2026/01/11 22:27:55] ppocr DEBUG: cls num  : 42, elapse : 0.062117576599121094
+[2026/01/11 22:27:55] ppocr DEBUG: rec_res num  : 42, elapse : 0.5477511882781982
+[完成] AN202205231567421544_146_1
+[2026/01/11 22:27:56] ppocr DEBUG: dt_boxes num : 27, elapse : 0.13614583015441895
+[2026/01/11 22:27:56] ppocr DEBUG: cls num  : 27, elapse : 0.04875636100769043
+[2026/01/11 22:27:56] ppocr DEBUG: rec_res num  : 27, elapse : 0.37792539596557617
+[完成] AN202205231567421544_80_1
+[2026/01/11 22:27:56] ppocr DEBUG: dt_boxes num : 27, elapse : 0.1068730354309082
+[2026/01/11 22:27:56] ppocr DEBUG: cls num  : 27, elapse : 0.045538902282714844
+[2026/01/11 22:27:57] ppocr DEBUG: rec_res num  : 27, elapse : 0.35085034370422363
+[完成] AN202205231567421544_80_1_reproduced1
+[2026/01/11 22:27:57] ppocr DEBUG: dt_boxes num : 27, elapse : 0.10973477363586426
+[2026/01/11 22:27:57] ppocr DEBUG: cls num  : 27, elapse : 0.04384469985961914
+[2026/01/11 22:27:57] ppocr DEBUG: rec_res num  : 27, elapse : 0.3534219264984131
+[完成] AN202205231567421544_80_1_reproduced2
+[2026/01/11 22:27:57] ppocr DEBUG: dt_boxes num : 40, elapse : 0.1556994915008545
+[2026/01/11 22:27:57] ppocr DEBUG: cls num  : 40, elapse : 0.08643031120300293
+[2026/01/11 22:27:58] ppocr DEBUG: rec_res num  : 40, elapse : 0.5773167610168457
+[完成] AN202205231567421544_89_1
+[2026/01/11 22:27:58] ppocr DEBUG: dt_boxes num : 34, elapse : 0.158064603805542
+[2026/01/11 22:27:58] ppocr DEBUG: cls num  : 34, elapse : 0.057283639907836914
+[2026/01/11 22:27:59] ppocr DEBUG: rec_res num  : 34, elapse : 0.48866987228393555
+[完成] AN202209041578017549_167_1
+[2026/01/11 22:27:59] ppocr DEBUG: dt_boxes num : 34, elapse : 0.12989497184753418
+[2026/01/11 22:27:59] ppocr DEBUG: cls num  : 34, elapse : 0.08228087425231934
+[2026/01/11 22:27:59] ppocr DEBUG: rec_res num  : 34, elapse : 0.44989562034606934
+[完成] AN202209041578017549_167_1_reproduced1
+[2026/01/11 22:28:00] ppocr DEBUG: dt_boxes num : 34, elapse : 0.12636017799377441
+[2026/01/11 22:28:00] ppocr DEBUG: cls num  : 34, elapse : 0.05604910850524902
+[2026/01/11 22:28:00] ppocr DEBUG: rec_res num  : 34, elapse : 0.49318504333496094
+[完成] AN202209041578017549_167_1_reproduced2
+跳过 AN202304251585793790_70_1，该图片不宜
+[2026/01/11 22:28:00] ppocr DEBUG: dt_boxes num : 34, elapse : 0.1764833927154541
+[2026/01/11 22:28:00] ppocr DEBUG: cls num  : 34, elapse : 0.05607318878173828
+[2026/01/11 22:28:01] ppocr DEBUG: rec_res num  : 34, elapse : 0.7029211521148682
+[完成] AN202305241587148100_59_1
+[2026/01/11 22:28:01] ppocr DEBUG: dt_boxes num : 34, elapse : 0.14325714111328125
+[2026/01/11 22:28:01] ppocr DEBUG: cls num  : 34, elapse : 0.06632781028747559
+[2026/01/11 22:28:02] ppocr DEBUG: rec_res num  : 34, elapse : 0.6437044143676758
+[完成] AN202305241587148100_59_1_reproduced1
+[2026/01/11 22:28:02] ppocr DEBUG: dt_boxes num : 34, elapse : 0.14041376113891602
+[2026/01/11 22:28:02] ppocr DEBUG: cls num  : 34, elapse : 0.053035736083984375
+[2026/01/11 22:28:03] ppocr DEBUG: rec_res num  : 34, elapse : 0.6016130447387695
+[完成] AN202305241587148100_59_1_reproduced2
+[2026/01/11 22:28:03] ppocr DEBUG: dt_boxes num : 48, elapse : 0.17563199996948242
+[2026/01/11 22:28:03] ppocr DEBUG: cls num  : 48, elapse : 0.07752346992492676
+[2026/01/11 22:28:04] ppocr DEBUG: rec_res num  : 48, elapse : 0.8622503280639648
+[完成] AN202306081590573045_113_1
+[2026/01/11 22:28:04] ppocr DEBUG: dt_boxes num : 30, elapse : 0.09560751914978027
+[2026/01/11 22:28:04] ppocr DEBUG: cls num  : 30, elapse : 0.04809904098510742
+[2026/01/11 22:28:05] ppocr DEBUG: rec_res num  : 30, elapse : 0.5613157749176025
+[完成] AN202306081590573045_67_1
+[2026/01/11 22:28:05] ppocr DEBUG: dt_boxes num : 30, elapse : 0.06368613243103027
+[2026/01/11 22:28:05] ppocr DEBUG: cls num  : 30, elapse : 0.051561832427978516
+[2026/01/11 22:28:06] ppocr DEBUG: rec_res num  : 30, elapse : 0.4923720359802246
+[完成] AN202306081590573045_67_1_reproduced1
+[2026/01/11 22:28:06] ppocr DEBUG: dt_boxes num : 30, elapse : 0.0607452392578125
+[2026/01/11 22:28:06] ppocr DEBUG: cls num  : 30, elapse : 0.04544401168823242
+[2026/01/11 22:28:06] ppocr DEBUG: rec_res num  : 30, elapse : 0.5169680118560791
+[完成] AN202306081590573045_67_1_reproduced2
+[2026/01/11 22:28:06] ppocr DEBUG: dt_boxes num : 53, elapse : 0.16663575172424316
+[2026/01/11 22:28:06] ppocr DEBUG: cls num  : 53, elapse : 0.10183382034301758
+[2026/01/11 22:28:07] ppocr DEBUG: rec_res num  : 53, elapse : 0.7933177947998047
+[完成] AN202306081590573045_90_1
+[2026/01/11 22:28:07] ppocr DEBUG: dt_boxes num : 25, elapse : 0.15019702911376953
+[2026/01/11 22:28:08] ppocr DEBUG: cls num  : 25, elapse : 0.06019997596740723
+[2026/01/11 22:28:08] ppocr DEBUG: rec_res num  : 25, elapse : 0.6033587455749512
+[完成] AN202306301591945004_85_1
+[2026/01/11 22:28:08] ppocr DEBUG: dt_boxes num : 51, elapse : 0.13871288299560547
+[2026/01/11 22:28:08] ppocr DEBUG: cls num  : 51, elapse : 0.1001288890838623
+[2026/01/11 22:28:09] ppocr DEBUG: rec_res num  : 51, elapse : 0.818065881729126
+[完成] AN202403041625379637_133_1
+[2026/01/11 22:28:10] ppocr DEBUG: dt_boxes num : 44, elapse : 0.17024755477905273
+[2026/01/11 22:28:10] ppocr DEBUG: cls num  : 44, elapse : 0.09418296813964844
+[2026/01/11 22:28:10] ppocr DEBUG: rec_res num  : 44, elapse : 0.838111400604248
+[完成] AN202403041625379637_171_1
+跳过 AN202403041625379637_212_1，该图片不宜
+跳过 AN202403041625379637_212_1_reproduced1，该图片不宜
+跳过 AN202403041625379637_212_1_reproduced2，该图片不宜
+跳过 AN202403041625379637_227_1，该图片不宜
+[2026/01/11 22:28:11] ppocr DEBUG: dt_boxes num : 32, elapse : 0.15276765823364258
+[2026/01/11 22:28:11] ppocr DEBUG: cls num  : 32, elapse : 0.05539870262145996
+[2026/01/11 22:28:12] ppocr DEBUG: rec_res num  : 32, elapse : 0.7832975387573242
+[完成] AN202403041625379637_235_1
+[2026/01/11 22:28:12] ppocr DEBUG: dt_boxes num : 42, elapse : 0.16261887550354004
+[2026/01/11 22:28:12] ppocr DEBUG: cls num  : 42, elapse : 0.0648806095123291
+[2026/01/11 22:28:13] ppocr DEBUG: rec_res num  : 42, elapse : 0.839634895324707
+[完成] AN202403041625379637_246_1
+跳过 AN202403041625379637_396_1，该图片不宜
+跳过 AN202404301632063225_89_1，该图片不宜
+跳过 AN202404301632063225_89_1_reproduced1，该图片不宜
+跳过 AN202404301632063225_89_1_reproduced2，该图片不宜
+[2026/01/11 22:28:13] ppocr DEBUG: dt_boxes num : 29, elapse : 0.13457417488098145
+[2026/01/11 22:28:13] ppocr DEBUG: cls num  : 29, elapse : 0.06575846672058105
+[2026/01/11 22:28:14] ppocr DEBUG: rec_res num  : 29, elapse : 0.6322195529937744
+[完成] AN202406291637057600_95_1
+[2026/01/11 22:28:14] ppocr DEBUG: dt_boxes num : 38, elapse : 0.19490265846252441
+[2026/01/11 22:28:14] ppocr DEBUG: cls num  : 38, elapse : 0.09394669532775879
+[2026/01/11 22:28:15] ppocr DEBUG: rec_res num  : 38, elapse : 0.5744116306304932
+[完成] AN202412131641296429_107_1
+[2026/01/11 22:28:15] ppocr DEBUG: dt_boxes num : 38, elapse : 0.14249563217163086
+[2026/01/11 22:28:15] ppocr DEBUG: cls num  : 38, elapse : 0.06011056900024414
+[2026/01/11 22:28:15] ppocr DEBUG: rec_res num  : 38, elapse : 0.5262792110443115
+[完成] AN202412131641296429_107_1_reproduced1
+[2026/01/11 22:28:16] ppocr DEBUG: dt_boxes num : 38, elapse : 0.14914512634277344
+[2026/01/11 22:28:16] ppocr DEBUG: cls num  : 38, elapse : 0.06504416465759277
+[2026/01/11 22:28:16] ppocr DEBUG: rec_res num  : 38, elapse : 0.5163898468017578
+[完成] AN202412131641296429_107_1_reproduced2
+[2026/01/11 22:28:16] ppocr DEBUG: dt_boxes num : 89, elapse : 0.20966196060180664
+[2026/01/11 22:28:17] ppocr DEBUG: cls num  : 89, elapse : 0.15759778022766113
+[2026/01/11 22:28:18] ppocr DEBUG: rec_res num  : 89, elapse : 1.3355262279510498
+[完成] AN202412241641416700_111_1
+[2026/01/11 22:28:18] ppocr DEBUG: dt_boxes num : 32, elapse : 0.1638798713684082
+[2026/01/11 22:28:18] ppocr DEBUG: cls num  : 32, elapse : 0.05691814422607422
+[2026/01/11 22:28:19] ppocr DEBUG: rec_res num  : 32, elapse : 0.5650343894958496
+[完成] AN202412241641416700_96_1
+[2026/01/11 22:28:19] ppocr DEBUG: dt_boxes num : 32, elapse : 0.14239263534545898
+[2026/01/11 22:28:19] ppocr DEBUG: cls num  : 32, elapse : 0.059224843978881836
+[2026/01/11 22:28:20] ppocr DEBUG: rec_res num  : 32, elapse : 0.5209431648254395
+[完成] AN202412241641416700_96_1_reproduced1
+[2026/01/11 22:28:20] ppocr DEBUG: dt_boxes num : 32, elapse : 0.1289513111114502
+[2026/01/11 22:28:20] ppocr DEBUG: cls num  : 32, elapse : 0.05782890319824219
+[2026/01/11 22:28:20] ppocr DEBUG: rec_res num  : 32, elapse : 0.5290193557739258
+[完成] AN202412241641416700_96_1_reproduced2
+[2026/01/11 22:28:21] ppocr DEBUG: dt_boxes num : 25, elapse : 0.13937044143676758
+[2026/01/11 22:28:21] ppocr DEBUG: cls num  : 25, elapse : 0.061908721923828125
+[2026/01/11 22:28:21] ppocr DEBUG: rec_res num  : 25, elapse : 0.4861018657684326
+[完成] AN202412301641477144_267_1
+跳过 AN202412301641477144_267_1_reproduced1，该图片不宜
+[2026/01/11 22:28:21] ppocr DEBUG: dt_boxes num : 25, elapse : 0.1378483772277832
+[2026/01/11 22:28:21] ppocr DEBUG: cls num  : 25, elapse : 0.04670834541320801
+[2026/01/11 22:28:22] ppocr DEBUG: rec_res num  : 25, elapse : 0.405087947845459
+[完成] AN202412301641477144_267_1_reproduced2
+跳过 AN202412301641477144_274_1，该图片不宜
+[2026/01/11 22:28:22] ppocr DEBUG: dt_boxes num : 22, elapse : 0.14886188507080078
+[2026/01/11 22:28:22] ppocr DEBUG: cls num  : 22, elapse : 0.05747818946838379
+[2026/01/11 22:28:22] ppocr DEBUG: rec_res num  : 22, elapse : 0.38779735565185547
+[完成] AN202501021641516272_63_1
+[2026/01/11 22:28:23] ppocr DEBUG: dt_boxes num : 22, elapse : 0.1177680492401123
+[2026/01/11 22:28:23] ppocr DEBUG: cls num  : 22, elapse : 0.04869890213012695
+[2026/01/11 22:28:23] ppocr DEBUG: rec_res num  : 22, elapse : 0.35399770736694336
+[完成] AN202501021641516272_63_1_reproduced1
+[2026/01/11 22:28:23] ppocr DEBUG: dt_boxes num : 22, elapse : 0.11390089988708496
+[2026/01/11 22:28:23] ppocr DEBUG: cls num  : 22, elapse : 0.04338717460632324
+[2026/01/11 22:28:24] ppocr DEBUG: rec_res num  : 22, elapse : 0.3358571529388428
+[完成] AN202501021641516272_63_1_reproduced2
+[2026/01/11 22:28:24] ppocr DEBUG: dt_boxes num : 33, elapse : 0.17175054550170898
+[2026/01/11 22:28:24] ppocr DEBUG: cls num  : 33, elapse : 0.08429598808288574
+[2026/01/11 22:28:24] ppocr DEBUG: rec_res num  : 33, elapse : 0.5638575553894043
+[完成] AN202501131641904010_75_1
+跳过 AN202501251642553576_163_1，该图片不宜
+跳过 AN202501251642553576_163_1_reproduced1，该图片不宜
+跳过 AN202501251642553576_163_1_reproduced2，该图片不宜
+跳过 AN202501251642553576_237_1，该图片不宜
+[2026/01/11 22:28:25] ppocr DEBUG: dt_boxes num : 31, elapse : 0.1210625171661377
+[2026/01/11 22:28:25] ppocr DEBUG: cls num  : 31, elapse : 0.0704038143157959
+[2026/01/11 22:28:25] ppocr DEBUG: rec_res num  : 31, elapse : 0.584892988204956
+[完成] AN202501251642553576_258_1
+[2026/01/11 22:28:26] ppocr DEBUG: dt_boxes num : 31, elapse : 0.12368154525756836
+[2026/01/11 22:28:26] ppocr DEBUG: cls num  : 31, elapse : 0.053060054779052734
+[2026/01/11 22:28:26] ppocr DEBUG: rec_res num  : 31, elapse : 0.5623946189880371
+[完成] AN202501251642553576_258_1_reproduced1
+[2026/01/11 22:28:26] ppocr DEBUG: dt_boxes num : 30, elapse : 0.1163027286529541
+[2026/01/11 22:28:26] ppocr DEBUG: cls num  : 30, elapse : 0.04764389991760254
+[2026/01/11 22:28:27] ppocr DEBUG: rec_res num  : 30, elapse : 0.5287458896636963
+[完成] AN202501251642553576_258_1_reproduced2
+跳过 AN202501251642553576_267_1，该图片不宜
+跳过 AN202501251642553576_267_1_reproduced1，该图片不宜
+跳过 AN202501251642553576_267_1_reproduced2，该图片不宜
+[2026/01/11 22:28:27] ppocr DEBUG: dt_boxes num : 28, elapse : 0.11671233177185059
+[2026/01/11 22:28:27] ppocr DEBUG: cls num  : 28, elapse : 0.06706714630126953
+[2026/01/11 22:28:28] ppocr DEBUG: rec_res num  : 28, elapse : 0.4900040626525879
+[完成] AN202501251642553576_282_1
+[2026/01/11 22:28:28] ppocr DEBUG: dt_boxes num : 28, elapse : 0.08761429786682129
+[2026/01/11 22:28:28] ppocr DEBUG: cls num  : 28, elapse : 0.06272625923156738
+[2026/01/11 22:28:28] ppocr DEBUG: rec_res num  : 28, elapse : 0.43067455291748047
+[完成] AN202501251642553576_282_1_reproduced1
+[2026/01/11 22:28:28] ppocr DEBUG: dt_boxes num : 28, elapse : 0.08328604698181152
+[2026/01/11 22:28:28] ppocr DEBUG: cls num  : 28, elapse : 0.05190443992614746
+[2026/01/11 22:28:29] ppocr DEBUG: rec_res num  : 28, elapse : 0.47366952896118164
+[完成] AN202501251642553576_282_1_reproduced2
+跳过 AN202501251642553576_287_1，该图片不宜
+跳过 AN202501251642553576_287_1_reproduced1，该图片不宜
+跳过 AN202501251642553576_287_1_reproduced2，该图片不宜
+[2026/01/11 22:28:29] ppocr DEBUG: dt_boxes num : 28, elapse : 0.10839128494262695
+[2026/01/11 22:28:29] ppocr DEBUG: cls num  : 28, elapse : 0.04895448684692383
+[2026/01/11 22:28:30] ppocr DEBUG: rec_res num  : 28, elapse : 0.44510555267333984
+[完成] AN202501251642553576_298_1
+[2026/01/11 22:28:30] ppocr DEBUG: dt_boxes num : 28, elapse : 0.07270431518554688
+[2026/01/11 22:28:30] ppocr DEBUG: cls num  : 28, elapse : 0.05153155326843262
+[2026/01/11 22:28:30] ppocr DEBUG: rec_res num  : 28, elapse : 0.43732166290283203
+[完成] AN202501251642553576_298_1_reproduced1
+[2026/01/11 22:28:30] ppocr DEBUG: dt_boxes num : 28, elapse : 0.07747173309326172
+[2026/01/11 22:28:30] ppocr DEBUG: cls num  : 28, elapse : 0.04974842071533203
+[2026/01/11 22:28:31] ppocr DEBUG: rec_res num  : 28, elapse : 0.43217897415161133
+[完成] AN202501251642553576_298_1_reproduced2
+跳过 AN202501251642553576_329_1，该图片不宜
+跳过 AN202501251642553576_329_1_reproduced1，该图片不宜
+跳过 AN202501251642553576_329_1_reproduced2，该图片不宜
+跳过 AN202501251642553576_342_1，该图片不宜
+跳过 AN202501251642553576_342_1_reproduced1，该图片不宜
+跳过 AN202501251642553576_342_1_reproduced2，该图片不宜
+[2026/01/11 22:28:31] ppocr DEBUG: dt_boxes num : 38, elapse : 0.1676797866821289
+[2026/01/11 22:28:31] ppocr DEBUG: cls num  : 38, elapse : 0.11029839515686035
+[2026/01/11 22:28:32] ppocr DEBUG: rec_res num  : 38, elapse : 0.5709943771362305
+[完成] AN202501251642553576_356_1

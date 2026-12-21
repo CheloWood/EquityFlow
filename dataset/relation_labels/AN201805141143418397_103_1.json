@@ -1,0 +1,77 @@
+{
+    "relations": [
+        {
+            "持有人名称": "David Cheng Qian",
+            "被持标的名称": "CVL",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "钱东奇",
+            "被持标的名称": "Ecovacs Group",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "CVL",
+            "被持标的名称": "Ecovacs Robotics",
+            "持有比例%": 10.47,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "Ecovacs Group",
+            "被持标的名称": "Ecovacs Robotics",
+            "持有比例%": 79.47,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "IDG",
+            "被持标的名称": "Ecovacs Robotics",
+            "持有比例%": 10.06,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "Ecovacs Robotics",
+            "被持标的名称": "TTK",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "TTK",
+            "被持标的名称": "TEK Electrical",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "TEK Electrical",
+            "被持标的名称": "科沃斯机器人",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        }
+    ],
+    "groups": []
+}

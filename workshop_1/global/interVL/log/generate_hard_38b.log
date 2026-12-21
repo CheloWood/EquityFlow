@@ -1,0 +1,509 @@
+nohup: ignoring input
+目标难度: hard
+目标难度 hard 包含 113 张图片
+Loading tokenizer...
+Loading model...
+FlashAttention2 is not installed.
+Loading checkpoint shards:   0%|          | 0/16 [00:00<?, ?it/s]Loading checkpoint shards:   6%|▋         | 1/16 [00:01<00:24,  1.61s/it]Loading checkpoint shards:  12%|█▎        | 2/16 [00:02<00:20,  1.46s/it]Loading checkpoint shards:  19%|█▉        | 3/16 [00:04<00:17,  1.38s/it]Loading checkpoint shards:  25%|██▌       | 4/16 [00:05<00:16,  1.35s/it]Loading checkpoint shards:  31%|███▏      | 5/16 [00:08<00:20,  1.84s/it]Loading checkpoint shards:  38%|███▊      | 6/16 [00:09<00:17,  1.71s/it]Loading checkpoint shards:  44%|████▍     | 7/16 [00:11<00:14,  1.59s/it]Loading checkpoint shards:  50%|█████     | 8/16 [00:12<00:12,  1.51s/it]Loading checkpoint shards:  56%|█████▋    | 9/16 [00:13<00:10,  1.46s/it]Loading checkpoint shards:  62%|██████▎   | 10/16 [00:15<00:08,  1.43s/it]Loading checkpoint shards:  69%|██████▉   | 11/16 [00:16<00:07,  1.41s/it]Loading checkpoint shards:  75%|███████▌  | 12/16 [00:17<00:05,  1.39s/it]Loading checkpoint shards:  81%|████████▏ | 13/16 [00:19<00:04,  1.38s/it]Loading checkpoint shards:  88%|████████▊ | 14/16 [00:20<00:02,  1.37s/it]Loading checkpoint shards:  94%|█████████▍| 15/16 [00:21<00:01,  1.40s/it]Loading checkpoint shards: 100%|██████████| 16/16 [00:22<00:00,  1.25s/it]Loading checkpoint shards: 100%|██████████| 16/16 [00:22<00:00,  1.43s/it]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+InternVLChatConfig {
+  "_attn_implementation_autoset": true,
+  "_commit_hash": null,
+  "architectures": [
+    "InternVLChatModel"
+  ],
+  "auto_map": {
+    "AutoConfig": "configuration_internvl_chat.InternVLChatConfig",
+    "AutoModel": "modeling_internvl_chat.InternVLChatModel",
+    "AutoModelForCausalLM": "modeling_internvl_chat.InternVLChatModel"
+  },
+  "downsample_ratio": 0.5,
+  "dynamic_image_size": true,
+  "force_image_size": 448,
+  "llm_config": {
+    "_attn_implementation_autoset": true,
+    "_name_or_path": "/root/codespace/checkpoints/Qwen3-32B",
+    "add_cross_attention": false,
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bad_words_ids": null,
+    "begin_suppress_tokens": null,
+    "bos_token_id": 151643,
+    "chunk_size_feed_forward": 0,
+    "cross_attention_hidden_size": null,
+    "debug": false,
+    "decoder_start_token_id": null,
+    "diversity_penalty": 0.0,
+    "do_sample": false,
+    "early_stopping": false,
+    "encoder_no_repeat_ngram_size": 0,
+    "eos_token_id": 151645,
+    "ep_size": 1,
+    "exponential_decay_length_penalty": null,
+    "finetuning_task": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 5120,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "initializer_range": 0.02,
+    "intermediate_size": 25600,
+    "is_decoder": false,
+    "is_encoder_decoder": false,
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "length_penalty": 1.0,
+    "max_length": 20,
+    "max_position_embeddings": 40960,
+    "max_window_layers": 64,
+    "micro_forward": false,
+    "min_length": 0,
+    "model_type": "qwen3",
+    "no_repeat_ngram_size": 0,
+    "num_attention_heads": 64,
+    "num_beam_groups": 1,
+    "num_beams": 1,
+    "num_hidden_layers": 64,
+    "num_key_value_heads": 8,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "pad_token_id": null,
+    "prefix": null,
+    "problem_type": null,
+    "pruned_heads": {},
+    "remove_invalid_values": false,
+    "repetition_penalty": 1.0,
+    "return_dict": true,
+    "return_dict_in_generate": false,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": null,
+    "rope_theta": 1000000,
+    "sep_token_id": null,
+    "skip_checkpoint": false,
+    "sliding_window": null,
+    "suppress_tokens": null,
+    "task_specific_params": null,
+    "temperature": 1.0,
+    "tf_legacy_loss": false,
+    "tie_encoder_decoder": false,
+    "tie_word_embeddings": false,
+    "tokenizer_class": null,
+    "top_k": 50,
+    "top_p": 1.0,
+    "torch_dtype": "bfloat16",
+    "torchscript": false,
+    "transformers_version": "4.51.0",
+    "typical_p": 1.0,
+    "use_bfloat16": false,
+    "use_cache": false,
+    "use_deepep": true,
+    "use_sliding_window": false,
+    "vocab_size": 151936
+  },
+  "max_dynamic_patch": 12,
+  "min_dynamic_patch": 1,
+  "model_type": "internvl_chat",
+  "pad2square": false,
+  "ps_version": "v2",
+  "select_layer": -1,
+  "template": "internvl2_5",
+  "tie_word_embeddings": false,
+  "torch_dtype": "float16",
+  "transformers_version": null,
+  "use_backbone_lora": 0,
+  "use_llm_lora": 0,
+  "use_thumbnail": true,
+  "vision_config": {
+    "_attn_implementation_autoset": true,
+    "_name_or_path": "OpenGVLab/InternViT-6B-448px-V2_5",
+    "add_cross_attention": false,
+    "architectures": [
+      "InternVisionModel"
+    ],
+    "attention_dropout": 0.0,
+    "auto_map": {
+      "AutoConfig": "configuration_intern_vit.InternVisionConfig",
+      "AutoModel": "modeling_intern_vit.InternVisionModel"
+    },
+    "bad_words_ids": null,
+    "begin_suppress_tokens": null,
+    "bos_token_id": null,
+    "chunk_size_feed_forward": 0,
+    "cross_attention_hidden_size": null,
+    "decoder_start_token_id": null,
+    "diversity_penalty": 0.0,
+    "do_sample": false,
+    "drop_path_rate": 0.4,
+    "dropout": 0.0,
+    "early_stopping": false,
+    "encoder_no_repeat_ngram_size": 0,
+    "eos_token_id": null,
+    "exponential_decay_length_penalty": null,
+    "finetuning_task": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "hidden_act": "gelu",
+    "hidden_size": 3200,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "image_size": 448,
+    "initializer_factor": 0.1,
+    "initializer_range": 1e-10,
+    "intermediate_size": 12800,
+    "is_decoder": false,
+    "is_encoder_decoder": false,
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "layer_norm_eps": 1e-06,
+    "length_penalty": 1.0,
+    "max_length": 20,
+    "min_length": 0,
+    "model_type": "intern_vit_6b",
+    "no_repeat_ngram_size": 0,
+    "norm_type": "rms_norm",
+    "num_attention_heads": 25,
+    "num_beam_groups": 1,
+    "num_beams": 1,
+    "num_channels": 3,
+    "num_hidden_layers": 45,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "pad_token_id": null,
+    "patch_size": 14,
+    "prefix": null,
+    "problem_type": null,
+    "pruned_heads": {},
+    "qk_normalization": true,
+    "qkv_bias": false,
+    "remove_invalid_values": false,
+    "repetition_penalty": 1.0,
+    "return_dict": true,
+    "return_dict_in_generate": false,
+    "sep_token_id": null,
+    "suppress_tokens": null,
+    "task_specific_params": null,
+    "temperature": 1.0,
+    "tf_legacy_loss": false,
+    "tie_encoder_decoder": false,
+    "tie_word_embeddings": true,
+    "tokenizer_class": null,
+    "top_k": 50,
+    "top_p": 1.0,
+    "torch_dtype": "bfloat16",
+    "torchscript": false,
+    "transformers_version": "4.51.0",
+    "typical_p": 1.0,
+    "use_bfloat16": true,
+    "use_fa3": true,
+    "use_flash_attn": false
+  }
+}
+
+AutoImageProcessor failed: /data/wufanghao/LLM_models/models/OpenGVLab--InternVL3_5-38B-Instruct/snapshots/master does not appear to have a file named preprocessor_config.json. Checkout 'https://huggingface.co//data/wufanghao/LLM_models/models/OpenGVLab--InternVL3_5-38B-Instruct/snapshots/master/tree/main' for available files., using CLIPImageProcessor manually.
+正在处理: AN201704260533856140_91_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201901131284463222_78_1_reproduced2 (难度: hard)
+生成摘要: “曹珍持有南京宝蓝信息科技有限公司 14.4% 的股权。李瑜持有南京宝蓝信息科技有限公司 9.5% ...
+正在处理: AN201702210355872433_74_1 (难度: hard)
+生成摘要: “沃尔沃集团持有沃尔沃环境 30.00% 的股权。沃尔沃环境持有沃尔沃投资 1.00% 的股权。沃尔...
+正在处理: AN201612260219288060_101_1 (难度: hard)
+生成摘要: “谢亚达持有天龙股份 10% 的股权。张秀君持有天龙股份 90% 的股权。谢亚达持有均瑶投资 8% ...
+正在处理: AN201903191307421891_92_1 (难度: hard)
+生成摘要: 胡荣达持有三美股份 42.75% 的股权。胡建莉持有三美股份 70% 的股权。飞宇创投持有三美股份 ...
+正在处理: AN201803191106486042_88_1_reproduced2 (难度: hard)
+生成摘要: “袁文辉持有上海爱婴室商务服务股份有限公司 30.74% 的股权。凤怡建持有上海爱婴室商务服务股份有...
+正在处理: AN201702270368243790_60_1 (难度: hard)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202411091640803605_78_1 (难度: hard)
+生成摘要: 青岛市国资委持有城投集团 100% 的股权。城投集团持有双星集团 70% 的股权。双星集团持有伊克斯...
+正在处理: AN201512220012283123_60_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201801021072728925_135_1_reproduced2 (难度: hard)
+生成摘要: 俞婷持有罗睿环 48.00% 的股权。罗睿环持有德邦长青四期 0.30% 的股权。罗睿环持有德邦长青...
+正在处理: AN202501251642553576_117_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201701040238150399_55_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201703210425317796_126_2_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201709170894997460_65_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201206100005282541_52_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202501251642553576_181_1_reproduced2 (难度: hard)
+生成摘要: “曹德源持有江丙坤通电子股份有限公司 90% 的股权。江丙坤通电子股份有限公司持有吴凤风 7.20%...
+正在处理: AN202403041625379637_140_1_reproduced2 (难度: hard)
+生成摘要: 马鞍山钢铁股份有限公司持有马鞍山基业控股投资有限公司 80.00% 的股权。马鞍山基业控股投资有限公...
+正在处理: AN202405161633545574_131_1_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201703210425317796_141_2_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202411091640803605_78_1_reproduced2 (难度: hard)
+生成摘要: 青岛市国资委持有城投集团 100% 的股权。城投集团持有双星集团 70% 的股权。双星集团持有雷娜 ...
+正在处理: AN202501251642553576_117_1 (难度: hard)
+生成摘要: “贺贤汉持有上海新锦华企业管理咨询有限公司 100% 的股权。上海新锦华企业管理咨询有限公司持有贺贤...
+正在处理: AN201603070013799031_105_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202411091640803605_78_1_reproduced1 (难度: hard)
+生成摘要: 青岛市国资委持有城投集团 100% 的股权。城投集团持有双星集团 70% 的股权。双星集团持有海骏国...
+正在处理: AN202501251642553576_189_1_reproduced2 (难度: hard)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201704240528362644_87_2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202403041625379637_140_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201705030551860447_137_1 (难度: hard)
+生成摘要: “金盛公司 持有 江苏海润制冷设备有限公司 25.59% 的股权。光大控股 持有 江苏海润制冷设备有...
+正在处理: AN201512220012283123_60_1_reproduced2 (难度: hard)
+生成摘要: “大連中山友好店 持有 北京乾景园林股份有限公司 20% 的股权。鼎元汇丰 持有 北京乾景园林股份有...
+正在处理: AN202403041625379637_138_1 (难度: hard)
+生成摘要: 马鞍山海螺水泥股份有限公司持有马鞍山海螺型材投资控股有限公司 80.00% 的股权。马鞍山海螺型材投...
+正在处理: AN201511300011613392_63_1_reproduced2 (难度: hard)
+生成摘要: 顾翔持有道森油气 59.156% 的股权。岑英持有道森油气 20% 的股权。薛蕾天持有道森油气 10...
+正在处理: AN201803191106486042_88_1_reproduced1 (难度: hard)
+生成摘要: “上海爱婴室商务服务股份有限公司持有上海亲蓓 100.00% 的股权。上海亲蓓持有南通星爱 51.4...
+正在处理: AN201505010009458158_72_1_reproduced2 (难度: hard)
+生成摘要: 方琳持有莱芜投资100%的股权。莱芜投资持有香港金维100%的股权。香港金维持有莱克电气股份有限公司...
+正在处理: AN201703210425317796_141_2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201703060388426619_64_2 (难度: hard)
+生成摘要: 徐世中持有元翔投资100%的股权。元翔投资持有福石科技54.14%的股权。福石科技持有梦工厂100%...
+正在处理: AN201206100005282541_52_1_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201712041062287432_118_1_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201801221080679062_78_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201708220820696305_84_2 (难度: hard)
+生成摘要: “吴小翔持有苏州市建筑科学研究院集团股份有限公司 12.18% 的股权。王惠明持有苏州市建筑科学研究...
+正在处理: AN201603070013799031_105_1_reproduced2 (难度: hard)
+生成摘要: 广州白云电气投资有限公司持有广州白云电气集团有限公司 90% 的股权。广州白云电气集团有限公司持有广...
+正在处理: AN201711010997649466_98_2_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201707240741082869_81_2 (难度: hard)
+生成摘要: “最终控股股东 A 持有 B 公司 23.81% 的股份。B 公司持有 C 公司 33.99% 的股...
+正在处理: AN201709260913011650_65_2 (难度: hard)
+生成摘要: 杨延持有金辰投资37.48%的股权。孟凡杰等36名自然人持有金辰投资62.52%的股权。金辰投资持有...
+正在处理: AN201703210425317796_126_2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201801221080679062_78_1 (难度: hard)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202403041625379637_183_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202411091640803605_90_1_reproduced2 (难度: hard)
+生成摘要: “青岛市国资委持有城投集团 100% 的股权。城投集团持有双星集团 76% 的股权。双星集团持有任鑫...
+正在处理: AN201703060388426619_64_2_reproduced1 (难度: hard)
+生成摘要: 徐世中持有元翔投资100%的股权。元翔投资持有福石科技有限公司51.30%的股权。福石科技有限公司持...
+正在处理: AN201511300011613392_63_1 (难度: hard)
+生成摘要: 舒志高持有道森油气 59.156% 的股权。邹利明持有道森油气 20% 的股权。乔罗刚持有道森油气 ...
+正在处理: AN201206100005282541_52_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202403041625379637_158_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201712041062287432_118_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201511300011613392_63_1_reproduced1 (难度: hard)
+生成摘要: 吴浩刚持有道森油气 59.156% 的股权。  
+吴浩刚持有道森科技 20% 的股权。  
+赵瑾持有...
+正在处理: AN201710080939832634_72_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201801291083703484_107_2 (难度: hard)
+生成摘要: 姚章奎（实控人）持有河北养元智汇饮品股份有限公司 34.87% 的股权。姚章奎（实控人）通过一致行动...
+正在处理: AN201901131284463222_78_1 (难度: hard)
+生成摘要: 唐群科持有北京湘衡信泰投资中心（有限合伙）14.4%的股权。北京湘衡信泰投资中心（有限合伙）持有无锡...
+正在处理: AN201702210355872433_74_1_reproduced1 (难度: hard)
+生成摘要: “圣龙集团持有沃美环境 30.00% 的股权。沃美环境持有圣达尔投资 1.00% 的股权。圣龙集团持...
+正在处理: AN201702210355872433_74_1_reproduced2 (难度: hard)
+生成摘要: “圣龙集团持有沃尔沃环境 30.00% 的股权。沃尔沃环境持有圣达菲投资 1.00% 的股权。圣达菲...
+正在处理: AN202204221560874899_112_1_reproduced1 (难度: hard)
+生成摘要: “中国航空工业集团有限公司持有中国航空工业股份有限公司 57.11% 的股权。中国航空工业股份有限公...
+正在处理: AN201503110008719933_98_1_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202403041625379637_183_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201505010009458158_72_1_reproduced1 (难度: hard)
+生成摘要: 余佳持有莱克投资100%的股权。莱克投资持有莱克电气股份有限公司51%的股权。香港金维持有莱克电气股...
+正在处理: AN201805091140663472_179_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201603070013799031_105_1 (难度: hard)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201710290990138940_78_1 (难度: hard)
+生成摘要: “缪昌文、刘加平、张建雄持有建科院 34.00% 的股权。建科院持有发行人 36.41% 的股权。缪...
+正在处理: AN201704260533856140_91_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201703210425317796_141_2_reproduced2 (难度: hard)
+生成摘要: “最终控股股东 A 持有 B 公司 2% 的股份。B 公司持有 C 公司 98% 的股份。C 公司持...
+正在处理: AN201801221080679062_78_1_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202403041625379637_158_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201711010997649466_74_2_reproduced1 (难度: hard)
+生成摘要: “严珂持有帕莱赛股份 4.5389% 的股权。朱然静持有帕莱赛股份 4.9963% 的股权。邹泽香持...
+正在处理: AN202411091640803605_90_1 (难度: hard)
+生成摘要: “青岛市国资委持有城投集团 100% 的股权。城投集团持有双星集团 76% 的股权。双星集团持有伊克...
+正在处理: AN201407220006404728_112_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201707060699886855_88_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202204221560874899_112_1_reproduced2 (难度: hard)
+生成摘要: “中国航空工业集团有限公司持有中国航空工业股份有限公司 57.11% 的股权。中国航空工业股份有限公...
+正在处理: AN201401140004972229_71_1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202501251642553576_189_1 (难度: hard)
+生成摘要: 王满龙持有王宝珍 30% 的股权。王宝珍持有岳修真 5% 的股权。岳修真持有姚一香 5% 的股权。姚...
+正在处理: AN201703060388426619_64_2_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201703210425317796_126_2_reproduced1 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201612260219288060_101_1_reproduced1 (难度: hard)
+生成摘要: 邹浩持有均瑶投资10%的股权。昌涵持有均瑶投资90%的股权。邹涵嘉持有安赛控股63%的股权。安赛控股...
+正在处理: AN201703220428974523_77_2 (难度: hard)
+生成摘要: 李江持有张改仙 0.22% 的股权。  
+张改仙持有赵侠 0.22% 的股权。  
+赵侠持有顾维明 ...
+正在处理: AN201610270031678793_96_1_reproduced2 (难度: hard)
+推理错误: CUDA out of memory. Tried to allocate 42.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 25.62 MiB is free. Including non-PyTorch memory, this process has 23.48 GiB memory in use. Of the allocated memory 23.00 GiB is allocated by PyTorch, and 33.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201707060699886855_88_1_reproduced2 (难度: hard)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.

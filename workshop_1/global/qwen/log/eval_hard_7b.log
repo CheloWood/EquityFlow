@@ -1,0 +1,239 @@
+nohup: ignoring input
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+正在加载裁判模型...
+Loading checkpoint shards:   0%|          | 0/17 [00:00<?, ?it/s]Loading checkpoint shards:   6%|▌         | 1/17 [00:02<00:42,  2.66s/it]Loading checkpoint shards:  12%|█▏        | 2/17 [00:06<00:48,  3.22s/it]Loading checkpoint shards:  18%|█▊        | 3/17 [00:09<00:47,  3.39s/it]Loading checkpoint shards:  24%|██▎       | 4/17 [00:13<00:44,  3.44s/it]Loading checkpoint shards:  29%|██▉       | 5/17 [00:16<00:41,  3.46s/it]Loading checkpoint shards:  35%|███▌      | 6/17 [00:20<00:38,  3.47s/it]Loading checkpoint shards:  41%|████      | 7/17 [00:23<00:34,  3.48s/it]Loading checkpoint shards:  47%|████▋     | 8/17 [00:27<00:31,  3.47s/it]Loading checkpoint shards:  53%|█████▎    | 9/17 [00:30<00:27,  3.43s/it]Loading checkpoint shards:  59%|█████▉    | 10/17 [00:34<00:24,  3.46s/it]Loading checkpoint shards:  65%|██████▍   | 11/17 [00:37<00:20,  3.48s/it]Loading checkpoint shards:  71%|███████   | 12/17 [00:41<00:17,  3.50s/it]Loading checkpoint shards:  76%|███████▋  | 13/17 [00:44<00:14,  3.51s/it]Loading checkpoint shards:  82%|████████▏ | 14/17 [00:48<00:10,  3.57s/it]Loading checkpoint shards:  88%|████████▊ | 15/17 [00:52<00:07,  3.59s/it]Loading checkpoint shards:  94%|█████████▍| 16/17 [00:55<00:03,  3.61s/it]Loading checkpoint shards: 100%|██████████| 17/17 [00:57<00:00,  3.07s/it]Loading checkpoint shards: 100%|██████████| 17/17 [00:57<00:00,  3.39s/it]
+裁判模型加载完成！
+正在评估: AN201704260533856140_91_1_reproduced1
+  分数: coverage=65, accuracy=60, topology=70, overall=65.05
+正在评估: AN201901131284463222_78_1_reproduced2
+  分数: coverage=50, accuracy=70, topology=60, overall=60.00
+正在评估: AN201702210355872433_74_1
+  分数: coverage=70, accuracy=70, topology=85, overall=75.10
+正在评估: AN201612260219288060_101_1
+  分数: coverage=100, accuracy=100, topology=100, overall=100.00
+正在评估: AN201903191307421891_92_1
+  分数: coverage=60, accuracy=100, topology=85, overall=81.70
+正在评估: AN201803191106486042_88_1_reproduced2
+  分数: coverage=70, accuracy=90, topology=80, overall=80.00
+正在评估: AN201702270368243790_60_1
+  分数: coverage=60, accuracy=70, topology=75, overall=68.40
+正在评估: AN202411091640803605_78_1
+  分数: coverage=70, accuracy=70, topology=90, overall=76.80
+正在评估: AN201512220012283123_60_1_reproduced1
+  分数: coverage=50, accuracy=50, topology=70, overall=56.80
+正在评估: AN201801021072728925_135_1_reproduced2
+  分数: coverage=70, accuracy=80, topology=75, overall=75.00
+正在评估: AN202501251642553576_117_1_reproduced1
+  分数: coverage=60, accuracy=0, topology=0, overall=19.80
+正在评估: AN201701040238150399_55_1
+  分数: coverage=70, accuracy=80, topology=75, overall=75.00
+正在评估: AN201703210425317796_126_2_reproduced2
+  分数: coverage=55, accuracy=50, topology=60, overall=55.05
+正在评估: AN201709170894997460_65_1
+  分数: coverage=40, accuracy=50, topology=60, overall=50.10
+正在评估: AN201206100005282541_52_1
+  分数: coverage=60, accuracy=100, topology=75, overall=78.30
+正在评估: AN202501251642553576_181_1_reproduced2
+  分数: coverage=40, accuracy=60, topology=90, overall=63.60
+正在评估: AN202403041625379637_140_1_reproduced2
+  分数: coverage=55, accuracy=60, topology=75, overall=63.45
+正在评估: AN202405161633545574_131_1_reproduced2
+  分数: coverage=55, accuracy=70, topology=60, overall=61.65
+正在评估: AN201703210425317796_141_2_reproduced1
+  分数: coverage=55, accuracy=70, topology=70, overall=65.05
+正在评估: AN202411091640803605_78_1_reproduced2
+  分数: coverage=60, accuracy=70, topology=80, overall=70.10
+正在评估: AN202501251642553576_117_1
+  分数: coverage=50, accuracy=50, topology=30, overall=43.20
+正在评估: AN201603070013799031_105_1_reproduced1
+  分数: coverage=70, accuracy=100, topology=85, overall=85.00
+正在评估: AN202411091640803605_78_1_reproduced1
+  分数: coverage=65, accuracy=50, topology=70, overall=61.75
+正在评估: AN202501251642553576_189_1_reproduced2
+  分数: coverage=20, accuracy=80, topology=0, overall=33.00
+正在评估: AN201704240528362644_87_2
+  分数: coverage=50, accuracy=60, topology=70, overall=60.10
+正在评估: AN202403041625379637_140_1
+  分数: coverage=50, accuracy=70, topology=60, overall=60.00
+正在评估: AN201705030551860447_137_1
+  分数: coverage=70, accuracy=100, topology=80, overall=83.30
+正在评估: AN201512220012283123_60_1_reproduced2
+  分数: coverage=55, accuracy=70, topology=50, overall=58.25
+正在评估: AN202403041625379637_138_1
+  分数: coverage=55, accuracy=70, topology=60, overall=61.65
+正在评估: AN201511300011613392_63_1_reproduced2
+  分数: coverage=55, accuracy=70, topology=85, overall=70.15
+正在评估: AN201803191106486042_88_1_reproduced1
+  分数: coverage=70, accuracy=100, topology=75, overall=81.60
+正在评估: AN201505010009458158_72_1_reproduced2
+  分数: coverage=70, accuracy=70, topology=80, overall=73.40
+正在评估: AN201703210425317796_141_2
+  分数: coverage=60, accuracy=60, topology=70, overall=63.40
+正在评估: AN201703060388426619_64_2
+  分数: coverage=55, accuracy=50, topology=60, overall=55.05
+正在评估: AN201206100005282541_52_1_reproduced2
+  分数: coverage=60, accuracy=90, topology=85, overall=78.40
+正在评估: AN201712041062287432_118_1_reproduced2
+  分数: coverage=70, accuracy=70, topology=85, overall=75.10
+正在评估: AN201801221080679062_78_1_reproduced1
+  分数: coverage=60, accuracy=100, topology=80, overall=80.00
+正在评估: AN201708220820696305_84_2
+  分数: coverage=70, accuracy=100, topology=90, overall=86.70
+正在评估: AN201603070013799031_105_1_reproduced2
+  分数: coverage=70, accuracy=100, topology=100, overall=90.10
+正在评估: AN201711010997649466_98_2_reproduced2
+  分数: coverage=65, accuracy=80, topology=90, overall=78.45
+正在评估: AN201707240741082869_81_2
+  分数: coverage=45, accuracy=70, topology=50, overall=54.95
+正在评估: AN201709260913011650_65_2
+  分数: coverage=75, accuracy=80, topology=90, overall=81.75
+正在评估: AN201703210425317796_126_2
+  分数: coverage=70, accuracy=50, topology=70, overall=63.40
+正在评估: AN201801221080679062_78_1
+  分数: coverage=65, accuracy=100, topology=90, overall=85.05
+正在评估: AN202403041625379637_183_1_reproduced1
+  分数: coverage=55, accuracy=40, topology=30, overall=41.55
+正在评估: AN202411091640803605_90_1_reproduced2
+  分数: coverage=65, accuracy=50, topology=70, overall=61.75
+正在评估: AN201703060388426619_64_2_reproduced1
+  分数: coverage=55, accuracy=50, topology=60, overall=55.05
+正在评估: AN201511300011613392_63_1
+  分数: coverage=70, accuracy=80, topology=90, overall=80.10
+正在评估: AN201206100005282541_52_1_reproduced1
+  分数: coverage=65, accuracy=90, topology=70, overall=74.95
+正在评估: AN202403041625379637_158_1_reproduced1
+  分数: coverage=55, accuracy=70, topology=60, overall=61.65
+正在评估: AN201712041062287432_118_1
+  分数: coverage=70, accuracy=80, topology=90, overall=80.10
+正在评估: AN201511300011613392_63_1_reproduced1
+  分数: coverage=70, accuracy=80, topology=85, overall=78.40
+正在评估: AN201710080939832634_72_1
+  分数: coverage=50, accuracy=80, topology=70, overall=66.70
+正在评估: AN201801291083703484_107_2
+  分数: coverage=70, accuracy=85, topology=85, overall=80.05
+正在评估: AN201901131284463222_78_1
+  分数: coverage=60, accuracy=40, topology=60, overall=53.40
+正在评估: AN201702210355872433_74_1_reproduced1
+  分数: coverage=50, accuracy=70, topology=70, overall=63.40
+正在评估: AN201702210355872433_74_1_reproduced2
+  分数: coverage=60, accuracy=80, topology=85, overall=75.10
+正在评估: AN202204221560874899_112_1_reproduced1
+  分数: coverage=55, accuracy=80, topology=70, overall=68.35
+正在评估: AN201503110008719933_98_1_reproduced1
+  分数: coverage=65, accuracy=70, topology=80, overall=71.75
+正在评估: AN202403041625379637_183_1
+  分数: coverage=40, accuracy=0, topology=0, overall=13.20
+正在评估: AN201505010009458158_72_1_reproduced1
+  分数: coverage=50, accuracy=50, topology=60, overall=53.40
+正在评估: AN201805091140663472_179_1
+  分数: coverage=70, accuracy=80, topology=85, overall=78.40
+正在评估: AN201603070013799031_105_1
+  分数: coverage=70, accuracy=100, topology=100, overall=90.10
+正在评估: AN201710290990138940_78_1
+  分数: coverage=60, accuracy=70, topology=50, overall=59.90
+正在评估: AN201704260533856140_91_1
+  分数: coverage=65, accuracy=60, topology=70, overall=65.05
+正在评估: AN201703210425317796_141_2_reproduced2
+  分数: coverage=50, accuracy=60, topology=70, overall=60.10
+正在评估: AN201801221080679062_78_1_reproduced2
+  分数: coverage=60, accuracy=100, topology=85, overall=81.70
+正在评估: AN202403041625379637_158_1
+  分数: coverage=65, accuracy=80, topology=60, overall=68.25
+正在评估: AN201711010997649466_74_2_reproduced1
+  分数: coverage=50, accuracy=80, topology=60, overall=63.30
+正在评估: AN202411091640803605_90_1
+  分数: coverage=65, accuracy=80, topology=70, overall=71.65
+正在评估: AN201407220006404728_112_1
+  分数: coverage=55, accuracy=60, topology=70, overall=61.75
+正在评估: AN201707060699886855_88_1
+  分数: coverage=40, accuracy=50, topology=50, overall=46.70
+正在评估: AN202204221560874899_112_1_reproduced2
+  分数: coverage=60, accuracy=60, topology=80, overall=66.80
+正在评估: AN201401140004972229_71_1
+  分数: coverage=50, accuracy=70, topology=70, overall=63.40
+正在评估: AN202501251642553576_189_1
+  分数: coverage=55, accuracy=60, topology=85, overall=66.85
+正在评估: AN201703060388426619_64_2_reproduced2
+  分数: coverage=60, accuracy=40, topology=70, overall=56.80
+正在评估: AN201703210425317796_126_2_reproduced1
+  分数: coverage=70, accuracy=70, topology=80, overall=73.40
+正在评估: AN201612260219288060_101_1_reproduced1
+  分数: coverage=70, accuracy=100, topology=85, overall=85.00
+正在评估: AN201703220428974523_77_2
+  分数: coverage=60, accuracy=80, topology=85, overall=75.10
+正在评估: AN201610270031678793_96_1_reproduced2
+  分数: coverage=60, accuracy=70, topology=60, overall=63.30
+正在评估: AN201707060699886855_88_1_reproduced2
+  分数: coverage=60, accuracy=70, topology=70, overall=66.70
+正在评估: AN201505010009458158_72_1
+  分数: coverage=60, accuracy=80, topology=70, overall=70.00
+正在评估: AN201512220012283123_60_1
+  分数: coverage=55, accuracy=70, topology=50, overall=58.25
+正在评估: AN201711010997649466_98_2
+  分数: coverage=70, accuracy=80, topology=85, overall=78.40
+正在评估: AN201612260219288060_101_1_reproduced2
+  分数: coverage=80, accuracy=70, topology=90, overall=80.10
+正在评估: AN202204221560874899_112_1
+  分数: coverage=55, accuracy=80, topology=60, overall=64.95
+正在评估: AN201708300839969018_76_1
+  分数: coverage=60, accuracy=80, topology=70, overall=70.00
+正在评估: AN202405161633545574_131_1_reproduced1
+  分数: coverage=70, accuracy=70, topology=80, overall=73.40
+正在评估: AN202501251642553576_181_1_reproduced1
+  分数: coverage=40, accuracy=30, topology=20, overall=29.90
+正在评估: AN201503110008719933_98_1
+  分数: coverage=60, accuracy=60, topology=60, overall=60.00
+正在评估: AN201903191307421891_92_1_reproduced1
+  分数: coverage=70, accuracy=80, topology=90, overall=80.10
+正在评估: AN201903191307421891_92_1_reproduced2
+  分数: coverage=70, accuracy=80, topology=90, overall=80.10
+正在评估: AN202501251642553576_181_1
+  分数: coverage=55, accuracy=60, topology=60, overall=58.35
+正在评估: AN202411091640803605_90_1_reproduced1
+  分数: coverage=50, accuracy=30, topology=60, overall=46.80
+正在评估: AN201702270368243790_60_1_reproduced2
+  分数: coverage=60, accuracy=80, topology=80, overall=73.40
+正在评估: AN201803191106486042_88_1
+  分数: coverage=70, accuracy=100, topology=85, overall=85.00
+正在评估: AN201704260533856140_91_1_reproduced2
+  分数: coverage=50, accuracy=70, topology=75, overall=65.10
+正在评估: AN202403041625379637_158_1_reproduced2
+  分数: coverage=65, accuracy=70, topology=70, overall=68.35
+正在评估: AN201711010997649466_74_2
+  分数: coverage=65, accuracy=70, topology=80, overall=71.75
+正在评估: AN202501251642553576_302_1
+  分数: coverage=60, accuracy=70, topology=80, overall=70.10
+正在评估: AN201801021072728925_135_1_reproduced1
+  分数: coverage=70, accuracy=70, topology=85, overall=75.10
+正在评估: AN201804021115662187_127_1
+  分数: coverage=70, accuracy=100, topology=90, overall=86.70
+正在评估: AN201702270368243790_60_1_reproduced1
+  分数: coverage=65, accuracy=80, topology=75, overall=73.35
+正在评估: AN202307141592294353_77_1
+  分数: coverage=85, accuracy=90, topology=90, overall=88.35
+正在评估: AN201711010997649466_74_2_reproduced2
+  分数: coverage=55, accuracy=80, topology=60, overall=64.95
+正在评估: AN201610270031678793_96_1_reproduced1
+  分数: coverage=65, accuracy=80, topology=90, overall=78.45
+正在评估: AN201707300758248985_86_2
+  分数: coverage=65, accuracy=90, topology=80, overall=78.35
+正在评估: AN202405161633545574_131_1
+  分数: coverage=50, accuracy=80, topology=70, overall=66.70
+正在评估: AN201801021072728925_135_1
+  分数: coverage=65, accuracy=70, topology=80, overall=71.75
+正在评估: AN201610270031678793_96_1
+  分数: coverage=40, accuracy=70, topology=30, overall=46.50
+正在评估: AN202403041625379637_260_1
+  分数: coverage=70, accuracy=100, topology=85, overall=85.00
+正在评估: AN201712041062287432_118_1_reproduced1
+  分数: coverage=50, accuracy=70, topology=80, overall=66.80
+正在评估: AN202403041625379637_183_1_reproduced2
+  分数: coverage=40, accuracy=50, topology=20, overall=36.50
+
+===== 评估统计（100分制） =====
+有效样本数: 113
+平均覆盖率得分: 60.31
+平均准确率得分: 71.73
+平均拓扑逻辑得分: 70.97
+平均综合总分 (Coverage×0.33 + Accuracy×0.33 + Topology×0.34): 67.70
+结果已保存至: /data/wufanghao/AAAI_2025/benchmark/workshop_1/global/qwen/result/judge_evaluation_result_hard_7b.json

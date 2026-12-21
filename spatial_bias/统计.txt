@@ -1,0 +1,15 @@
+---------------------------------------
+Difficulty: easy
+Total edges: 2816
+Conflict edges: 1952
+Avg GT rank in conflict: 3.5881147540983607
+---------------------------------------
+Difficulty: medium
+Total edges: 2277
+Conflict edges: 1916
+Avg GT rank in conflict: 5.558455114822547
+---------------------------------------
+Difficulty: hard
+Total edges: 2807
+Conflict edges: 2464
+Avg GT rank in conflict: 8.89935064935065

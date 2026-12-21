@@ -1,0 +1,59 @@
+{
+    "relations": [
+        {
+            "持有人名称": "Pang Kee Chan Hebert",
+            "被持标的名称": "Victory Summit Investments Limited",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "Victory Summit Investments Limited",
+            "被持标的名称": "New Horizon Capital PartnersIII Ltd.",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "New Horizon Capital PartnersIII Ltd.",
+            "被持标的名称": "New Horizon Capital，III L.P.",
+            "持有比例%": 2.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "有限合伙人",
+            "被持标的名称": "New Horizon Capital，III L.P.",
+            "持有比例%": 98.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "New Horizon Capital，III L.P.",
+            "被持标的名称": "A11 Wit Investment Limited",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        },
+        {
+            "持有人名称": "Pang Kee Chan Hebert",
+            "被持标的名称": "VictorySummit InvestmentsLimited",
+            "持有比例%": 100.0,
+            "所属连线说明": null,
+            "所属分组说明": null,
+            "是否GP": null,
+            "是否LP": null
+        }
+    ],
+    "groups": []
+}

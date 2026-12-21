@@ -1,0 +1,1614 @@
+nohup: ignoring input
+目标难度: easy
+目标难度 easy 包含 452 张图片
+Loading tokenizer...
+Loading model...
+FlashAttention2 is not installed.
+Loading checkpoint shards:   0%|          | 0/16 [00:00<?, ?it/s]Loading checkpoint shards:   6%|▋         | 1/16 [00:11<02:56, 11.77s/it]Loading checkpoint shards:  12%|█▎        | 2/16 [00:23<02:40, 11.46s/it]Loading checkpoint shards:  19%|█▉        | 3/16 [00:33<02:25, 11.19s/it]Loading checkpoint shards:  25%|██▌       | 4/16 [00:44<02:11, 10.93s/it]Loading checkpoint shards:  31%|███▏      | 5/16 [00:54<01:57, 10.68s/it]Loading checkpoint shards:  38%|███▊      | 6/16 [01:05<01:45, 10.58s/it]Loading checkpoint shards:  44%|████▍     | 7/16 [01:15<01:34, 10.48s/it]Loading checkpoint shards:  50%|█████     | 8/16 [01:25<01:23, 10.43s/it]Loading checkpoint shards:  56%|█████▋    | 9/16 [01:35<01:12, 10.39s/it]Loading checkpoint shards:  62%|██████▎   | 10/16 [01:46<01:02, 10.41s/it]Loading checkpoint shards:  69%|██████▉   | 11/16 [01:56<00:52, 10.42s/it]Loading checkpoint shards:  75%|███████▌  | 12/16 [02:07<00:41, 10.46s/it]Loading checkpoint shards:  81%|████████▏ | 13/16 [02:19<00:32, 10.90s/it]Loading checkpoint shards:  88%|████████▊ | 14/16 [02:32<00:23, 11.52s/it]Loading checkpoint shards:  94%|█████████▍| 15/16 [02:45<00:11, 11.92s/it]Loading checkpoint shards: 100%|██████████| 16/16 [02:54<00:00, 11.06s/it]Loading checkpoint shards: 100%|██████████| 16/16 [02:54<00:00, 10.88s/it]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+InternVLChatConfig {
+  "_attn_implementation_autoset": true,
+  "_commit_hash": null,
+  "architectures": [
+    "InternVLChatModel"
+  ],
+  "auto_map": {
+    "AutoConfig": "configuration_internvl_chat.InternVLChatConfig",
+    "AutoModel": "modeling_internvl_chat.InternVLChatModel",
+    "AutoModelForCausalLM": "modeling_internvl_chat.InternVLChatModel"
+  },
+  "downsample_ratio": 0.5,
+  "dynamic_image_size": true,
+  "force_image_size": 448,
+  "llm_config": {
+    "_attn_implementation_autoset": true,
+    "_name_or_path": "/root/codespace/checkpoints/Qwen3-32B",
+    "add_cross_attention": false,
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bad_words_ids": null,
+    "begin_suppress_tokens": null,
+    "bos_token_id": 151643,
+    "chunk_size_feed_forward": 0,
+    "cross_attention_hidden_size": null,
+    "debug": false,
+    "decoder_start_token_id": null,
+    "diversity_penalty": 0.0,
+    "do_sample": false,
+    "early_stopping": false,
+    "encoder_no_repeat_ngram_size": 0,
+    "eos_token_id": 151645,
+    "ep_size": 1,
+    "exponential_decay_length_penalty": null,
+    "finetuning_task": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 5120,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "initializer_range": 0.02,
+    "intermediate_size": 25600,
+    "is_decoder": false,
+    "is_encoder_decoder": false,
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "length_penalty": 1.0,
+    "max_length": 20,
+    "max_position_embeddings": 40960,
+    "max_window_layers": 64,
+    "micro_forward": false,
+    "min_length": 0,
+    "model_type": "qwen3",
+    "no_repeat_ngram_size": 0,
+    "num_attention_heads": 64,
+    "num_beam_groups": 1,
+    "num_beams": 1,
+    "num_hidden_layers": 64,
+    "num_key_value_heads": 8,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "pad_token_id": null,
+    "prefix": null,
+    "problem_type": null,
+    "pruned_heads": {},
+    "remove_invalid_values": false,
+    "repetition_penalty": 1.0,
+    "return_dict": true,
+    "return_dict_in_generate": false,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": null,
+    "rope_theta": 1000000,
+    "sep_token_id": null,
+    "skip_checkpoint": false,
+    "sliding_window": null,
+    "suppress_tokens": null,
+    "task_specific_params": null,
+    "temperature": 1.0,
+    "tf_legacy_loss": false,
+    "tie_encoder_decoder": false,
+    "tie_word_embeddings": false,
+    "tokenizer_class": null,
+    "top_k": 50,
+    "top_p": 1.0,
+    "torch_dtype": "bfloat16",
+    "torchscript": false,
+    "transformers_version": "4.51.0",
+    "typical_p": 1.0,
+    "use_bfloat16": false,
+    "use_cache": false,
+    "use_deepep": true,
+    "use_sliding_window": false,
+    "vocab_size": 151936
+  },
+  "max_dynamic_patch": 12,
+  "min_dynamic_patch": 1,
+  "model_type": "internvl_chat",
+  "pad2square": false,
+  "ps_version": "v2",
+  "select_layer": -1,
+  "template": "internvl2_5",
+  "tie_word_embeddings": false,
+  "torch_dtype": "float16",
+  "transformers_version": null,
+  "use_backbone_lora": 0,
+  "use_llm_lora": 0,
+  "use_thumbnail": true,
+  "vision_config": {
+    "_attn_implementation_autoset": true,
+    "_name_or_path": "OpenGVLab/InternViT-6B-448px-V2_5",
+    "add_cross_attention": false,
+    "architectures": [
+      "InternVisionModel"
+    ],
+    "attention_dropout": 0.0,
+    "auto_map": {
+      "AutoConfig": "configuration_intern_vit.InternVisionConfig",
+      "AutoModel": "modeling_intern_vit.InternVisionModel"
+    },
+    "bad_words_ids": null,
+    "begin_suppress_tokens": null,
+    "bos_token_id": null,
+    "chunk_size_feed_forward": 0,
+    "cross_attention_hidden_size": null,
+    "decoder_start_token_id": null,
+    "diversity_penalty": 0.0,
+    "do_sample": false,
+    "drop_path_rate": 0.4,
+    "dropout": 0.0,
+    "early_stopping": false,
+    "encoder_no_repeat_ngram_size": 0,
+    "eos_token_id": null,
+    "exponential_decay_length_penalty": null,
+    "finetuning_task": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "hidden_act": "gelu",
+    "hidden_size": 3200,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "image_size": 448,
+    "initializer_factor": 0.1,
+    "initializer_range": 1e-10,
+    "intermediate_size": 12800,
+    "is_decoder": false,
+    "is_encoder_decoder": false,
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "layer_norm_eps": 1e-06,
+    "length_penalty": 1.0,
+    "max_length": 20,
+    "min_length": 0,
+    "model_type": "intern_vit_6b",
+    "no_repeat_ngram_size": 0,
+    "norm_type": "rms_norm",
+    "num_attention_heads": 25,
+    "num_beam_groups": 1,
+    "num_beams": 1,
+    "num_channels": 3,
+    "num_hidden_layers": 45,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "pad_token_id": null,
+    "patch_size": 14,
+    "prefix": null,
+    "problem_type": null,
+    "pruned_heads": {},
+    "qk_normalization": true,
+    "qkv_bias": false,
+    "remove_invalid_values": false,
+    "repetition_penalty": 1.0,
+    "return_dict": true,
+    "return_dict_in_generate": false,
+    "sep_token_id": null,
+    "suppress_tokens": null,
+    "task_specific_params": null,
+    "temperature": 1.0,
+    "tf_legacy_loss": false,
+    "tie_encoder_decoder": false,
+    "tie_word_embeddings": true,
+    "tokenizer_class": null,
+    "top_k": 50,
+    "top_p": 1.0,
+    "torch_dtype": "bfloat16",
+    "torchscript": false,
+    "transformers_version": "4.51.0",
+    "typical_p": 1.0,
+    "use_bfloat16": true,
+    "use_fa3": true,
+    "use_flash_attn": false
+  }
+}
+
+AutoImageProcessor failed: /data/wufanghao/LLM_models/models/OpenGVLab--InternVL3_5-38B-Instruct/snapshots/master does not appear to have a file named preprocessor_config.json. Checkout 'https://huggingface.co//data/wufanghao/LLM_models/models/OpenGVLab--InternVL3_5-38B-Instruct/snapshots/master/tree/main' for available files., using CLIPImageProcessor manually.
+正在处理: AN202306301591945004_174_1 (难度: easy)
+生成摘要: “四川省能投风电开发有限公司持有四川省能投美姑新能源开发有限公司 51.00% 的股权。成都明永投资...
+正在处理: AN202410301640601609_103_1 (难度: easy)
+生成摘要: 李青霖持有天蓬投资60%的股权。曹群持有天蓬投资40%的股权。天蓬投资持有上海迈瑞1.0014%的股...
+正在处理: AN201503110008719933_105_1_reproduced1 (难度: easy)
+生成摘要: 昌远持有腾龙科技 55% 的股权。  
+金珊然持有腾龙科技 45% 的股权。  
+窦梅子持有鑫盛富茂...
+正在处理: AN202501251642553576_345_1_reproduced1 (难度: easy)
+生成摘要: “喻建持有上海欣余企业管理合伙企业（有限合伙）66.67% 的股权。史珊志持有上海欣余企业管理合伙企...
+正在处理: AN201504120009168087_68_1_reproduced1 (难度: easy)
+生成摘要: 李婧持有盛洋电器 70% 的股权。俞建持有盛洋电器 30% 的股权。其余70名自然人股东持有盛洋电器...
+正在处理: AN202501251642553576_185_1_reproduced1 (难度: easy)
+生成摘要: 陈轩持有宁波志敏企业管理合伙企业（有限合伙）35.39%的股权。章平刚持有宁波志敏企业管理合伙企业（...
+正在处理: AN202501251642553576_135_1 (难度: easy)
+生成摘要: 王旭福持有陈永刚 60% 的股权。陈永刚持有华亿天成（北京）信息咨询有限公司 40% 的股权。
+
+华...
+正在处理: AN201702270368243790_80_1_reproduced2 (难度: easy)
+生成摘要: 倪建持有东大控股 99.2% 的股权。东大控股持有东大市政 100% 的股权。东大市政持有东吴咨询 ...
+正在处理: AN202302171583295624_87_1_reproduced1 (难度: easy)
+生成摘要: 实际控制人持有章佳 99% 的股权，持有费涵雅 1% 的股权。章佳和费涵雅共同持有韶融投资 100%...
+正在处理: AN202302271583833776_110_1_reproduced2 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: 灵娜子持有北京智芯互联半导体科技有限公司 40.39% 的股权。潘逸雅持有北京智芯互联半导体科技有限...
+正在处理: AN201612080172019834_54_1_reproduced1 (难度: easy)
+生成摘要: “钱子萍持有武汉艾特塑纸包装有限公司 46.40% 的股权。谢子惠持有武汉艾特塑纸包装有限公司 33...
+正在处理: AN202412301641477144_96_1_reproduced2 (难度: easy)
+生成摘要: 何勇持有广州谦诚投资集团有限公司 27.65% 的股权。广州谦诚投资集团有限公司持有广州谦诚投资管理...
+正在处理: AN202210261579483178_96_1_reproduced1 (难度: easy)
+生成摘要: 俞怡媛持有井冈山兴橙 40.83% 的股权。倪建持有井冈山兴橙 42.50% 的股权。孔玲持有井冈山...
+正在处理: AN201702200354248098_66_1_reproduced2 (难度: easy)
+生成摘要: 姜梦持有北京海量数据技术股份有限公司 41.18% 的股权。蒋林持有北京海量数据技术股份有限公司 4...
+正在处理: AN202406291637057600_66_1 (难度: easy)
+生成摘要: 刘振勇持有 上海威固特科技股份有限公司 100% 的股权。上海威固特科技股份有限公司持有 深圳市佳捷...
+正在处理: AN202302201583393052_96_1 (难度: easy)
+生成摘要: 陈劲松持有厦门鹭意彩色母粒有限公司 62.9999% 的股权。李新勇持有厦门鹭意彩色母粒有限公司 1...
+正在处理: AN202412301641477144_122_1_reproduced2 (难度: easy)
+生成摘要: 沈子洁持有广州诺斯投资集团有限公司 27.65% 的股权。广州诺斯投资集团有限公司持有广州诺斯投资控...
+正在处理: AN202501251642553576_348_1 (难度: easy)
+生成摘要: “吴一晖持有宁波俯拾仰取企业管理合伙企业（有限合伙）70% 的股权。宁波俯拾仰取企业管理合伙企业（有...
+正在处理: AN202412301641477144_122_1 (难度: easy)
+生成摘要: “陈振彬持有广州诺斯投资集团有限公司 27.65% 的股权。广州诺斯投资集团有限公司持有广州诺斯投资...
+正在处理: AN202412301641477144_183_1 (难度: easy)
+生成摘要: 王俊生持有珠海横琴君道智创科技有限公司 37.50% 的股权。珠海横琴君道智创科技有限公司持有深圳创...
+正在处理: AN202501251642553576_244_1_reproduced2 (难度: easy)
+生成摘要: 陶逸彩持有上海同祺投资管理有限公司 80% 的股权。廉华持有上海同祺投资管理有限公司 20% 的股权...
+正在处理: AN202305221587050969_115_1 (难度: easy)
+生成摘要: 国务院国资委持有招商局集团 100% 的股权。招商局集团持有招商局轮船 100% 的股权。招商局轮船...
+正在处理: AN202405311635051110_93_1_reproduced2 (难度: easy)
+生成摘要: 孔玉毅持有宁德大北 70.00% 的股权。伍怡持有宁德大北 30.00% 的股权。宁德大北持有郑琳嫣...
+正在处理: AN202205231567421544_112_1_reproduced2 (难度: easy)
+生成摘要: 浙江省人民政府国有资产监督管理委员会持有浙江省交通投资集团有限公司 90.00% 的股权。浙江省交通...
+正在处理: AN202501251642553576_345_1 (难度: easy)
+生成摘要: 钱惠兴持有上海欣余企业管理合伙企业（有限合伙）66.67%的股权。顾嘉诚持有上海欣余企业管理合伙企业...
+正在处理: AN202302271583833776_104_1_reproduced2 (难度: easy)
+生成摘要: 汤文持有数字之光智慧科技集团有限公司 70% 的股权。倪雅佳持有数字之光智慧科技集团有限公司 30%...
+正在处理: AN202209271578707984_79_1 (难度: easy)
+生成摘要: “淮北市人民政府国有资产监督管理委员会 持有 淮北市建投控股集团有限公司 100% 的股权。淮北市建...
+正在处理: AN202205231567421544_126_2 (难度: easy)
+生成摘要: 钱文胜持有苏州峰毅 58.00% 的股权。陆琦炜持有苏州峰毅 42.00% 的股权。...
+正在处理: AN202501131641904010_99_1 (难度: easy)
+生成摘要: 国务院国资委持有中国通用技术（集团）控股有限责任公司 100% 的股权。中国通用技术（集团）控股有限...
+正在处理: AN202306301591945004_74_1_reproduced2 (难度: easy)
+生成摘要: “伍雅晓持有成都双流逸仙天园房地产开发有限公司 100.00% 的股权。成都双流逸仙天园房地产开发有...
+正在处理: AN202304241585772395_75_1 (难度: easy)
+生成摘要: 王世军持有浙江大知 95.00% 的股权。赫云仙持有浙江大知 5.00% 的股权。浙江大知持有浙江大...
+正在处理: AN202501251642553576_291_1_reproduced2 (难度: easy)
+生成摘要: 陈子瑜持有上海锦程投资管理有限公司 60% 的股权。殷雅佳持有上海锦程投资管理有限公司 20% 的股...
+正在处理: AN202210261579483178_76_1_reproduced1 (难度: easy)
+生成摘要: 陈睿持有杭州长川科技股份有限公司 23.49% 的股权。姜志持有杭州长川科技股份有限公司 57.13...
+正在处理: AN202405311635051110_93_1 (难度: easy)
+生成摘要: 赵庆睿持有宁德大北 70.00% 的股权。任俊涛持有宁德大北 30.00% 的股权。宁德大北持有土生...
+正在处理: AN202404301632063225_179_1_reproduced2 (难度: easy)
+生成摘要: 斐控泰克持有Luxembourg Company 100%的股权。Luxembourg Compan...
+正在处理: AN202303201584416373_90_1 (难度: easy)
+生成摘要: “楚天科技持有楚天飞云 50.9928% 的股权。叶大进持有楚天飞云 26.1935% 的股权。叶田...
+正在处理: AN202412301641477144_206_1 (难度: easy)
+生成摘要: 孙水根持有宁波未毅贸易有限公司 99.50% 的股权。宁波未毅贸易有限公司持有宁波未毅投资有限公司 ...
+正在处理: AN202310121601263405_83_1_reproduced2 (难度: easy)
+生成摘要: 伍琳子持有厦门鹭艺阁企业管理咨询合伙企业（有限合伙）31.00%的股权。苏雅英持有厦门鹭艺阁企业管理...
+正在处理: AN202405311635051110_105_1_reproduced1 (难度: easy)
+生成摘要: 薛彦涵持有宁德大北 70.00% 的股权。苏雅慧持有宁德大北 30.00% 的股权。宁德大北持有尤强...
+正在处理: AN202501251642553576_294_1_reproduced1 (难度: easy)
+生成摘要: 汤伟持有上海德恩资产管理有限公司 100% 的股权。上海德恩资产管理有限公司持有嘉兴瑞麟创业投资合伙...
+正在处理: AN202412301641477144_153_1 (难度: easy)
+生成摘要: 陈锐彬持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺后稷投...
+正在处理: AN202501091641876370_71_1 (难度: easy)
+生成摘要: 陕西省人民政府国有资产监督管理委员会持有长安汇通集团有限责任公司 100% 的股权。陕西省人民政府国...
+正在处理: AN202405311635051110_105_1 (难度: easy)
+生成摘要: 赵庆睿持有宁德大北 70.00% 的股权。任俊涛持有宁德大北 30.00% 的股权。宁德大北持有土生...
+正在处理: AN202412301641477144_140_1 (难度: easy)
+生成摘要: 陈锐彬持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰股权...
+正在处理: AN202304241585772395_80_1 (难度: easy)
+生成摘要: 王世军持有浙江大知 95.00% 的股权。赫云仙持有浙江大知 5.00% 的股权。浙江大知持有大言咨...
+正在处理: AN202412301641477144_168_1_reproduced2 (难度: easy)
+生成摘要: 费翔持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰股权投...
+正在处理: AN201705030551860447_141_1 (难度: easy)
+生成摘要: 江苏海鸥冷却塔股份有限公司持有常州市金坛运盛水处理有限公司 100% 的股权。常州市金坛运盛水处理有...
+正在处理: AN202204221560874899_157_1 (难度: easy)
+生成摘要: “深圳市锐凌无线技术有限公司 持有 锐凌香港 100% 的股权。锐凌香港 持有 锐凌卢森堡 100%...
+正在处理: AN202306131590915716_70_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国黄金集团有限公司 100.00% 的股权。国务院国有资产监督管理...
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+正在处理: AN202209271578707984_90_1_reproduced2 (难度: easy)
+生成摘要: 和晶科技持有和晶智能 68.92% 的股权。安徽新材基金持有和晶智能 12.95% 的股权。淮北中小...
+正在处理: AN202305221587050969_199_1 (难度: easy)
+生成摘要: “深圳市招商前海实业发展有限公司持有深圳市前海蛇口自贸投资发展有限公司 50% 的股权。深圳市前海建...
+正在处理: AN202310301605655038_80_1 (难度: easy)
+生成摘要: 新疆维吾尔自治区国资委持有新疆中泰（集团）有限责任公司94.06%的股权。新疆维吾尔自治区财政厅持有...
+正在处理: AN202205231567421544_112_1 (难度: easy)
+生成摘要: 浙江省人民政府国有资产监督管理委员会持有浙江省交通投资集团有限公司 90.00% 的股权。浙江省交通...
+正在处理: AN202302171583295624_87_1_reproduced2 (难度: easy)
+生成摘要: 实际控制人持有花梅 99% 的股权，持有苏然 1% 的股权。花梅持有韶融投资 50.5% 的股权。韶...
+正在处理: AN202403041625379637_125_1_reproduced2 (难度: easy)
+生成摘要: 俞志霞持有长沙智诚高达企业管理合伙企业（有限合伙）98.27%的股权。潘子雅持有长沙智诚高达企业管理...
+正在处理: AN202403041625379637_198_1 (难度: easy)
+推理错误: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 320.00 KiB is free. Including non-PyTorch memory, this process has 21.34 GiB memory in use. Process 2681934 has 2.16 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 18.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202304281586091419_85_1 (难度: easy)
+推理错误: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 320.00 KiB is free. Including non-PyTorch memory, this process has 21.34 GiB memory in use. Process 2681934 has 2.16 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 18.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202501251642553576_255_1 (难度: easy)
+推理错误: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 320.00 KiB is free. Including non-PyTorch memory, this process has 21.34 GiB memory in use. Process 2681934 has 2.16 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 18.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202303011583933225_79_1 (难度: easy)
+推理错误: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 320.00 KiB is free. Including non-PyTorch memory, this process has 21.34 GiB memory in use. Process 2681934 has 2.16 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 18.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN201901131284463222_92_1_reproduced1 (难度: easy)
+推理错误: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 320.00 KiB is free. Including non-PyTorch memory, this process has 21.34 GiB memory in use. Process 2681934 has 2.16 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 18.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202501251642553576_332_1_reproduced2 (难度: easy)
+推理错误: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 320.00 KiB is free. Including non-PyTorch memory, this process has 21.34 GiB memory in use. Process 2681934 has 2.16 GiB memory in use. Of the allocated memory 20.87 GiB is allocated by PyTorch, and 18.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+生成摘要: ...
+正在处理: AN202205231567421544_116_1 (难度: easy)
+生成摘要: 詹桥良持有御物珠宝70.00%的股权。詹春炯持有御物珠宝30.00%的股权。...
+正在处理: AN202307261592663434_64_1_reproduced2 (难度: easy)
+生成摘要: 严城持有能通投资控股有限公司 60.7% 的股权。能通投资控股有限公司持有能通投资集团有限公司 10...
+正在处理: AN202405311635051110_119_1_reproduced1 (难度: easy)
+生成摘要: 国务院国资委持有中国节能 91.65% 的股权。中国节能持有中节能生态 100% 的股权。中国节能持...
+正在处理: AN202205231567421544_131_1_reproduced1 (难度: easy)
+生成摘要: 安昊持有武汉鑫百年投资管理有限公司（普通合伙人）99.00%的股权。武汉鑫百年投资管理有限公司（普通...
+正在处理: AN202305241587148100_62_1 (难度: easy)
+生成摘要: 合肥新站高新技术产业开发区国有资产管理局持有合屏公司 100% 的股权。...
+正在处理: AN202412301641477144_206_1_reproduced1 (难度: easy)
+生成摘要: 葛淑娜持有宁波禾毅贸易有限公司 99.50% 的股权。宁波禾毅贸易有限公司持有宁波禾毅投资有限公司 ...
+正在处理: AN202412301641477144_193_1_reproduced1 (难度: easy)
+生成摘要: 柳远持有苏州微景微投投资合伙企业（有限合伙）10%的股权。苏州微景微投投资合伙企业（有限合伙）持有苏...
+正在处理: AN202501251642553576_370_1 (难度: easy)
+生成摘要: 王满龙持有杭州伯翰资产管理有限公司 60% 的股权。王宝珍持有杭州伯翰资产管理有限公司 30% 的股...
+正在处理: AN202412231641403746_77_1 (难度: easy)
+生成摘要: 上海国际集团有限公司持有上海国有资产经营有限公司 100% 的股权。上海国有资产经营有限公司持有国泰...
+正在处理: AN202501251642553576_145_1 (难度: easy)
+生成摘要: 林国春持有戴朝霞 80% 的股权。戴朝霞持有广州理有有限责任公司 20% 的股权。广州理有有限责任公...
+正在处理: AN202205231567421544_126_1_reproduced1 (难度: easy)
+生成摘要: 杨楠秀持有苏州-奥资本管理有限公司 58.00% 的股权。  
+安光逸持有苏州-奥资本管理有限公司 ...
+正在处理: AN201708210818422878_59_1_reproduced2 (难度: easy)
+生成摘要: “鲁泽持有孔青泽 45.8554% 的股权。鲁泽持有齐杰 11.6378% 的股权。鲁泽持有毕佳佳 ...
+正在处理: AN202403051625512663_80_1_reproduced2 (难度: easy)
+生成摘要: “GP 持有 吴家豪 51.8433% 的股权。GP 持有 姜某 16.6667% 的股权。GP 持...
+正在处理: AN202304241585772395_87_1_reproduced2 (难度: easy)
+生成摘要: “昌凤 持有 汉铭投资 50.00% 的股权。赵涵 持有 汉铭投资 50.00% 的股权。”...
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+正在处理: AN201505050009483966_63_2 (难度: easy)
+生成摘要: Pang Kee Chan Herbert 持有 Victory Summit Investment...
+正在处理: AN202403041625379637_178_1 (难度: easy)
+生成摘要: 湖南省人民政府持有湖南省人民政府国有资产监督管理委员会 100.00% 的股权。湖南省人民政府国有资...
+正在处理: AN201701230287989474_64_1_reproduced2 (难度: easy)
+生成摘要: “陈光桂持有江山欧派门业股份有限公司 13.20% 的股权。鄢婷持有江山欧派门业股份有限公司 30....
+正在处理: AN202308221595473873_72_2 (难度: easy)
+生成摘要: 威领股份持有宜春领好 100.00% 的股权。宜春领好持有领辉科技 70.00% 的股权。熊晟持有领...
+正在处理: AN202405311635051110_105_1_reproduced2 (难度: easy)
+生成摘要: 吕涵晨持有宁德大北 70.00% 的股权。何凤菊持有宁德大北 30.00% 的股权。宁德大北持有费彩...
+正在处理: AN202307261592663434_61_1_reproduced2 (难度: easy)
+生成摘要: “最终控股股东持有龙腾控股有限公司 68.78% 的股权。龙腾控股有限公司持有龙腾投资控股有限公司 ...
+正在处理: AN202307261592663434_100_1 (难度: easy)
+生成摘要: 肖争强持有新强联 20.4% 的股权。肖高强持有新强联 19.5% 的股权。新强联持有深创投新材料基...
+正在处理: AN202501131641904010_133_1 (难度: easy)
+生成摘要: 国务院国资委持有中国通用技术（集团）控股有限责任公司 100% 的股权。中国通用技术（集团）控股有限...
+正在处理: AN201702270368243785_67_2 (难度: easy)
+生成摘要: 实际控制人持有谈士力 30.94% 的股权。实际控制人持有陈久康 28.22% 的股权。谈士力持有上...
+正在处理: AN202412301641477144_153_1_reproduced1 (难度: easy)
+生成摘要: 于琳持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺后稷投资...
+正在处理: AN201412190007948216_70_1 (难度: easy)
+生成摘要: 吴志雄持有福建新微科技有限公司 90.00% 的股权。吴志雄持有南威软件股份有限公司 76.54% ...
+正在处理: AN201401140004972229_77_1 (难度: easy)
+生成摘要: 圆区经发持有元禾控股 7% 的股权。元禾控股持有华岭咨询 100% 的股权。华岭咨询持有 EIPAT...
+正在处理: AN202209041578017549_110_1 (难度: easy)
+生成摘要: 陈军持有北京君融玖富创业投资管理有限公司 50.42% 的股权。北京君融玖富创业投资管理有限公司持有...
+正在处理: AN202304251585793790_83_1 (难度: easy)
+生成摘要: 刘连伟持有青岛知企商业管理咨询中心（有限合伙）90.00%的股权。石丽梅持有青岛知企商业管理咨询中心...
+正在处理: AN202403041625379637_207_1_reproduced1 (难度: easy)
+生成摘要: “邬梅晨持有万林国际控股有限公司 100.00% 的股权。”...
+正在处理: AN202210261579483178_76_1_reproduced2 (难度: easy)
+生成摘要: 苏晨爱持有杭州长川科技股份有限公司 23.49% 的股权。邹佳持有长川投资 57.13% 的股权。长...
+正在处理: AN202404301632063225_121_1 (难度: easy)
+生成摘要: “上海海博股份有限公司 持有 上海海博投资控股有限公司 30.90% 的股权。上海海博投资控股有限公...
+正在处理: AN202403041625379637_163_1_reproduced1 (难度: easy)
+生成摘要: 乐慧悦持有北京顺景和投资管理有限公司 100.00% 的股权。北京顺景和投资管理有限公司持有北京君来...
+正在处理: AN202405311635053068_73_1 (难度: easy)
+生成摘要: 徐军持有徐飞 23.86% 的股权。徐军持有蒯海波 23.86% 的股权。徐军持有刘世严 23.86...
+正在处理: AN202302271583833776_123_1 (难度: easy)
+生成摘要: “北京市顺义区人民政府国有资产监督管理委员会持有北京顺义金融控股有限责任公司 100.00% 的股权...
+正在处理: AN202412301641477144_230_1_reproduced2 (难度: easy)
+生成摘要: “元佳佳 持有 芯朋微 26.12% 的股权。其余A股股东 持有 芯朋微 73.88% 的股权。”...
+正在处理: AN201412190007948220_79_2_reproduced2 (难度: easy)
+生成摘要: 郑莹佳持有苏州工业园区设计研究院股份有限公司 36.78% 的股权。邹金新等46名自然人持有苏州工业...
+正在处理: AN201710290990138938_140_1_reproduced2 (难度: easy)
+生成摘要: 康瑞堂持有上海沃上投资管理有限公司 72.3075% 的股权。  
+上海沃上投资管理有限公司持有上海...
+正在处理: AN202403041625379637_125_1 (难度: easy)
+生成摘要: 任会礼持有长沙智诚高达企业管理合伙企业（有限合伙）98.27%的股权。高英瑞持有长沙智诚高达企业管理...
+正在处理: AN202412301641477144_84_1 (难度: easy)
+生成摘要: 深圳市人民政府国有资产监督管理委员会持有深圳市资本运营集团有限公司 100.00% 的股权。深圳市资...
+正在处理: AN202307141592294353_92_1 (难度: easy)
+生成摘要: “无烟煤控股有限公司持有 无烟煤控股有限公司 100% 的股权。无烟煤控股有限公司持有 GAENSO...
+正在处理: AN202209041578017549_89_1 (难度: easy)
+生成摘要: 陈军持有北京君融玖富创业投资管理有限公司 50.42% 的股权。北京君融玖富创业投资管理有限公司持有...
+正在处理: AN201711191052425910_67_1 (难度: easy)
+生成摘要: 香飘飘食品股份有限公司持有广东兰芳园 100% 的股权。香飘飘食品股份有限公司持有天津兰芳园 100...
+正在处理: AN202304281586091419_279_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国节能环保集团有限公司 100% 的股权。中国节能环保集团有限公司...
+正在处理: AN202412131641296429_85_1_reproduced2 (难度: easy)
+生成摘要: 何柔持有无锡微研和兴投资合伙企业（有限合伙）43.00%的股权。其他合伙人持有无锡微研和兴投资合伙企...
+正在处理: AN202412301641477144_75_1_reproduced1 (难度: easy)
+生成摘要: 柏璇持有宁波长芯企业管理合伙企业（有限合伙）99.34%的股权。宁波长芯企业管理合伙企业（有限合伙）...
+正在处理: AN202304281586091419_89_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国节能环保集团有限公司 100% 的股权。中国节能环保集团有限公司...
+正在处理: AN202303201584416373_81_1_reproduced2 (难度: easy)
+生成摘要: 何慧持有长沙楚天投资集团有限公司 47.4580% 的股权。长沙楚天投资集团有限公司持有楚天科技股份...
+正在处理: AN201709170894997460_107_1 (难度: easy)
+生成摘要: 李金钟持有创能明 70% 的股权。创能明持有创能股份 37.04% 的股权。创能明持有涌合同生 80...
+正在处理: AN202302171583295624_87_1 (难度: easy)
+生成摘要: “实际控制人 郑岚 持有 铭融投资 99% 的股权。实际控制人 姚海燕 持有 铭融投资 1% 的股权...
+正在处理: AN202304251585793790_83_1_reproduced2 (难度: easy)
+生成摘要: 时明持有韩菊子 90.00% 的股权。韩菊子持有青岛知和企业管理咨询中心（有限合伙） 10.00% ...
+正在处理: AN202307141592294353_92_1_reproduced2 (难度: easy)
+生成摘要: 无限制控股公司持有无限制控股公司（香港）100%的股权。无限制控股公司（香港）持有GAENSOR L...
+正在处理: AN202209201578544234_90_1 (难度: easy)
+生成摘要: 东莞市瑞强光学科技有限公司持有东莞市瑞强光学科技有限公司 31.90% 的股权。东莞市瑞强光学科技有...
+正在处理: AN202210261579483178_96_1 (难度: easy)
+生成摘要: 张亮持有井冈山兴橙 40.83% 的股权。  
+陈晓飞持有井冈山兴橙 42.50% 的股权。  
+何...
+正在处理: AN201702270368243790_80_1 (难度: easy)
+生成摘要: 张惠莉持有东大控股 99.2% 的股权。东大控股持有东大市政 100% 的股权。东大市政持有东吴咨询...
+正在处理: AN202403041625379637_222_1 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: 湖南省人民政府国有资产监督管理委员会持有湖南兴湘投资控股集团有限公司 90.00% 的股权。湖南兴湘...
+正在处理: AN202205231567421544_102_1 (难度: easy)
+生成摘要: “深圳市东方富海投资管理股份有限公司持有深圳市东方富海创业投资管理有限公司（普通合伙人）100.00...
+正在处理: AN202412301641477144_219_1_reproduced1 (难度: easy)
+生成摘要: 云刚思持有深圳中广科技投资中心（有限合伙）99.00%的股权。深圳中广科技投资中心（有限合伙）持有华...
+正在处理: AN201401090004932785_136_2 (难度: easy)
+生成摘要: SeaBright China Special Opportunities (I) Limited ...
+正在处理: AN201612080172019834_54_1_reproduced2 (难度: easy)
+生成摘要: “褚容持有武汉艾特塑纸包装有限公司 46.40% 的股权。常洁思持有武汉艾特塑纸包装有限公司 33....
+正在处理: AN202307261592663434_61_1_reproduced1 (难度: easy)
+生成摘要: “最终控股股东持有龙源投资管理有限公司 68.78% 的股权。龙源投资管理有限公司持有龙源投资基金管...
+正在处理: AN202410301640601609_103_1_reproduced2 (难度: easy)
+生成摘要: 岑婷持有天蓬投资60%的股权。于海强持有天蓬投资40%的股权。天蓬投资持有上海迈瑞1.0014%的股...
+正在处理: AN202308221595473873_72_2_reproduced2 (难度: easy)
+生成摘要: 威领股份持有宜春领好 100.00% 的股权。宜春领好持有领辉科技 70.00% 的股权。郑晓持有领...
+正在处理: AN202305221587050969_197_1 (难度: easy)
+生成摘要: “深圳市招商前海实业发展有限公司 持有 深圳市前海蛇口自贸投资发展有限公司 50% 的股权。深圳市前...
+正在处理: AN202205281568449327_106_1_reproduced1 (难度: easy)
+生成摘要: 孟雅持有苏州华扬同创投资中心（有限合伙）35%的股权。滕倩青持有苏州华扬同创投资中心（有限合伙）30...
+正在处理: AN202209201578544234_90_1_reproduced2 (难度: easy)
+生成摘要: 东莞市瑞强光学科技有限公司持有东莞市瑞强光学科技有限公司 31.90% 的股权。东莞市瑞强光学科技有...
+正在处理: AN202403041625379637_202_1 (难度: easy)
+生成摘要: 招商证券股份有限公司（600999.SH）持有招商证券资产管理有限公司 100.00% 的股权。招商...
+正在处理: AN202310121601263405_87_1_reproduced2 (难度: easy)
+生成摘要: 吕雅持有厦门鹭艺海企业管理合伙企业（有限合伙）9.00%的股权。  
+费建欣持有厦门鹭艺海企业管理合...
+正在处理: AN202307261592663434_58_1 (难度: easy)
+生成摘要: “深圳市人民政府国有资产监督管理委员会 持有 深圳市地铁投资发展有限公司 100% 的股权。深圳市地...
+正在处理: AN202306301591945004_68_1 (难度: easy)
+生成摘要: 国务院持有中国东方电气集团有限公司 100.00% 的股权。中国东方电气集团有限公司持有东方电气股份...
+正在处理: AN202404301632063225_151_1_reproduced2 (难度: easy)
+生成摘要: 郑环持有常州朴锌投资合伙企业（有限合伙）99.00%的股权。任光艳持有常州朴锌投资合伙企业（有限合伙...
+正在处理: AN202403051625512663_114_1 (难度: easy)
+生成摘要: 张国庭持有惠州市安可远控软件有限公司 73.1079% 的股权。  
+李君持有惠州市安可远控软件有限...
+正在处理: AN201901131284463222_92_1_reproduced2 (难度: easy)
+生成摘要: 奚超持有泰州开发区佰德医药科技有限公司 52.32% 的股权。蒋明持有泰州开发区佰德医药科技有限公司...
+正在处理: AN202306081590573045_73_1_reproduced1 (难度: easy)
+生成摘要: “华明雅持有杭州九寰企业管理咨询合伙企业（有限合伙）65.00% 的股权。专精超持有杭州九寰企业管理...
+正在处理: AN201701230287989474_64_1 (难度: easy)
+生成摘要: “吴水燕持有江山欧派门业股份有限公司 13.20% 的股权。王忠持有江山欧派门业股份有限公司 30....
+正在处理: AN202306081590573045_73_1_reproduced2 (难度: easy)
+生成摘要: “周夏持有杭州九寰企业管理咨询合伙企业（有限合伙）65.00% 的股权。马伟持有杭州九寰企业管理咨询...
+正在处理: AN201905201331024092_80_1 (难度: easy)
+生成摘要: 刘峰华持有潍坊同利 82.03% 的股权。刘峰华持有山东元科科技股份有限公司 78.50% 的股权。...
+正在处理: AN202403051625512663_80_1 (难度: easy)
+生成摘要: “GP 持有 张国强 51.8433% 的股权。GP 持有 李明 16.6667% 的股权。GP 持...
+正在处理: AN201611150100127563_90_1_reproduced1 (难度: easy)
+生成摘要: “葛佳持有科达科技 35.32% 的股权。陈卫东等44位自然人持有科达科技 41.39% 的股权。蓝...
+正在处理: AN202302201583393052_80_1_reproduced1 (难度: easy)
+生成摘要: 华翔持有聚星宝 80.00% 的股权。  
+华翔持有铭利合盛 53.08% 的股权。  
+聚星宝持有...
+正在处理: AN201503110008719933_105_1 (难度: easy)
+生成摘要: 蒋学真持有董晓燕 45% 的股权。董晓燕持有董亮 10% 的股权。董晓燕持有董成 45% 的股权。董...
+正在处理: AN202209041578017549_98_1_reproduced2 (难度: easy)
+生成摘要: “章雅持有珠海千红资本投资有限公司（GP）45.00% 的股权。珠海千红资本投资有限公司（GP）持有...
+正在处理: AN202501251642553576_135_1_reproduced1 (难度: easy)
+生成摘要: “元静梅持有温州市矩阵纵横六号股权投资合伙企业（有限合伙）60% 的股权。马佳持有温州市矩阵纵横六号...
+正在处理: AN202501251642553576_244_1_reproduced1 (难度: easy)
+生成摘要: 费欣佳持有上海同祺投资管理有限公司 80% 的股权。昌珍持有上海同祺投资管理有限公司 20% 的股权...
+正在处理: AN202501251642553576_211_1 (难度: easy)
+生成摘要: “东台市人民政府持有东台市国有资产监督管理中心（东台市国资委外综合管理办公室）60% 的股权。东台市...
+正在处理: AN202501251642553576_261_1_reproduced2 (难度: easy)
+生成摘要: 窦伟中持有上海博池资产管理有限公司 100% 的股权。上海博池资产管理有限公司持有嘉兴翊柏创业投资合...
+正在处理: AN202205281568449327_106_1 (难度: easy)
+生成摘要: 巫少峰持有苏州市华扬电子股份有限公司 35% 的股权。朱小燕持有苏州市华扬电子股份有限公司 30% ...
+正在处理: AN202205281568449327_106_1_reproduced2 (难度: easy)
+生成摘要: 钱玉持有苏州华杨同创投资中心（有限合伙）35%的股权。  
+褚萍持有苏州华杨同创投资中心（有限合伙）...
+正在处理: AN201905201331024092_80_1_reproduced1 (难度: easy)
+生成摘要: 孙于天持有潍坊同利82.03%的股权。孙于天持有其他自然人股东78.50%的股权。孙于天持有山东元科...
+正在处理: AN201904011313232817_84_1_reproduced2 (难度: easy)
+生成摘要: “66个自然人股东持有四川天味食品集团股份有限公司 73.38% 的股权。自然人股东持有四川天味食品...
+正在处理: AN202306081590573045_82_1_reproduced1 (难度: easy)
+生成摘要: 鲁然子持有蓝山投资有限公司 47.25% 的股权。马浩涵持有蓝山投资有限公司 42.75% 的股权。...
+正在处理: AN202204221560874899_129_1 (难度: easy)
+生成摘要: “深圳广和通无线股份有限公司持有深圳市锐凌无线技术有限公司 49% 的股权。深圳前海红土并购基金合伙...
+正在处理: AN202412301641477144_73_1_reproduced1 (难度: easy)
+生成摘要: 倪磊持有宁波芯芒企业管理合伙企业（有限合伙）99.34%的股权。宁波芯芒企业管理合伙企业（有限合伙）...
+正在处理: AN202412301641477144_73_1 (难度: easy)
+生成摘要: 徐惠勇持有宁波芯艺企业管理合伙企业（有限合伙）99.34%的股权。宁波芯艺企业管理合伙企业（有限合伙...
+正在处理: AN202306301591945004_186_1 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: “四川省能投风电开发有限公司持有四川省能投盐边新能源开发有限公司 95.00% 的股权。成都明永投资...
+正在处理: AN201611150100127563_48_1 (难度: easy)
+生成摘要: 百慕大科达持有信博国际 100% 的股权。百慕大科达持有福贝斯 100% 的股权。百慕大科达持有KI...
+正在处理: AN202205231567421544_97_1 (难度: easy)
+生成摘要: 舒小莉持有富海福源 45% 的股权。宋萍萍持有富海福源 25% 的股权。黄静持有富海福源 25% 的...
+正在处理: AN202307261592663434_61_1 (难度: easy)
+生成摘要: “最终控股股东持有龙源控股 68.78% 的股权。龙源控股持有龙源投资控股有限公司 100% 的股权...
+正在处理: AN202307141592294353_92_1_reproduced1 (难度: easy)
+生成摘要: “无疆科技集团有限公司 持有 无疆科技集团控股有限公司 100% 的股权。无疆科技集团控股有限公司 ...
+正在处理: AN202412131641296429_68_1 (难度: easy)
+生成摘要: 宁波市人民政府国有资产监督管理委员会持有宁波通商控股集团有限公司 100.00% 的股权。宁波通商控...
+正在处理: AN202411091640803605_64_1 (难度: easy)
+生成摘要: 青岛市国资委持有国信集团 100% 的股权。国信集团持有国信产融 100% 的股权。国信产融持有国信...
+正在处理: AN202404301632063225_113_1 (难度: easy)
+生成摘要: “苏州国际集团有限公司持有江苏苏豪股份有限公司 100% 的股权。江苏苏豪股份有限公司持有江苏苏豪能...
+正在处理: AN202209201578544234_69_1 (难度: easy)
+生成摘要: 宜宾市政府国有资产监督管理委员会持有宜宾发展控股集团公司 90.00% 的股权。四川省财政厅持有宜宾...
+正在处理: AN202501251642553576_241_1_reproduced2 (难度: easy)
+生成摘要: 奚萍国持有上海德观资产管理有限公司 100% 的股权。上海德观资产管理有限公司持有嘉兴银联股权投资合...
+正在处理: AN202303211584454080_97_1 (难度: easy)
+生成摘要: 安徽省人民政府国有资产监督管理委员会持有安徽省投资集团控股有限公司 100.00% 的股权。安徽省投...
+正在处理: AN202304241585772395_75_1_reproduced2 (难度: easy)
+生成摘要: 葛佳环持有唐琼 95.00% 的股权。于泽持有唐琼 5.00% 的股权。唐琼持有韦雅 100.00%...
+正在处理: AN202205231567421544_120_1 (难度: easy)
+生成摘要: “江苏华塑伟华高新材料科技有限公司持有江苏华塑伟华高新材料有限公司 90.90% 的股权。江苏华塑伟...
+正在处理: AN202407041637564988_103_1 (难度: easy)
+生成摘要: 国务院国资委持有航空工业集团 100.00% 的股权。航空工业集团持有航空工业成飞 100.00% ...
+正在处理: AN201612180200002627_106_1 (难度: easy)
+生成摘要: “黎明化工研究院有限责任公司持有 上海聚逸投资中心（有限合伙） 15.68% 的股权。上海聚逸投资中...
+正在处理: AN202501251642553576_261_1_reproduced1 (难度: easy)
+生成摘要: 窦伟中持有上海博池资产管理有限公司 100% 的股权。上海博池资产管理有限公司持有嘉兴翊柏创业投资合...
+正在处理: AN202306081590573045_129_1_reproduced2 (难度: easy)
+生成摘要: “鲍佳胜持有浙江德邦环保有限公司 65.45% 的股权。秦树芬持有浙江德邦环保有限公司 5.61% ...
+正在处理: AN201612060163918378_55_2 (难度: easy)
+生成摘要: 李新持有无锡信捷电气股份有限公司 46.80% 的股权。  
+郭敏宇持有无锡信捷电气股份有限公司 2...
+正在处理: AN202404301632063225_103_1 (难度: easy)
+生成摘要: 苏州工业园区管理委员会持有苏州工业园区国有资本投资运营控股有限公司 100% 的股权。苏州工业园区国...
+正在处理: AN201905201331024092_80_1_reproduced2 (难度: easy)
+生成摘要: 云晨持有潍坊同利 82.03% 的股权。云晨持有其他自然人股东 78.50% 的股权。云晨持有袁杰浩...
+正在处理: AN202410301640601609_103_1_reproduced1 (难度: easy)
+生成摘要: 汤震持有天蓬投资60%的股权。赵佳晨持有天蓬投资40%的股权。天蓬投资持有三友医疗14.46%的股权...
+正在处理: AN202205231567421544_96_1 (难度: easy)
+生成摘要: “舒小莉持有卓越新能 45.00% 的股权。朱伟萍持有卓越新能 25.00% 的股权。黄静持有卓越新...
+正在处理: AN202412241641416700_221_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国华电集团有限公司 100% 的股权。中国华电集团有限公司持有中国...
+正在处理: AN202209041578017549_89_1_reproduced2 (难度: easy)
+生成摘要: “殷蕾持有北京君融玖富创业投资管理有限公司 50.42% 的股权。北京君融玖富创业投资管理有限公司持...
+正在处理: AN202307261592663434_64_1_reproduced1 (难度: easy)
+生成摘要: 朱慧慧持有能通投资控股有限公司 68.7% 的股权。能通投资控股有限公司持有能通投资集团有限公司 1...
+正在处理: AN202501131641904010_91_1 (难度: easy)
+生成摘要: 国务院国资委持有中国通用技术（集团）控股有限责任公司 100% 的股权。中国通用技术（集团）控股有限...
+正在处理: AN202403041625379637_207_1 (难度: easy)
+生成摘要: 陈爱莲持有万林国际控股有限公司 100.00% 的股权。...
+正在处理: AN201407220006404740_54_1 (难度: easy)
+生成摘要: 长白山管委会持有建设集团 100% 的股权。建设集团持有长白山旅游股份有限公司 82% 的股权。森工...
+正在处理: AN202302201583393052_80_1_reproduced2 (难度: easy)
+生成摘要: 金雅佳持有聚星宝 80.00% 的股权。金雅佳持有铂利合盛 53.08% 的股权。聚星宝持有苏州宝丽...
+正在处理: AN202404301632063225_159_1 (难度: easy)
+生成摘要: Matthias Trinker 持有 ELAS Technologies Investment G...
+正在处理: AN202412301641477144_96_1 (难度: easy)
+生成摘要: “广州港集团有限公司持有广州港集团投资管理有限公司 100% 的股权。广州港集团有限公司持有广州港集...
+正在处理: AN202412301641477144_178_1 (难度: easy)
+生成摘要: 王振生持有深圳振耀智创智能科技有限公司 37.50% 的股权。深圳振耀智创智能科技有限公司持有深圳振...
+正在处理: AN202210261579483178_96_1_reproduced2 (难度: easy)
+生成摘要: 施睿持有井冈山兴橙 40.83% 的股权。周怡持有井冈山兴橙 42.50% 的股权。廉慧欣持有井冈山...
+正在处理: AN202306081590573045_129_1 (难度: easy)
+生成摘要: 唐伟忠持有浙江德邦环保有限公司 65.45% 的股权。张杰来持有浙江德邦环保有限公司 5.61% 的...
+正在处理: AN202412301641477144_230_1 (难度: easy)
+生成摘要: 张立新持有芯朋微 26.12% 的股权。其余A股股东持有芯朋微 73.88% 的股权。...
+正在处理: AN202304281586091419_327_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国节能环保集团有限公司 100% 的股权。中国节能环保集团有限公司...
+正在处理: AN202205281568449327_90_1_reproduced2 (难度: easy)
+生成摘要: 鲍佳持有苏州华扬同创投资中心（有限合伙）1%的股权。蒋晨持有苏州华扬同创投资中心（有限合伙）99%的...
+正在处理: AN202404301632063225_151_1 (难度: easy)
+生成摘要: 夏胜利持有常州朴锌投资合伙企业（有限合伙）99.00%的股权。王泉清持有常州朴锌投资合伙企业（有限合...
+正在处理: AN201504120009168087_68_1_reproduced2 (难度: easy)
+生成摘要: “俞风持有盛洋电器 70% 的股权。周佳凤持有盛洋电器 30% 的股权。盛洋电器持有盛洋科技 21....
+正在处理: AN202403051625512663_114_1_reproduced2 (难度: easy)
+生成摘要: 傅珂持有惠州市安可远控科技有限公司 73.0079% 的股权。滕伟持有惠州市安可远控科技有限公司 8...
+正在处理: AN202403051625512663_160_1 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: “深圳市麦捷微电子科技股份有限公司持有成都金之川电子有限公司 67.5000% 的股权。王秋勇持有成...
+正在处理: AN202304251585793790_83_1_reproduced1 (难度: easy)
+生成摘要: 李勇持有山泰曼德纸业集团股份有限公司 90.00% 的股权。威子持有山泰曼德纸业集团股份有限公司 1...
+正在处理: AN202302271583833776_110_1 (难度: easy)
+生成摘要: 吴玲持有北京智芯互联半导体科技有限公司 40.39% 的股权。张贵田持有北京智芯互联半导体科技有限公...
+正在处理: AN202412301641477144_218_1 (难度: easy)
+生成摘要: 崔斌持有长城科文资本管理有限公司 99.00% 的股权。长城科文资本管理有限公司持有华民投权一期（青...
+正在处理: AN202412301641477144_140_1_reproduced1 (难度: easy)
+生成摘要: 齐佳持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰股权投...
+正在处理: AN202501251642553576_370_1_reproduced1 (难度: easy)
+生成摘要: 戚浩建持有杭州伯翰资产管理有限公司 60% 的股权。毕慧轩持有杭州伯翰资产管理有限公司 30% 的股...
+正在处理: AN201805141143418397_103_1 (难度: easy)
+生成摘要: “David Cheng Qian 持有 CVL 100% 的股权。钱东奇持有 Ecovacs Gr...
+正在处理: AN202501251642553576_348_1_reproduced1 (难度: easy)
+生成摘要: “雷琼琪持有宁波俯拾仰取企业管理合伙企业（有限合伙）70% 的股权。宁波俯拾仰取企业管理合伙企业（有...
+正在处理: AN201701110260306994_107_1 (难度: easy)
+生成摘要: 白银有色集团股份有限公司持有东方红馨（北京）投资有限公司 100% 的股权。东方红馨（北京）投资有限...
+正在处理: AN202403051625512663_114_1_reproduced1 (难度: easy)
+生成摘要: 马明持有惠州市安可远控科技有限公司 73.1079% 的股权。  
+皮雅持有惠州市安可远控科技有限公...
+正在处理: AN202412301641477144_100_1 (难度: easy)
+生成摘要: 陈锐彬持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰途股...
+正在处理: AN202412301641477144_75_1 (难度: easy)
+生成摘要: 徐意勇持有宁波长芯企业管理合伙企业（有限合伙）99.34%的股权。宁波长芯企业管理合伙企业（有限合伙...
+正在处理: AN202501251642553576_145_1_reproduced2 (难度: easy)
+生成摘要: 潘弘风持有广州理丰创业投资基金管理有限公司 80% 的股权。周丽持有广州理丰创业投资基金管理有限公司...
+正在处理: AN202403041625379637_241_1 (难度: easy)
+生成摘要: 长沙市人民政府持有长沙投资控股集团有限公司 100.00% 的股权。长沙投资控股集团有限公司持有长沙...
+正在处理: AN201804021115662187_163_1_reproduced2 (难度: easy)
+生成摘要: 卫夏志持有杭州鼎泰实业集团有限公司 77.78% 的股权。伍爱爱持有杭州鼎泰实业集团有限公司 22....
+正在处理: AN202501251642553576_127_1 (难度: easy)
+生成摘要: 高萍持有海峡汇富产业投资基金管理有限公司 31.24% 的股权。冯皓持有海峡汇富产业投资基金管理有限...
+正在处理: AN202305221587050969_160_1 (难度: easy)
+生成摘要: 南油集团持有深圳龙盛实业有限公司 55% 的股权。香港深业（集团）有限公司持有深圳龙盛实业有限公司 ...
+正在处理: AN201603310014186543_51_2 (难度: easy)
+生成摘要: 李丐腾持有飞科投资98%的股权。李洪积持有飞科投资2%的股权。飞科投资持有上海飞科电器股份有限公司9...
+正在处理: AN202405311635053068_73_1_reproduced2 (难度: easy)
+生成摘要: 王环持有乐志 23.86% 的股权。  
+乐志持有安情 23.86% 的股权。  
+安情持有齐彦雅 ...
+正在处理: AN202404301632063225_179_1 (难度: easy)
+生成摘要: 斐控泰克持有 Luxenbourg Company 100% 的股权。Luxenbourg Comp...
+正在处理: AN202302201583393052_80_1 (难度: easy)
+生成摘要: 徐毅明持有聚星宝 80.00% 的股权。聚星宝持有苏州宝丽迪材料科技股份有限公司 22.72% 的股...
+正在处理: AN201605190014935820_68_1_reproduced1 (难度: easy)
+生成摘要: 金岭怡持有三棵树 89.395% 的股权。金石投资持有三棵树 3.225% 的股权。天津优势持有三棵...
+正在处理: AN201207290005384979_65_1 (难度: easy)
+生成摘要: “贺正刚持有和邦集团 66.70% 的股权。杨素华持有和邦集团 33.30% 的股权。和邦集团持有和...
+正在处理: AN202302201583393052_96_1_reproduced2 (难度: easy)
+生成摘要: 常杰持有厦门鹭意彩色母粒有限公司 62.9999% 的股权。  
+花文梅持有厦门鹭意彩色母粒有限公司...
+正在处理: AN202501251642553576_255_1_reproduced2 (难度: easy)
+生成摘要: 任晨华持有湖州睿欣创业投资合伙企业（有限合伙）20%的股权。  
+曹佳洁持有湖州睿欣创业投资合伙企业...
+正在处理: AN201412190007948220_79_2_reproduced1 (难度: easy)
+生成摘要: “雷佳 持有 邹金新等46名自然人 36.78% 的股权。邹金新等46名自然人 持有 苏州工业园区设...
+正在处理: AN202412301641477144_140_1_reproduced2 (难度: easy)
+生成摘要: 汤静持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰股权投...
+正在处理: AN202501251642553576_291_1 (难度: easy)
+生成摘要: 王之祥持有上海锦程投资管理有限公司 60% 的股权。费占军持有上海锦程投资管理有限公司 20% 的股...
+正在处理: AN202501251642553576_127_1_reproduced1 (难度: easy)
+生成摘要: “柏旭持有海峡汇富产业投资基金管理有限公司 31.24% 的股权。鲍雨雅持有海峡汇富产业投资基金管理...
+正在处理: AN201708210818422878_59_1 (难度: easy)
+生成摘要: “汤龙投资持有汤龙传媒 45.6554% 的股权。汤龙传媒持有汤龙文商 11.6378% 的股权。汤...
+正在处理: AN201603310014186543_51_2_reproduced1 (难度: easy)
+生成摘要: 葛玉持有飞科投资 98% 的股权。袁佳持有飞科投资 2% 的股权。飞科投资持有上海飞科电器股份有限公...
+正在处理: AN202412301641477144_247_1_reproduced2 (难度: easy)
+生成摘要: 殷墨洁持有深圳先导三号企业管理中心（有限合伙）0.05%的股权。深圳先导三号企业管理中心（有限合伙）...
+正在处理: AN202405161633545574_126_1_reproduced2 (难度: easy)
+生成摘要: “愉宁建持有青岛松露股权投资企业（有限合伙）99.00% 的股权。毕刚持有青岛松露股权投资企业（有限...
+正在处理: AN202302271583833776_104_1_reproduced1 (难度: easy)
+生成摘要: “昌芳墨持有数字之光智慧科技集团有限公司 70% 的股权。喻宏明持有数字之光智慧科技集团有限公司 3...
+正在处理: AN202411261641075094_58_1 (难度: easy)
+生成摘要: 重庆渝富控股（集团）有限公司持有重庆两江新区产业发展集团有限公司 10.9374% 的股权。重庆两江...
+正在处理: AN201708210818422878_59_1_reproduced1 (难度: easy)
+生成摘要: “水瓶座、齐子、葛雅悦、岑子、窦均祥、祥和投资、天童轻纺和方向投资共同持有孔堂 100% 的股权。孔...
+正在处理: AN202405161633545574_134_1_reproduced2 (难度: easy)
+生成摘要: 钱平持有长沙润合企业管理合伙企业（有限合伙）99.00%的股权。安凤玲持有长沙润合企业管理合伙企业（...
+正在处理: AN202205231567421544_83_1 (难度: easy)
+生成摘要: 海通证券股份有限公司持有海通开元投资有限公司 100.00% 的股权。海通开元投资有限公司持有上海华...
+正在处理: AN202307261592663434_64_1 (难度: easy)
+生成摘要: “最终控股股东 持有 能源投资控股有限公司 68.7% 的股权。能源投资控股有限公司 持有 能源投资...
+正在处理: AN201608180017152307_86_1 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: 安图实业持有安图生物 74.99% 的股权。安图生物持有安图仪器 100% 的股权。安图生物持有安图...
+正在处理: AN202412301641477144_193_1_reproduced2 (难度: easy)
+生成摘要: 于佳持有苏州微景微投投资合伙企业（有限合伙）10%的股权。苏州微景微投投资合伙企业（有限合伙）持有张...
+正在处理: AN201612080172019834_54_1 (难度: easy)
+生成摘要: 石振华持有武汉艾特塑包装有限公司 46.40% 的股权。杨光涛持有武汉艾特塑包装有限公司 33.60...
+正在处理: AN202205231567421544_131_1_reproduced2 (难度: easy)
+生成摘要: 傅云持有武汉鑫百年投资管理有限公司（普通合伙人）99.00%的股权。武汉鑫百年投资管理有限公司（普通...
+正在处理: AN202305241587148100_57_1 (难度: easy)
+生成摘要: 合肥包河区国资委持有兴融公司100%的股权。...
+正在处理: AN201505050009483966_64_2 (难度: easy)
+生成摘要: Fank Kung, Edgar Engleman, Albert Cha 持有 Vivo Vent...
+正在处理: AN202303201584416373_90_1_reproduced2 (难度: easy)
+生成摘要: “楚天科技持有伍雅艳 50.9928% 的股权。鄂宏云持有伍雅艳 26.1935% 的股权。葛辉持有...
+正在处理: AN202412301641477144_168_1_reproduced1 (难度: easy)
+生成摘要: “章娟子持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰股...
+正在处理: AN201702200354248098_66_1_reproduced1 (难度: easy)
+生成摘要: 朱春云持有北京海量数据技术股份有限公司 41.18% 的股权。  
+康杰持有北京海量数据技术股份有限...
+正在处理: AN202412301641477144_122_1_reproduced1 (难度: easy)
+生成摘要: “杨巍持有广州诺斯投资集团有限公司 27.65% 的股权。广州诺斯投资集团有限公司持有广州诺斯投资控...
+正在处理: AN202412301641477144_218_1_reproduced2 (难度: easy)
+生成摘要: 云星超持有长城科文资本管理有限公司 99.00% 的股权。长城科文资本管理有限公司持有华民股权投资基...
+正在处理: AN201904011313232817_84_1_reproduced1 (难度: easy)
+生成摘要: 吕平持有四川天味食品集团股份有限公司 73.38% 的股权。  
+康兰菊持有四川天味食品集团股份有限...
+正在处理: AN202205231567421544_113_1 (难度: easy)
+生成摘要: 浙江省人民政府国有资产监督管理委员会持有浙江省国有资本运营有限公司 100.00% 的股权。浙江省国...
+正在处理: AN202205281568449327_90_1_reproduced1 (难度: easy)
+生成摘要: 赵佳泽持有苏州华扬同创投资中心（有限合伙）1%的股权。施婧婧持有苏州华扬同创投资中心（有限合伙）99...
+正在处理: AN202412301641477144_178_1_reproduced2 (难度: easy)
+生成摘要: 史军志持有深圳精睿智创智能科技有限公司 37.50% 的股权。深圳精睿智创智能科技有限公司持有深圳精...
+正在处理: AN201412190007948216_70_1_reproduced2 (难度: easy)
+生成摘要: 岑风持有福建新微科技有限公司 90.00% 的股权。福建新微科技有限公司持有新疆新微房地产开发有限公...
+正在处理: AN202412131641296429_85_1_reproduced1 (难度: easy)
+生成摘要: 赵涵洁持有无锡微研和兴投资合伙企业（有限合伙）43.00%的股权。其他合伙人持有无锡微研和兴投资合伙...
+正在处理: AN202501251642553576_294_1 (难度: easy)
+生成摘要: 钱学军持有上海德恩资产管理有限公司 100% 的股权。上海德恩资产管理有限公司持有嘉兴鼎创股权投资合...
+正在处理: AN202403051625512663_160_1_reproduced1 (难度: easy)
+生成摘要: “深圳市麦捷微电子科技股份有限公司持有成都金之川电子有限公司 67.5000% 的股权。苏慧志持有成...
+正在处理: AN201712191068147425_72_2_reproduced1 (难度: easy)
+生成摘要: 昆仑九鼎投资控股股份有限公司持有昆仑九鼎投资管理有限公司 100% 的股权。昆仑九鼎投资管理有限公司...
+正在处理: AN202412301641477144_75_1_reproduced2 (难度: easy)
+生成摘要: 黄珊持有宁波市长企业智合合伙企业（有限合伙）99.34%的股权。宁波市长企业智合合伙企业（有限合伙）...
+正在处理: AN201707180727300469_72_1 (难度: easy)
+生成摘要: 公路所持有中路高科 100% 的股权。中路高科持有中公高科 65% 的股权。中公高科持有中公高科（嘉...
+正在处理: AN202307261592663434_100_1_reproduced1 (难度: easy)
+生成摘要: 袁慧志持有康林 20.4% 的股权。李雅持有康林 19.5% 的股权。康林持有深创投新材料基金 45...
+正在处理: AN201207290005384979_65_1_reproduced2 (难度: easy)
+生成摘要: 余佳玉持有和邦集团 66.70% 的股权。谢平持有和邦集团 33.30% 的股权。和邦集团持有和邦股...
+正在处理: AN202406291637057600_75_1_reproduced1 (难度: easy)
+生成摘要: “卜晓持有上海艺橙企业管理咨询中心 100% 的股权。上海艺橙企业管理咨询中心持有上海悦悦企业管理咨...
+正在处理: AN202303011583933225_155_1 (难度: easy)
+生成摘要: 国务院国资委持有中国中化 100% 的股权。中国中化持有中化集团 100% 的股权。中化集团持有中化...
+正在处理: AN201504120009168087_68_1 (难度: easy)
+生成摘要: 叶利明持有盛洋电器 70% 的股权。徐凤娟持有盛洋电器 30% 的股权。盛洋电器持有盛洋科技 21....
+正在处理: AN202412301641477144_183_1_reproduced1 (难度: easy)
+生成摘要: 雷雷辉持有珠海横琴君道智创科技有限公司 37.50% 的股权。珠海横琴君道智创科技有限公司持有深圳创...
+正在处理: AN202412301641477144_230_1_reproduced1 (难度: easy)
+生成摘要: 郝煊持有芯朋微 26.12% 的股权。其余A股股东持有芯朋微 73.88% 的股权。...
+正在处理: AN202412301641477144_193_1 (难度: easy)
+生成摘要: 周伟强持有苏州微景微投科技合伙企业（有限合伙）10%的股权。苏州微景微投科技合伙企业（有限合伙）持有...
+正在处理: AN201503110008719933_105_1_reproduced2 (难度: easy)
+生成摘要: 冯鸿持有腾龙科技 55% 的股权。  
+卫梅子持有腾龙科技 45% 的股权。  
+潘佳持有鑫盛富茂 ...
+正在处理: AN202403041625379637_163_1_reproduced2 (难度: easy)
+生成摘要: 张涵持有北京顺景和投资管理有限公司 100.00% 的股权。北京顺景和投资管理有限公司持有北京君来资...
+正在处理: AN202205231567421544_116_1_reproduced2 (难度: easy)
+生成摘要: “鲍凡 持有 御物珠宝 70% 的股权。蒋曦佳 持有 御物珠宝 30% 的股权。”...
+正在处理: AN202303211584454080_83_1 (难度: easy)
+生成摘要: 安徽省人民政府国有资产监督管理委员会持有铜陵有色集团控股有限公司 100% 的股权。铜陵有色集团控股...
+正在处理: AN202501251642553576_332_1 (难度: easy)
+生成摘要: 周广瑞持有南通博事德企业管理合伙企业（有限合伙）40%的股权。林青持有南通博事德企业管理合伙企业（有...
+正在处理: AN201709200900695833_90_1 (难度: easy)
+生成摘要: 横店社团经济企业联合会持有横店集团控股有限公司 70% 的股权。东阳市影视旅游促进会持有横店集团控股...
+正在处理: AN202405161633545574_108_1_reproduced1 (难度: easy)
+生成摘要: “一致行动人 持有 哈森 20% 的股权。一致行动人 持有 韦华露 35% 的股权。哈森 持有 潮南...
+正在处理: AN201207290005384979_65_1_reproduced1 (难度: easy)
+生成摘要: 尤萍佳持有和邦集团 66.70% 的股权。于春志持有和邦集团 33.30% 的股权。和邦集团持有和邦...
+正在处理: AN202412301641477144_219_1 (难度: easy)
+生成摘要: 崔斌持有深圳中广科技投资中心（有限合伙）99.00%的股权。深圳中广科技投资中心（有限合伙）持有华民...
+正在处理: AN202412301641477144_73_1_reproduced2 (难度: easy)
+生成摘要: “卜妮持有 GP 99.34% 的股权。GP 99.34% 持有 GP 90.00% 的股权。GP ...
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+正在处理: AN201605190014935820_68_1 (难度: easy)
+生成摘要: 洪杰持有三棵树 89.395% 的股权。金石投资持有三棵树 3.225% 的股权。天津九势持有三棵树...
+正在处理: AN202306081590573045_129_1_reproduced1 (难度: easy)
+生成摘要: 孔凡科持有浙江德邦环保有限公司 65.45% 的股权。  
+薛静梅持有浙江德邦环保有限公司 5.61...
+正在处理: AN202305221587050969_164_1 (难度: easy)
+生成摘要: 招商蛇口持有深圳南山油控股有限公司 100% 的股权。深圳南山油控股有限公司持有南油集团 76% 的...
+正在处理: AN202306301591945004_74_1 (难度: easy)
+生成摘要: 刘馨莲持有成都双流逸仙天园房地产开发有限公司 100.00% 的股权。成都双流逸仙天园房地产开发有限...
+正在处理: AN202501251642553576_248_1 (难度: easy)
+生成摘要: 王之祥持有上海绿冠投资管理有限公司 80% 的股权。费占军持有上海绿冠投资管理有限公司 20% 的股...
+正在处理: AN202302271583833776_104_1 (难度: easy)
+生成摘要: 吴传炎持有数字之光智慧科技集团有限公司 70.00% 的股权。张跃持有数字之光智慧科技集团有限公司 ...
+正在处理: AN201710290990138938_140_1 (难度: easy)
+生成摘要: “陈智海持有上海沃上投资管理有限公司 72.3075% 的股权。张敏持有上海沃上投资管理有限公司 2...
+正在处理: AN201608180017152307_86_1_reproduced2 (难度: easy)
+生成摘要: 安图实业持有安图生物 74.99% 的股权。安图生物持有安图仪器 100% 的股权。安图生物持有安图...
+正在处理: AN202209041578017549_110_1_reproduced2 (难度: easy)
+生成摘要: “卡子持有北京君融玖富创业投资管理有限公司 50.42% 的股权。北京君融玖富创业投资管理有限公司持...
+正在处理: AN202501091641876370_87_1 (难度: easy)
+生成摘要: 陕西省人民政府国有资产监督管理委员会持有长安汇通集团有限责任公司 100% 的股权。长安汇通集团有限...
+正在处理: AN202412301641477144_100_1_reproduced2 (难度: easy)
+生成摘要: 彭杰宏持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰途股...
+正在处理: AN202304241585772395_111_1 (难度: easy)
+生成摘要: 王世军持有浙江大知 95.00% 的股权。赫云仙持有浙江大知 5.00% 的股权。浙江大知持有浙江大...
+正在处理: AN201709170894997460_107_1_reproduced2 (难度: easy)
+生成摘要: 花露河持有孙雅佳 70% 的股权。孙雅佳持有润合同生 37.04% 的股权。润合同生持有创能股份 1...
+正在处理: AN202403041625379637_213_1 (难度: easy)
+生成摘要: 湖南省人民政府持有湖南财信金融控股集团有限公司 100.00% 的股权。湖南财信金融控股集团有限公司...
+正在处理: AN202405311635051110_119_1_reproduced2 (难度: easy)
+生成摘要: 国务院国资委持有中国节能 91.65% 的股权。中国节能持有中节能生态 100% 的股权。中国节能持...
+正在处理: AN201708130798758646_76_1_reproduced2 (难度: easy)
+生成摘要: 史景瑜持有香塘集团 55% 的股权。姜文雅持有香塘集团 45% 的股权。香塘集团持有其他股东 88....
+正在处理: AN202210261579483178_104_1 (难度: easy)
+生成摘要: “天堂硅谷杭实持有杭州长奕科技有限公司 69.9382% 的股权。Lee Heng Lee 持有杭州...
+正在处理: AN202412301641477144_96_1_reproduced1 (难度: easy)
+生成摘要: “威强持有 广州威诺投资集团有限公司 27.65% 的股权。广州威诺投资集团有限公司 持有 广州威诺...
+正在处理: AN202501251642553576_244_1 (难度: easy)
+生成摘要: 凌菲菲持有上海同祺投资管理有限公司 80% 的股权。黄见宸持有上海同祺投资管理有限公司 20% 的股...
+正在处理: AN202501251642553576_127_1_reproduced2 (难度: easy)
+生成摘要: 傅明靖持有柳子 31.24% 的股权。柳子持有海峡汇富产业投资基金管理有限公司 68.75% 的股权...
+正在处理: AN202308221595473873_72_2_reproduced1 (难度: easy)
+生成摘要: 威领股份持有宜春领好 100.00% 的股权。宜春领好持有领辉科技 70.00% 的股权。邬伟持有领...
+正在处理: AN202304241585772395_80_1_reproduced2 (难度: easy)
+生成摘要: 贺兰持有孔文 95.00% 的股权。王瀚持有孔文 5.00% 的股权。孔文持有大言咨询 100.00...
+正在处理: AN202205231567421544_134_1 (难度: easy)
+生成摘要: RAYMOND CHEN 持有 上海曦今 100.00% 的股权。...
+正在处理: AN202412301641477144_218_1_reproduced1 (难度: easy)
+生成摘要: 郭佳持有长城科文资本管理有限公司 99.00% 的股权。长城科文资本管理有限公司持有华民财富投资基金...
+正在处理: AN202310121601263405_87_1_reproduced1 (难度: easy)
+生成摘要: 任平璇持有厦门鹭芝海企业管理合伙企业（有限合伙）9.00%的股权。薛莲丽持有厦门鹭芝海企业管理合伙企...
+正在处理: AN201805141143418397_103_1_reproduced2 (难度: easy)
+生成摘要: “David Cheng Qian 持有 CVL 100% 的股权。David Cheng Qian...
+正在处理: AN202412141641305932_101_1 (难度: easy)
+生成摘要: 宁夏电投新能源有限公司持有宁夏电投宁东新能源有限公司 100.00% 的股权。...
+正在处理: AN201605190014935820_68_1_reproduced2 (难度: easy)
+生成摘要: 谢凤持有三棵树 89.395% 的股权。金石投资持有三棵树 3.225% 的股权。天津兆恒持有三棵树...
+正在处理: AN202405311635051110_98_1_reproduced2 (难度: easy)
+生成摘要: “鲁志晨持有宁德大北 70% 的股权。吕淑子持有宁德大北 30% 的股权。宁德大北持有土生堂 0.0...
+正在处理: AN202304241585772395_80_1_reproduced1 (难度: easy)
+生成摘要: 罗露持有鲁超晓 95.00% 的股权。喻璇持有鲁超晓 5.00% 的股权。鲁超晓持有大言咨询 100...
+正在处理: AN201708130798758646_76_1_reproduced1 (难度: easy)
+生成摘要: 赵然婧持有香塘集团 55% 的股权。秦风持有香塘集团 45% 的股权。香塘集团持有其他股东 88.7...
+正在处理: AN202501251642553576_345_1_reproduced2 (难度: easy)
+生成摘要: 韩嫣持有上海欣余企业管理合伙企业（有限合伙）66.67%的股权。史慧英持有上海欣余企业管理合伙企业（...
+正在处理: AN202405161633545574_134_1_reproduced1 (难度: easy)
+生成摘要: 魏洁怡持有长沙润合企业管理合伙企业（有限合伙）99.00%的股权。时佳静持有长沙润合企业管理合伙企业...
+正在处理: AN202412301641477144_178_1_reproduced1 (难度: easy)
+生成摘要: 张佳持有深圳橙馨智创智能科技有限公司 37.50% 的股权。深圳橙馨智创智能科技有限公司持有深圳橙馨...
+正在处理: AN202205231567421544_82_1 (难度: easy)
+生成摘要: “海通证券股份有限公司 持有 海通开元投资有限公司 100.00% 的股权。海通开元投资有限公司 持...
+正在处理: AN202306131590915716_92_1 (难度: easy)
+生成摘要: 湖南省人民政府国有资产监督管理委员会持有湖南省人民政府国有资产监督管理委员会 100.00% 的股权...
+正在处理: AN201710110945877474_73_2 (难度: easy)
+生成摘要: 甘源等15名投资者持有朱学军37.38%的股权。甘源等15名投资者持有崔小丽15.38%的股权。甘源...
+正在处理: AN202209271578707984_90_1_reproduced1 (难度: easy)
+生成摘要: 和晶科技持有和晶智能 68.92% 的股权。安徽新材基金持有和晶智能 12.95% 的股权。淮北中小...
+正在处理: AN202501251642553576_185_1_reproduced2 (难度: easy)
+生成摘要: “雷丽雅持有诸暨知合企业管理合伙企业（有限合伙）35.39%的股权。云涵晨持有诸暨知合企业管理合伙企...
+正在处理: AN201710290990138938_140_1_reproduced1 (难度: easy)
+生成摘要: 冯欣爱持有上海沃达投资管理有限公司 72.3075% 的股权。费丽持有上海沃达投资管理有限公司 27...
+正在处理: AN201709170894997460_107_1_reproduced1 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: 马建溢持有 Assetisino Group Limited 100% 的股权。Assetisino...
+正在处理: AN202405161633545574_126_1 (难度: easy)
+生成摘要: 李赫然持有青岛松露股权投资企业（有限合伙）99.00%的股权。马嘉旭持有青岛松露股权投资企业（有限合...
+正在处理: AN202403041625379637_163_1 (难度: easy)
+生成摘要: 林瑶持有北京顺景和投资管理有限公司 100.00% 的股权。北京顺景和投资管理有限公司持有北京君来资...
+正在处理: AN202412131641296429_85_1 (难度: easy)
+生成摘要: 蔡磊明持有无锡微研和兴投资合伙企业（有限合伙）43.00%的股权。其他合伙人持有无锡微研和兴投资合伙...
+正在处理: AN202501251642553576_294_1_reproduced2 (难度: easy)
+生成摘要: 冯辉佳持有上海德恩资产管理有限公司 100% 的股权。上海德恩资产管理有限公司持有嘉兴瑞麟创业投资合...
+正在处理: AN202501091641876370_100_1 (难度: easy)
+生成摘要: “陕西电子信息集团有限公司持有陕西长岭电气有限责任公司 36.00% 的股权。陕西长岭电气有限责任公...
+正在处理: AN201704260533860140_109_1 (难度: easy)
+生成摘要: 秦曙持有秦庆平 20.05% 的股权。秦庆平持有王咏梅 32.82% 的股权。王咏梅持有金能科技股份...
+正在处理: AN202304241585772395_87_1 (难度: easy)
+生成摘要: 陈晓敏持有汉铭投资 50.00% 的股权。翁荣荣持有汉铭投资 50.00% 的股权。...
+正在处理: AN202405311635051110_119_1 (难度: easy)
+生成摘要: 国务院国资委持有中国节能 91.65% 的股权。中国节能持有中节能生态 100% 的股权。中国节能持...
+正在处理: AN201804021115662187_163_1_reproduced1 (难度: easy)
+生成摘要: 鲁霖英持有杭州鼎泰实业集团有限公司 77.78% 的股权。岑国持有杭州鼎泰实业集团有限公司 22.2...
+正在处理: AN201707060699886855_80_2 (难度: easy)
+生成摘要: “隆源持有北京嘉实博投资管理有限公司 27.51% 的股权。隆源持有北京科信源矿业投资有限公司 28...
+正在处理: AN202404301632063225_179_1_reproduced1 (难度: easy)
+生成摘要: 斐控泰克持有 Luxenbourg Company 100% 的股权。Luxenbourg Comp...
+正在处理: AN202405311635051110_98_1_reproduced1 (难度: easy)
+生成摘要: 窦玉持有宁德大北 70% 的股权。陶雅天持有宁德大北 30% 的股权。宁德大北持有土生堂 0.08%...
+正在处理: AN201702270368243790_80_1_reproduced1 (难度: easy)
+生成摘要: 廉风持有东大控股 99.2% 的股权。东大控股持有东大市政 100% 的股权。东大市政持有东吴咨询 ...
+正在处理: AN202412301641477144_212_1 (难度: easy)
+生成摘要: 赵志坚持有北京复朴道和投资管理有限公司 38.00% 的股权。王军峰持有北京复朴道和投资管理有限公司...
+正在处理: AN202302271583833776_171_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国电子科技集团有限公司 100.00% 的股权。中国电子科技集团有...
+正在处理: AN202405311635053068_73_1_reproduced1 (难度: easy)
+生成摘要: 殷雨持有冠鸿智能 23.86% 的股权。  
+冯建琴持有冠鸿智能 23.86% 的股权。  
+陈晓涵...
+正在处理: AN201612060163918378_55_2_reproduced1 (难度: easy)
+生成摘要: 水绕持有无锡信捷电气股份有限公司 46.80% 的股权。  
+华菊持有无锡信捷电气股份有限公司 28...
+正在处理: AN202205231567421544_131_1 (难度: easy)
+生成摘要: 许晓明持有武汉鑫百年投资管理有限公司（普通合伙人）99.00%的股权。武汉鑫百年投资管理有限公司（普...
+正在处理: AN202412301641477144_212_1_reproduced1 (难度: easy)
+生成摘要: 朱娟磊持有北京复朴道和投资管理有限公司 38.00% 的股权。  
+雷娴子持有北京复朴道和投资管理有...
+正在处理: AN202406291637057600_75_1_reproduced2 (难度: easy)
+生成摘要: “邬曼持有上海艺橙企业管理咨询中心 100% 的股权。上海艺橙企业管理咨询中心持有上海悦悦企业管理咨...
+正在处理: AN202303201584416373_81_1_reproduced1 (难度: easy)
+生成摘要: 王慧持有长沙楚天投资集团有限公司 47.4580% 的股权。长沙楚天投资集团有限公司持有楚天科技股份...
+正在处理: AN202304281586091419_96_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国节能环保集团有限公司 100% 的股权。中国节能环保集团有限公司...
+正在处理: AN202403041625379637_239_1 (难度: easy)
+生成摘要: 长沙市人民政府持有长沙投资控股集团公司 100.00% 的股权。长沙投资控股集团公司持有长沙市长财基...
+正在处理: AN202501021641516272_107_1 (难度: easy)
+生成摘要: “陈建华、梁玉华夫妇持有恒盛投资（大连）有限公司 100% 的股权。恒盛投资（大连）有限公司持有恒盛...
+正在处理: AN202501251642553576_248_1_reproduced2 (难度: easy)
+生成摘要: 岑哲琴持有上海绿冠投资管理有限公司 80% 的股权。葛斌连持有上海绿冠投资管理有限公司 20% 的股...
+正在处理: AN202404301632063225_151_1_reproduced1 (难度: easy)
+生成摘要: “邹晶林持有常州朴铮投资合伙企业（有限合伙）99.00% 的股权。曹青琴持有常州朴铮投资合伙企业（有...
+正在处理: AN202403041625379637_248_1 (难度: easy)
+生成摘要: 中国农业发展银行持有中国农发重点建设基金有限公司 100.00% 的股权。中国农业发展银行持有国家开...
+正在处理: AN202412301641477144_206_1_reproduced2 (难度: easy)
+生成摘要: 康玉持有宁波未毅贸易有限公司 99.50% 的股权。宁波未毅贸易有限公司持有宁波未毅投资有限公司 9...
+正在处理: AN202210261579483178_76_1 (难度: easy)
+生成摘要: “赵轶持有杭州长川科技股份有限公司 23.49% 的股权。徐昕持有长川投资 57.13% 的股权。长...
+正在处理: AN202412141641305932_65_1 (难度: easy)
+生成摘要: 宁夏回族自治区人民政府持有宁夏国有资本运营集团有限责任公司 100% 的股权。宁夏国有资本运营集团有...
+正在处理: AN202405161633545574_108_1 (难度: easy)
+生成摘要: 一致行动人持有李孝春 20% 的股权。一致行动人持有戴道国 35% 的股权。李孝春持有湖南百宜环保科...
+正在处理: AN202209041578017549_199_1 (难度: easy)
+生成摘要: 成都润博持有成都泰特 66% 的股权。成都润博持有北威科技 100% 的股权。成都润博持有泸州润博 ...
+正在处理: AN202501251642553576_241_1_reproduced1 (难度: easy)
+生成摘要: 康荣持有上海德观资产管理有限公司 100% 的股权。上海德观资产管理有限公司持有嘉兴景鹏股权投资合伙...
+正在处理: AN202303201584416373_90_1_reproduced1 (难度: easy)
+生成摘要: “楚天科技持有时洁 50.9928% 的股权。时洁持有时雅 26.1935% 的股权。楚天科技持有金...
+正在处理: AN201707060699886855_80_2_reproduced1 (难度: easy)
+生成摘要: 云峰华持有北京嘉实资本投资管理有限公司 27.51% 的股权。  
+云峰华持有北京中信产业投资有限公...
+正在处理: AN202303011583933225_133_1 (难度: easy)
+生成摘要: “50名自然人股东持有聚泉投资100%的股权。48名自然人股东持有聚贤投资100%的股权。47名自然...
+正在处理: AN202501251642553576_351_1 (难度: easy)
+生成摘要: 内江市国有资产监督管理委员会持有内江新区投资发展有限公司 100% 的股权。内江新区投资发展有限公司...
+正在处理: AN202404301632063225_113_1_reproduced2 (难度: easy)
+生成摘要: “苏州国际集团有限公司持有苏州高新创业投资集团有限公司 100% 的股权。苏州高新创业投资集团有限公...
+正在处理: AN201704260533860140_109_1_reproduced2 (难度: easy)
+生成摘要: “潘浩涵持有朱云 20.05% 的股权。朱云持有吴天 32.82% 的股权。吴天持有金能科技股份有限...
+正在处理: AN202501091641876370_75_1 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: 陕西省人民政府国有资产监督管理委员会持有陕西电子信息集团有限公司 51.00% 的股权。陕西电子信息...
+正在处理: AN202501251642553576_370_1_reproduced2 (难度: easy)
+生成摘要: 许涵洁持有杭州伯翰资产管理有限公司 60% 的股权。  
+廉琪持有杭州伯翰资产管理有限公司 30% ...
+正在处理: AN202302271583833776_128_1 (难度: easy)
+生成摘要: “北京市科学技术委员会持有北京首都科技发展集团有限公司 100.00% 的股权。”...
+正在处理: AN202405311635051110_98_1 (难度: easy)
+生成摘要: 赵庆睿持有宁德大北 70% 的股权。任俊涛持有宁德大北 30% 的股权。宁德大北持有土生堂 0.08...
+正在处理: AN202501251642553576_261_1 (难度: easy)
+生成摘要: 窦伟中持有上海博池资产管理有限公司 100% 的股权。上海博池资产管理有限公司持有嘉兴翊柏创业投资合...
+正在处理: AN202405161633545574_126_1_reproduced1 (难度: easy)
+生成摘要: 孔霖持有青岛松露股权投资企业（有限合伙）99.00%的股权。赵建翔持有青岛松露股权投资企业（有限合伙...
+正在处理: AN202403041625379637_125_1_reproduced1 (难度: easy)
+生成摘要: 何香持有长沙智诚高达企业管理合伙企业（有限合伙）98.27%的股权。金雅持有长沙智诚高达企业管理合伙...
+正在处理: AN202212011580738760_85_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国航天科技集团有限公司 100% 的股权。中国航天科技集团有限公司...
+正在处理: AN202304241585772395_111_1_reproduced2 (难度: easy)
+生成摘要: 威妹持有乐志 95.00% 的股权。喻英持有乐志 5.00% 的股权。乐志持有顾天霖 100.00%...
+正在处理: AN201611150100127563_90_1_reproduced2 (难度: easy)
+生成摘要: “陈卫东等44位自然人持有金翠宇 41.39% 的股权。蓝壹创投等5家法人持有金翠宇 35.32% ...
+正在处理: AN202304241585772395_87_1_reproduced1 (难度: easy)
+生成摘要: 吕飞持有汉铭投资 50.00% 的股权。汤婉淑持有汉铭投资 50.00% 的股权。...
+正在处理: AN201702270368243785_67_2_reproduced1 (难度: easy)
+生成摘要: “实际控制人持有谈士力 30.94% 的股权。实际控制人持有汤嘉 28.22% 的股权。谈士力持有上...
+正在处理: AN202205231567421544_126_1 (难度: easy)
+生成摘要: 钱文胜持有苏州-奥资本管理有限公司 58.00% 的股权。陆琦炜持有苏州-奥资本管理有限公司 42....
+正在处理: AN201805141143418397_103_1_reproduced1 (难度: easy)
+生成摘要: “David Cheng Qian 持有 CVL 100% 的股权。David Cheng Qian...
+正在处理: AN202310121601263405_83_1 (难度: easy)
+生成摘要: 聂杰持有厦门鹭艺阁企业管理咨询合伙企业（有限合伙）31.00%的股权。  
+彭仲斌持有厦门鹭艺阁企业...
+正在处理: AN202209041578017549_110_1_reproduced1 (难度: easy)
+生成摘要: 常光雅持有北京君融玖富创业投资管理有限公司 50.42% 的股权。北京君融玖富创业投资管理有限公司持...
+正在处理: AN202303201584416373_81_1 (难度: easy)
+生成摘要: 唐岳持有长沙楚天投资集团有限公司 47.4580% 的股权。长沙楚天投资集团有限公司持有楚天科技股份...
+正在处理: AN201412190007948216_70_1_reproduced1 (难度: easy)
+生成摘要: 吴佳持有福建新微科技有限公司 90.00% 的股权。福建新微科技有限公司持有新疆新微房地产开发有限公...
+正在处理: AN202205231567421544_116_1_reproduced1 (难度: easy)
+生成摘要: 谢洁持有御物珠宝 70.00% 的股权。窦淑持有御物珠宝 30.00% 的股权。...
+正在处理: AN202405311635051110_93_1_reproduced1 (难度: easy)
+生成摘要: 方明菊持有宁德大北 70.00% 的股权。  
+卞泽持有宁德大北 30.00% 的股权。  
+宁德大...
+正在处理: AN201804021115662187_163_1 (难度: easy)
+生成摘要: 周贤海持有杭州鼎泰实业集团有限公司 77.78% 的股权。王小丽持有杭州鼎泰实业集团有限公司 22....
+正在处理: AN202501131641904010_68_1 (难度: easy)
+生成摘要: 国务院国资委持有中国通用技术（集团）控股有限责任公司 100% 的股权。中国通用技术（集团）控股有限...
+正在处理: AN202205231567421544_126_1_reproduced2 (难度: easy)
+生成摘要: “鲁晨持有苏州-奥资本管理有限公司 58.00% 的股权。毕菊持有苏州-奥资本管理有限公司 42.0...
+正在处理: AN202501251642553576_291_1_reproduced1 (难度: easy)
+生成摘要: 汤雅悦持有上海锦悦投资管理有限公司 60% 的股权。云淑梅持有上海锦悦投资管理有限公司 20% 的股...
+正在处理: AN201505060009504265_62_2 (难度: easy)
+生成摘要: “张许科持有普莱柯生物工程股份有限公司 44.64% 的股权。孙进忠持有普莱柯生物工程股份有限公司 ...
+正在处理: AN202209201578544234_90_1_reproduced1 (难度: easy)
+生成摘要: 东莞市瑞强光学科技有限公司持有东莞市瑞强光学科技有限公司 31.90% 的股权。东莞市瑞强光学科技有...
+正在处理: AN202209271578707984_90_1 (难度: easy)
+生成摘要: 和晶科技持有和晶智能 68.92% 的股权。安徽新材基金持有和晶智能 12.95% 的股权。淮北中小...
+正在处理: AN202412241641416700_102_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国华电集团有限公司 90% 的股权。全国社会保障基金理事会持有中国...
+正在处理: AN202306081590573045_73_1 (难度: easy)
+生成摘要: 唐伟忠持有杭州九寰企业管理咨询合伙企业（有限合伙）65.00%的股权。  
+唐力持有杭州九寰企业管理...
+正在处理: AN202412301641477144_212_1_reproduced2 (难度: easy)
+生成摘要: 秦梅持有北京复朴道和投资管理有限公司 38.00% 的股权。俞杰光持有北京复朴道和投资管理有限公司 ...
+正在处理: AN202209041578017549_98_1 (难度: easy)
+生成摘要: 程浩持有珠海千红资本投资有限公司（GP）45.00%的股权。珠海千红资本投资有限公司（GP）持有珠海...
+正在处理: AN202501251642553576_348_1_reproduced2 (难度: easy)
+生成摘要: 方香持有宁波俯拾仰取企业管理合伙企业（有限合伙）70%的股权。宁波俯拾仰取企业管理合伙企业（有限合伙...
+正在处理: AN202404301632063225_113_1_reproduced1 (难度: easy)
+生成摘要: “苏州国际集团有限公司持有苏州高新创业投资集团有限公司 100% 的股权。苏州高新创业投资集团有限公...
+正在处理: AN202501251642553576_185_1 (难度: easy)
+生成摘要: 刘志彤持有宁波志知企业管理合伙企业（有限合伙）35.39%的股权。秦越洲持有宁波志知企业管理合伙企业...
+正在处理: AN202412301641477144_153_1_reproduced2 (难度: easy)
+生成摘要: 方彦佳持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰股权...
+正在处理: AN202306261591570762_66_1 (难度: easy)
+生成摘要: 美利云持有星河科技 100% 的股权。...
+正在处理: AN201807231169314578_71_1 (难度: easy)
+生成摘要: 桂冠持有国海投资 100% 的股权。国海投资持有湖南高新创投 7% 的股权。湖南高新创投持有军工集团...
+正在处理: AN202307261592663434_100_1_reproduced2 (难度: easy)
+生成摘要: “涵涵持有姜堰霖 20.4% 的股权。姜堰霖持有深创投新材料基金 45.8% 的股权。姜堰霖持有圣久...
+正在处理: AN202501251642553576_248_1_reproduced1 (难度: easy)
+生成摘要: 薛飞英持有上海绿冠投资管理有限公司 80% 的股权。傅林梅持有上海绿冠投资管理有限公司 20% 的股...
+正在处理: AN201612060163918378_55_2_reproduced2 (难度: easy)
+生成摘要: “朱涵持有无锡信捷电气股份有限公司 46.80% 的股权。孙银蓉持有无锡信捷电气股份有限公司 28....
+正在处理: AN201701230287989474_64_1_reproduced1 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: “鲁复 持有 江山欧派门业股份有限公司 13.20% 的股权。汤轩 持有 江山欧派门业股份有限公司 ...
+正在处理: AN202205231567421544_103_1 (难度: easy)
+生成摘要: “深圳市东方富海投资管理股份有限公司 持有 深圳市东方富海创业投资管理有限公司 100.00% 的股...
+正在处理: AN202205231567421544_126_2_reproduced1 (难度: easy)
+生成摘要: 苗轩明持有章文佳 58.00% 的股权。苏雅持有章文佳 42.00% 的股权。...
+正在处理: AN202501251642553576_255_1_reproduced1 (难度: easy)
+生成摘要: “杨志持有湖州睿欣创业投资合伙企业（有限合伙）20% 的股权。平杰佳持有湖州睿欣创业投资合伙企业（有...
+正在处理: AN202205231567421544_126_2_reproduced2 (难度: easy)
+生成摘要: 花倩持有吕淑平 58.00% 的股权。窦芳芳持有吕淑平 42.00% 的股权。...
+正在处理: AN202501251642553576_135_1_reproduced2 (难度: easy)
+生成摘要: 时秋持有乐妮彦 60% 的股权。乐妮彦持有恒阵（海南）私募基金管理有限公司 40% 的股权。
+
+恒阵...
+正在处理: AN202412301641477144_247_1 (难度: easy)
+生成摘要: 李荣照持有深圳先导三号企业管理中心（有限合伙）60.5%的股权。深圳先导三号企业管理中心（有限合伙）...
+正在处理: AN202205231567421544_112_1_reproduced1 (难度: easy)
+生成摘要: 浙江省人民政府国有资产监督管理委员会持有浙江省交通投资集团有限公司 90.00% 的股权。浙江省交通...
+正在处理: AN202412301641477144_219_1_reproduced2 (难度: easy)
+生成摘要: 秦源强持有深圳中广科技投资中心（有限合伙）99.00%的股权。深圳中广科技投资中心（有限合伙）持有华...
+正在处理: AN202501131641904010_180_1 (难度: easy)
+生成摘要: 国务院国资委持有中国通用技术（集团）控股有限责任公司 100% 的股权。中国通用技术（集团）控股有限...
+正在处理: AN201901131284463222_92_1 (难度: easy)
+生成摘要: 吴仁荣持有泰州开发区佰德医药科技有限公司 52.32% 的股权。陈学军持有泰州开发区佰德医药科技有限...
+正在处理: AN201401140004972229_85_1 (难度: easy)
+生成摘要: 园区经发持有元禾控股（原苏州集团更名）70%的股权。元禾控股持有中科创投100%的股权。中科创投持有...
+正在处理: AN201712171067316083_86_1 (难度: easy)
+生成摘要: “威建国持有君泰投资 75% 的股权。范小凤持有君泰投资 20% 的股权。君泰投资持有常州朗博密封科...
+正在处理: AN202412301641477144_247_1_reproduced1 (难度: easy)
+生成摘要: 卜华志持有深圳先导远三号企业管理中心（有限合伙）0.05%的股权。深圳先导远三号企业管理中心（有限合...
+正在处理: AN201708130798758646_76_1 (难度: easy)
+生成摘要: 顾建平持有香塘集团 55% 的股权。顾振其持有香塘集团 45% 的股权。香塘集团持有其他股东 88....
+正在处理: AN202405161633545574_108_1_reproduced2 (难度: easy)
+生成摘要: “一致行动人 持有 冯莹 20% 的股权。一致行动人 持有 邹媛媛 35% 的股权。一致行动人 持有...
+正在处理: AN201608180017152307_86_1_reproduced1 (难度: easy)
+生成摘要: 安图实业持有安图生物 74.99% 的股权。安图生物持有安图仪器 100% 的股权。安图生物持有安图...
+正在处理: AN202501251642553576_241_1 (难度: easy)
+生成摘要: 钱学军持有上海德观资产管理有限公司 100% 的股权。上海德观资产管理有限公司持有嘉兴银联股权投资合...
+正在处理: AN201702270368243785_67_2_reproduced2 (难度: easy)
+生成摘要: 实际控制人持有谈士力 30.94% 的股权。实际控制人持有陶玲玉 28.22% 的股权。谈士力持有上...
+正在处理: AN201704260533860140_109_1_reproduced1 (难度: easy)
+生成摘要: 康轩持有金能科技股份有限公司 20.05% 的股权。皮雨莹持有金能科技股份有限公司 32.82% 的...
+正在处理: AN202306081590573045_82_1 (难度: easy)
+生成摘要: 王晓明持有蓝山县投资有限公司 47.25% 的股权。  
+张引生持有蓝山县投资有限公司 42.75%...
+正在处理: AN202205281568449327_90_1 (难度: easy)
+生成摘要: 巫少峰持有苏州华扬同创投资中心（有限合伙）1%的股权。朱小燕持有苏州华扬同创投资中心（有限合伙）99...
+正在处理: AN201904011313232817_84_1 (难度: easy)
+生成摘要: “邓文持有四川天味食品集团股份有限公司 73.38% 的股权。唐璐持有四川天味食品集团股份有限公司 ...
+正在处理: AN202403051625512663_160_1_reproduced2 (难度: easy)
+生成摘要: “深圳市麦捷微电子科技股份有限公司持有成都金之川电子有限公司 67.5000% 的股权。汤翠持有成都...
+正在处理: AN202209041578017549_89_1_reproduced1 (难度: easy)
+生成摘要: “曹凤持有北京君融玖富创业投资管理有限公司 50.42% 的股权。北京君融玖富创业投资管理有限公司持...
+正在处理: AN201603310014186543_51_2_reproduced2 (难度: easy)
+生成摘要: 柳强子持有飞科投资98%的股权。毕伟持有飞科投资2%的股权。飞科投资持有上海飞科电器股份有限公司90...
+正在处理: AN202412301641477144_183_1_reproduced2 (难度: easy)
+生成摘要: 张琳持有珠海横琴君道智创科技有限公司 37.50% 的股权。珠海横琴君道智创科技有限公司持有深圳创维...
+正在处理: AN201707060699886855_80_2_reproduced2 (难度: easy)
+生成摘要: 毕嘉嘉持有北京嘉实鼎博投资管理有限公司 27.51% 的股权。毕嘉嘉持有北京信融汇业投资有限公司 2...
+正在处理: AN202406291637057600_75_1 (难度: easy)
+生成摘要: 徐非持有上海艺橙企业管理咨询中心 100% 的股权。上海艺橙企业管理咨询中心持有上海悦悦企业管理咨询...
+正在处理: AN202403041625379637_207_1_reproduced2 (难度: easy)
+生成摘要: 杨彩倩持有万林国际控股有限公司 100.00% 的股权。...
+正在处理: AN202412301641477144_100_1_reproduced1 (难度: easy)
+生成摘要: 水琪持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰途股权...
+正在处理: AN202303211584454080_88_1 (难度: easy)
+生成摘要: 安徽省人民政府国有资产监督管理委员会持有安徽省投资集团控股有限公司 100.00% 的股权。安徽省投...
+正在处理: AN201611150100127563_48_1_reproduced1 (难度: easy)
+生成摘要: 百慕大科达持有信博国际 100% 的股权。百慕大科达持有金文志 100% 的股权。百慕大科达持有孔皓...
+正在处理: AN202310091601107655_73_1 (难度: easy)
+生成摘要: 深圳港集团有限公司持有深圳市盐港港口运营有限公司 100% 的股权。深圳市盐港港口运营有限公司持有盐...
+正在处理: AN201412190007948220_79_2 (难度: easy)
+生成摘要: 冯正功持有苏州工业园区设计研究院股份有限公司 36.78% 的股权。邹金新等46名自然人持有苏州工业...
+正在处理: AN202306131590915716_67_1 (难度: easy)
+生成摘要: 湖南省人民政府国有资产监督管理委员会持有湖南有色产业投资集团有限责任公司 100.00% 的股权。...
+正在处理: AN202405161633545574_134_1 (难度: easy)
+生成摘要: 陈迎新持有长沙润合企业管理合伙企业（有限合伙）99.00%的股权。黄分平持有长沙润合企业管理合伙企业...
+正在处理: AN202412231641403746_99_1 (难度: easy)
+生成摘要: 海通证券股份有限公司持有海通恒信金融集团有限公司 100.00% 的股权。海通证券股份有限公司持有海...
+正在处理: AN202304241585772395_75_1_reproduced1 (难度: easy)
+生成摘要: 尤雅持有齐轩 95.00% 的股权。戚强持有齐轩 5.00% 的股权。齐轩持有鲁柔辉 100.00%...
+正在处理: AN201611150100127563_48_1_reproduced2 (难度: easy)
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+生成摘要: 百慕大科达持有信博国际 100% 的股权。百慕大科达持有孔子荣 100% 的股权。百慕大科达持有钱青...
+正在处理: AN202501131641904010_73_1 (难度: easy)
+生成摘要: 国务院国资委持有中国通用技术（集团）控股有限责任公司 100% 的股权。中国通用技术（集团）控股有限...
+正在处理: AN202302271583833776_110_1_reproduced1 (难度: easy)
+生成摘要: 吕慧军持有北京智芯互联半导体科技有限公司 40.39% 的股权。李然持有北京智芯互联半导体科技有限公...
+正在处理: AN202412301641477144_168_1 (难度: easy)
+生成摘要: 陈锐彬持有广州谢诺投资集团有限公司 27.65% 的股权。广州谢诺投资集团有限公司持有广州谢诺辰股权...
+正在处理: AN201712191068147425_72_2 (难度: easy)
+生成摘要: 昆吾九鼎投资控股股份有限公司持有昆吾九鼎投资管理有限公司 100% 的股权。昆吾九鼎投资管理有限公司...
+正在处理: AN202501251642553576_332_1_reproduced1 (难度: easy)
+生成摘要: 王静持有南通博事德企业管理合伙企业（有限合伙）40%的股权。滕昊宏持有南通博事德企业管理合伙企业（有...
+正在处理: AN201712191068147425_72_2_reproduced2 (难度: easy)
+生成摘要: “昆仑吾九鼎投资控股股份有限公司持有昆仑吾九鼎投资管理有限公司 100% 的股权。昆仑吾九鼎投资管理...
+正在处理: AN201603020013673458_84_1 (难度: easy)
+生成摘要: 西藏华钰矿业股份有限公司持有西藏日喀则嘉实矿业有限公司 80% 的股权。西藏华钰矿业股份有限公司持有...
+正在处理: AN202306081590573045_82_1_reproduced2 (难度: easy)
+生成摘要: 廉惠持有蓝山投资有限公司 47.25% 的股权。郑平怡持有蓝山投资有限公司 42.75% 的股权。花...
+正在处理: AN202304241585772395_111_1_reproduced1 (难度: easy)
+生成摘要: 张志持有俞爱光 95.00% 的股权。华涵婉持有俞爱光 5.00% 的股权。俞爱光持有唐珊 100....
+正在处理: AN202306301591945004_74_1_reproduced1 (难度: easy)
+生成摘要: 杨凡雅持有成都双流逸仙天园房地产开发有限公司 100.00% 的股权。成都双流逸仙天园房地产开发有限...
+正在处理: AN202412141641305932_59_1 (难度: easy)
+生成摘要: 宁夏回族自治区人民政府持有宁夏国有资本运营集团有限责任公司 100% 的股权。宁夏国有资本运营集团有...
+正在处理: AN202305221587050969_86_1 (难度: easy)
+生成摘要: 国务院国资委持有招商局集团 100% 的股权。招商局集团持有招商局轮船 100% 的股权。招商局轮船...
+正在处理: AN202302201583393052_96_1_reproduced1 (难度: easy)
+生成摘要: “汤华子持有厦门鹭意彩色母粒有限公司 62.9999% 的股权。康浩莲持有厦门鹭意彩色母粒有限公司 ...
+正在处理: AN202302271583833776_116_1 (难度: easy)
+生成摘要: 国务院国有资产监督管理委员会持有中国电子科技集团有限公司 100.00% 的股权。中国电子科技集团有...
+正在处理: AN202310121601263405_87_1 (难度: easy)
+生成摘要: “聂杰持有厦门鹭艺海企业管理合伙企业（有限合伙）9.00% 的股权。郜建新持有厦门鹭艺海企业管理合伙...
+正在处理: AN202310121601263405_83_1_reproduced1 (难度: easy)
+生成摘要: 葛文子持有厦门鹭艺阁企业管理咨询合伙企业（有限合伙）31.00%的股权。薛佳持有厦门鹭艺阁企业管理咨...
+正在处理: AN202403041625379637_256_1 (难度: easy)
+生成摘要: “长沙经济技术开发区管理委员会持有长沙经济技术开发集团有限公司 100.00% 的股权。长沙经济技术...
+正在处理: AN201611150100127563_90_1 (难度: easy)
+生成摘要: 陈冬根持有科达科技 35.32% 的股权。蓝壹创投等5家法人持有科达科技 23.29% 的股权。陈卫...
+正在处理: AN201702200354248098_66_1 (难度: easy)
+生成摘要: 陈志敏持有北京海量数据技术股份有限公司 41.18% 的股权。朱华威持有北京海量数据技术股份有限公司...
+
+难度 easy 的摘要已保存至: /data/wufanghao/AAAI_2025/benchmark/workshop_1/global/interVL/result/summary_outputs_easy.json (共 452 张图片)
+全部完成！

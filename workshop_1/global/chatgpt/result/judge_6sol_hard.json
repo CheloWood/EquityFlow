@@ -1,0 +1,1019 @@
+{
+  "AN201704260533856140_91_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201901131284463222_78_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无遗漏或错误。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201702210355872433_74_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值均正确，控制方向无误，层级结构清晰。唯一问题是人名'陈雅卿'被误写为'陈雁卿'，属于实体名称错误，扣10分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值均正确，控制方向无误，层级结构清晰。唯一问题是人名'陈雅卿'被误写为'陈雁卿'，属于实体名称错误，扣10分。\", \"hallucination_detected\": true}"
+  },
+  "AN201612260219288060_101_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，与标准数据一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，与标准数据一致。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201903191307421891_92_1": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，拓扑层级清晰正确。但存在一处实体名称错误：将'胡淇翔'误写为'胡洪翔'，属于实体识别错误，扣20分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 80, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，拓扑层级清晰正确。但存在一处实体名称错误：将'胡淇翔'误写为'胡洪翔'，属于实体识别错误，扣20分。\", \"hallucination_detected\": true}"
+  },
+  "AN201803191106486042_88_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了上海亲蓓对上海力涌的100%持股关系，且错误地将上海亲蓓对爱婴室物流的持股比例写为10%（实际为90%），同时遗漏了上海力涌对爱婴室物流的10%持股关系，并错误添加了上海亲蓓对厦门悦儿的100%持股关系（实际不存在）。整体层级结构基本清晰，但存在关系遗漏和比例错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了上海亲蓓对上海力涌的100%持股关系，且错误地将上海亲蓓对爱婴室物流的持股比例写为10%（实际为90%），同时遗漏了上海力涌对爱婴室物流的10%持股关系，并错误添加了上海亲蓓对厦门悦儿的100%持股关系（实际不存在）。整体层级结构基本清晰，但存在关系遗漏和比例错误。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201702270368243790_60_1": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在多处实体名称错误（如张间芳误为张闯芳、张慧频等人误为张慧颖等人、菁信智能误为青信智能），这些错误不影响关系结构，但属于事实性错误，因此准确率扣分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 80,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在多处实体名称错误（如张间芳误为张闯芳、张慧频等人误为张慧颖等人、菁信智能误为青信智能），这些错误不影响关系结构，但属于事实性错误，因此准确率扣分。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202411091640803605_78_1": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 90.10000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，但遗漏了'青岛市国资委→国信集团'这一关系，且错误地表述为'青岛市国资委→城投集团'，导致覆盖率扣分。准确率方面，该错误属于控制方向反转，扣20分，其余比例数值均正确。拓扑逻辑清晰，层级结构正确，无关系错配。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，但遗漏了'青岛市国资委→国信集团'这一关系，且错误地表述为'青岛市国资委→城投集团'，导致覆盖率扣分。准确率方面，该错误属于控制方向反转，扣20分，其余比例数值均正确。拓扑逻辑清晰，层级结构正确，无关系错配。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201512220012283123_60_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 60,
+    "topology_score": 100,
+    "overall_score": 86.8,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处实体名称错误（曹玉锋、蒲素高华、元然琼文、车献平、大连乾景）和比例标注错误（分公司比例应为未标注但描述为全部股权），影响准确率。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 60,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处实体名称错误（曹玉锋、蒲素高华、元然琼文、车献平、大连乾景）和比例标注错误（分公司比例应为未标注但描述为全部股权），影响准确率。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201801021072728925_135_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，无遗漏；持股比例和方向基本正确，仅将'天津瑞荣'误写为'天津瑞莱'，属于实体名称错误，扣10分；拓扑结构清晰，层级顺序正确，分支分组合理。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，无遗漏；持股比例和方向基本正确，仅将'天津瑞荣'误写为'天津瑞莱'，属于实体名称错误，扣10分；拓扑结构清晰，层级顺序正确，分支分组合理。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202501251642553576_117_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 70,
+    "topology_score": 100,
+    "overall_score": 90.1,
+    "reasoning_summary": "摘要覆盖了所有31条股权关系，无遗漏。但存在多处实体名称错误：曹凤璇应为曹风璇、乐宸杰应为乐晨杰、彭容超应为彭蓉超、杨唯刚应为杨雅刚、葛莹应为葛荘，共5处名称错误，每处扣10分，准确率得70分。拓扑结构为单层星型结构，所有关系均正确指向同一目标企业，层级顺序正确，得100分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 70, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了所有31条股权关系，无遗漏。但存在多处实体名称错误：曹凤璇应为曹风璇、乐宸杰应为乐晨杰、彭容超应为彭蓉超、杨唯刚应为杨雅刚、葛莹应为葛荘，共5处名称错误，每处扣10分，准确率得70分。拓扑结构为单层星型结构，所有关系均正确指向同一目标企业，层级顺序正确，得100分。\", \"hallucination_detected\": true}"
+  },
+  "AN201701040238150399_55_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据一致。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201703210425317796_126_2_reproduced2": {
+    "coverage_score": 60,
+    "accuracy_score": 70,
+    "topology_score": 50,
+    "overall_score": 59.900000000000006,
+    "reasoning_summary": "摘要覆盖了大部分核心关系，但遗漏了部分实体和关系，如北京国裕汽车租赁公司持有国盛华兴投资有限公司3%的关系被遗漏，且存在实体名称错误（如'珠海中汽大有有限公司'应为'珠海中汽大有限公司'，'北京诚志融展资产管理公司'应为'北京诚志融晟资产管理公司'）和比例错误（如中招国际招标有限公司持有国盛华兴投资有限公司的比例应为10%但摘要中未明确，且存在其他比例错误）。拓扑结构部分混乱，存在关系错配和层级顺序问题。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 70,\n  \"topology_score\": 50,\n  \"reasoning_summary\": \"摘要覆盖了大部分核心关系，但遗漏了部分实体和关系，如北京国裕汽车租赁公司持有国盛华兴投资有限公司3%的关系被遗漏，且存在实体名称错误（如'珠海中汽大有有限公司'应为'珠海中汽大有限公司'，'北京诚志融展资产管理公司'应为'北京诚志融晟资产管理公司'）和比例错误（如中招国际招标有限公司持有国盛华兴投资有限公司的比例应为10%但摘要中未明确，且存在其他比例错误）。拓扑结构部分混乱，存在关系错配和层级顺序问题。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201709170894997460_65_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201206100005282541_52_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，无遗漏；持股比例和方向基本正确，但将'宁波燕春投资咨询有限公司'误写为'宁波慈春投资咨询有限公司'，属于实体名称错误，扣10分；层级结构清晰，分支分组正确，拓扑逻辑完整。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，无遗漏；持股比例和方向基本正确，但将'宁波燕春投资咨询有限公司'误写为'宁波慈春投资咨询有限公司'，属于实体名称错误，扣10分；层级结构清晰，分支分组正确，拓扑逻辑完整。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202501251642553576_181_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 60,
+    "topology_score": 100,
+    "overall_score": 86.8,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处比例数值错误：姜明媛比例应为0.0247%却写成2.47%（偏差>5%），宜兴利通智巧投资企业持有江苏利通电子比例应为1.42%但证券代码误写为603629.SH（实际应为603632.SH），且奚建、费建媛的证券代码也误写为603629.SH（实际分别为603630.SH和603631.SH）。此外，韩磊佳误写为韩君佳，李君义误写为李军义，属于实体名称错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 60,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处比例数值错误：姜明媛比例应为0.0247%却写成2.47%（偏差>5%），宜兴利通智巧投资企业持有江苏利通电子比例应为1.42%但证券代码误写为603629.SH（实际应为603632.SH），且奚建、费建媛的证券代码也误写为603629.SH（实际分别为603630.SH和603631.SH）。此外，韩磊佳误写为韩君佳，李君义误写为李军义，属于实体名称错误。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202403041625379637_140_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN202405161633545574_131_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要完整覆盖了所有27条股权关系，无遗漏实体或关系；持股比例和控制方向均正确，仅将'马慧靓'误写为'马惠靓'，属于实体名称轻微错误，不影响数值准确性；层级结构清晰，从根节点到叶节点分组合理，拓扑逻辑完全正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有27条股权关系，无遗漏实体或关系；持股比例和控制方向均正确，仅将'马慧靓'误写为'马惠靓'，属于实体名称轻微错误，不影响数值准确性；层级结构清晰，从根节点到叶节点分组合理，拓扑逻辑完全正确。\", \"hallucination_detected\": false}"
+  },
+  "AN201703210425317796_141_2_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 76.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了上海尚颀投资管理合伙企业（有限合伙）的7%关系（被错误嫁接为上海尚颀股权投资基金一期合伙企业（有限合伙）持有自身7%），且将'西藏恒业峰实业有限公司'误写为'西藏恒业隆实业有限公司'，'上海尚颀'误写为'上海尚颐'。比例数值基本正确，但存在1处关系嫁接和1处实体名称错误，导致覆盖率和拓扑逻辑扣分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 80, \"topology_score\": 80, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了上海尚颀投资管理合伙企业（有限合伙）的7%关系（被错误嫁接为上海尚颀股权投资基金一期合伙企业（有限合伙）持有自身7%），且将'西藏恒业峰实业有限公司'误写为'西藏恒业隆实业有限公司'，'上海尚颀'误写为'上海尚颐'。比例数值基本正确，但存在1处关系嫁接和1处实体名称错误，导致覆盖率和拓扑逻辑扣分。\", \"hallucination_detected\": true}"
+  },
+  "AN202411091640803605_78_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 90.10000000000001,
+    "reasoning_summary": "摘要覆盖了除'青岛市国资委→城投集团'外的所有关系，遗漏1条关系扣10分；准确率方面，'青岛市国资委→城投集团'比例错误（100%应为未标注），扣20分；拓扑逻辑完全正确，层级清晰。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 90, \"accuracy_score\": 80, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了除'青岛市国资委→城投集团'外的所有关系，遗漏1条关系扣10分；准确率方面，'青岛市国资委→城投集团'比例错误（100%应为未标注），扣20分；拓扑逻辑完全正确，层级清晰。\", \"hallucination_detected\": true}"
+  },
+  "AN202501251642553576_117_1": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有31条股权关系，无遗漏。但存在两处实体名称错误：'迟骋'误写为'迟聘'，'葛荘'误写为'葛莹'，各扣10分，准确率得80分。所有持股比例数值正确，控制方向正确，层级结构清晰，拓扑逻辑满分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 80, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了所有31条股权关系，无遗漏。但存在两处实体名称错误：'迟骋'误写为'迟聘'，'葛荘'误写为'葛莹'，各扣10分，准确率得80分。所有持股比例数值正确，控制方向正确，层级结构清晰，拓扑逻辑满分。\", \"hallucination_detected\": true}"
+  },
+  "AN201603070013799031_105_1_reproduced1": {
+    "coverage_score": 60,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 63.400000000000006,
+    "reasoning_summary": "摘要覆盖了大部分核心实体和关系，但遗漏了部分关系（如白云电气集团对广东泓殿投资有限公司的80%持股），且存在实体名称错误（如将'广东泓殿投资有限公司'误写为'广东泓熙投资有限公司'）和比例数值错误（如3.33%误写为3.35%）。拓扑结构基本清晰，但存在关系嫁接和顺序混乱。整体质量中等。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 60,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要覆盖了大部分核心实体和关系，但遗漏了部分关系（如白云电气集团对广东泓殿投资有限公司的80%持股），且存在实体名称错误（如将'广东泓殿投资有限公司'误写为'广东泓熙投资有限公司'）和比例数值错误（如3.33%误写为3.35%）。拓扑结构基本清晰，但存在关系嫁接和顺序混乱。整体质量中等。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202411091640803605_78_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 70,
+    "overall_score": 73.3,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了'城投集团→城投创投'关系，并将'城投创投'错误地挂到'双星集团'下，同时遗漏了'城投创投'实体。比例数值均正确，但存在1处关系嫁接（双星集团→城投创投），导致拓扑逻辑扣分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 80, \"topology_score\": 70, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了'城投集团→城投创投'关系，并将'城投创投'错误地挂到'双星集团'下，同时遗漏了'城投创投'实体。比例数值均正确，但存在1处关系嫁接（双星集团→城投创投），导致拓扑逻辑扣分。\", \"hallucination_detected\": true}"
+  },
+  "AN202501251642553576_189_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要完整覆盖了所有21条股权关系，无遗漏。持股比例数值均正确，但将'酆霞秋'误写为'豐霞秋'，属于实体名称错误，扣10分。层级结构清晰，从根节点到子节点分组正确，拓扑逻辑完全正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有21条股权关系，无遗漏。持股比例数值均正确，但将'酆霞秋'误写为'豐霞秋'，属于实体名称错误，扣10分。层级结构清晰，从根节点到子节点分组正确，拓扑逻辑完全正确。\", \"hallucination_detected\": false}"
+  },
+  "AN201704240528362644_87_2": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，无遗漏；但存在两处实体名称错误：'高吕全'误写为'高日全'，'杲鑫投资'误写为'昊鑫投资'，属于实体识别错误，按比例数值错误（偏差>5%）各扣20分，共扣40分，准确率得60分；拓扑层级和分支组织完全正确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 80, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了所有实体和关系，无遗漏；但存在两处实体名称错误：'高吕全'误写为'高日全'，'杲鑫投资'误写为'昊鑫投资'，属于实体识别错误，按比例数值错误（偏差>5%）各扣20分，共扣40分，准确率得60分；拓扑层级和分支组织完全正确。\", \"hallucination_detected\": true}"
+  },
+  "AN202403041625379637_140_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201705030551860447_137_1": {
+    "coverage_score": 70,
+    "accuracy_score": 40,
+    "topology_score": 70,
+    "overall_score": 60.10000000000001,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了江苏海鸥对海鸥冷却技术（亚太）有限公司的100%持股关系，且将'海鸥冷却技术（亚太）有限公司'误写为'常鸥冷却技术（亚太）有限公司'，导致该实体及其关联关系缺失。准确率方面，存在多处实体名称错误（江仁锡误为江仁鹤、常州南部投资误为常州高翰投资、闻建东误为顾建东），且遗漏了海鸥冷却技术（亚太）有限公司对太丞股份有限公司和TRUWATER的持股关系，比例数值本身正确但关系缺失和名称错误影响准确性。拓扑逻辑基本正确，但实体名称错误导致关系嫁接，层级结构整体清晰。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 40, \"topology_score\": 70, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了江苏海鸥对海鸥冷却技术（亚太）有限公司的100%持股关系，且将'海鸥冷却技术（亚太）有限公司'误写为'常鸥冷却技术（亚太）有限公司'，导致该实体及其关联关系缺失。准确率方面，存在多处实体名称错误（江仁锡误为江仁鹤、常州南部投资误为常州高翰投资、闻建东误为顾建东），且遗漏了海鸥冷却技术（亚太）有限公司对太丞股份有限公司和TRUWATER的持股关系，比例数值本身正确但关系缺失和名称错误影响准确性。拓扑逻辑基本正确，但实体名称错误导致关系嫁接，层级结构整体清晰。\", \"hallucination_detected\": true}"
+  },
+  "AN201512220012283123_60_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 40,
+    "topology_score": 100,
+    "overall_score": 80.2,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处实体名称错误（如曹玉锋、大向金垣、董泰高华、费怡国兴、车献平、大连乾景）和比例标注错误（分公司比例应为未标注但描述为全部股权），导致准确率较低。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 40,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处实体名称错误（如曹玉锋、大向金垣、董泰高华、费怡国兴、车献平、大连乾景）和比例标注错误（分公司比例应为未标注但描述为全部股权），导致准确率较低。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202403041625379637_138_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据完全一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据完全一致。\", \"hallucination_detected\": false}"
+  },
+  "AN201511300011613392_63_1_reproduced2": {
+    "coverage_score": 40,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 80.2,
+    "reasoning_summary": "摘要覆盖了所有核心实体和主要关系，但遗漏了顾翔、岑英、薛蕾天、康琳、吕晓分别对道森油气、陈子欣、宝业公司的15条持股关系，覆盖率较低；所有提及的比例数值和控制方向均正确；层级结构清晰，分支组织正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 40, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了所有核心实体和主要关系，但遗漏了顾翔、岑英、薛蕾天、康琳、吕晓分别对道森油气、陈子欣、宝业公司的15条持股关系，覆盖率较低；所有提及的比例数值和控制方向均正确；层级结构清晰，分支组织正确。\", \"hallucination_detected\": false}"
+  },
+  "AN201803191106486042_88_1_reproduced1": {
+    "coverage_score": 80,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 81.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了上海亲蓓对爱婴室物流的90%持股关系，且将上海亲蓓对上海力涌的持股比例误写为90%（实际为100%），同时错误添加了上海亲蓓对厦门悦儿的100%持股关系（实际不存在）。整体层级结构基本清晰，但存在个别关系错配和比例错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 80,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了上海亲蓓对爱婴室物流的90%持股关系，且将上海亲蓓对上海力涌的持股比例误写为90%（实际为100%），同时错误添加了上海亲蓓对厦门悦儿的100%持股关系（实际不存在）。整体层级结构基本清晰，但存在个别关系错配和比例错误。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201505010009458158_72_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201703210425317796_141_2": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了上海尚颀投资管理合伙企业（有限合伙）对上海尚颀股权投资基金一期合伙企业（有限合伙）的7%持股关系，且将'西藏恒业峰实业有限公司'误写为'西藏恒业隆实业有限公司'，导致实体名称错误。比例数值基本正确，但存在一处实体名称错误。拓扑结构整体清晰，但存在一处实体名称错误导致关系嫁接。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 80, \"topology_score\": 85, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了上海尚颀投资管理合伙企业（有限合伙）对上海尚颀股权投资基金一期合伙企业（有限合伙）的7%持股关系，且将'西藏恒业峰实业有限公司'误写为'西藏恒业隆实业有限公司'，导致实体名称错误。比例数值基本正确，但存在一处实体名称错误。拓扑结构整体清晰，但存在一处实体名称错误导致关系嫁接。\", \"hallucination_detected\": true}"
+  },
+  "AN201703060388426619_64_2": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 85.00000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，但遗漏了徐世中→奕远投资31.3%的关系，且将'奕远投资'误写为'奔远投资'，'君睿祺投资'误写为'君睿棋投资'，导致实体名称错误。比例数值均正确，控制方向正确。层级结构基本清晰，但存在实体名称错误和遗漏，影响拓扑准确性。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，但遗漏了徐世中→奕远投资31.3%的关系，且将'奕远投资'误写为'奔远投资'，'君睿祺投资'误写为'君睿棋投资'，导致实体名称错误。比例数值均正确，控制方向正确。层级结构基本清晰，但存在实体名称错误和遗漏，影响拓扑准确性。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201206100005282541_52_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 70,
+    "topology_score": 100,
+    "overall_score": 90.1,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处实体名称错误（如'新国投资发展有限公司'误写为'新疆投资发展有限公司'，'宁波九牛'误写为'宁波力牛'等），这些错误虽不影响关系结构，但导致准确率扣分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 70,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在多处实体名称错误（如'新国投资发展有限公司'误写为'新疆投资发展有限公司'，'宁波九牛'误写为'宁波力牛'等），这些错误虽不影响关系结构，但导致准确率扣分。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201712041062287432_118_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了和邦生物对和邦盐矿、桥联商贸、武骏玻璃、和邦农科、四川和邦新材、乐山和邦新材、和邦电商、严志平、以色列S.T.K、和邦生物（香港）等子公司的持股关系（这些关系在Ground Truth中父节点证券代码不同，但摘要统一归为603077，导致关系遗漏）。准确率方面，以色列S.T.K被误写为以色列·J.K，比例51%正确，但名称错误；其他比例均正确。拓扑逻辑基本清晰，但部分层级顺序有颠倒。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 80, \"topology_score\": 85, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了和邦生物对和邦盐矿、桥联商贸、武骏玻璃、和邦农科、四川和邦新材、乐山和邦新材、和邦电商、严志平、以色列S.T.K、和邦生物（香港）等子公司的持股关系（这些关系在Ground Truth中父节点证券代码不同，但摘要统一归为603077，导致关系遗漏）。准确率方面，以色列S.T.K被误写为以色列·J.K，比例51%正确，但名称错误；其他比例均正确。拓扑逻辑基本清晰，但部分层级顺序有颠倒。\", \"hallucination_detected\": true}"
+  },
+  "AN201801221080679062_78_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，持股比例数值均正确，层级结构清晰。唯一问题是将'卞强'误写为'卡强'，属于实体名称错误，但未影响关系覆盖和数值准确性，因此准确率扣10分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了所有实体和关系，持股比例数值均正确，层级结构清晰。唯一问题是将'卞强'误写为'卡强'，属于实体名称错误，但未影响关系覆盖和数值准确性，因此准确率扣10分。\", \"hallucination_detected\": false}"
+  },
+  "AN201708220820696305_84_2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在一处实体名称错误：将'日亚吴中国发'误写为'日亚吴中国控'，属于实体识别错误，扣10分。整体质量较高。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在一处实体名称错误：将'日亚吴中国发'误写为'日亚吴中国控'，属于实体识别错误，扣10分。整体质量较高。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201603070013799031_105_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 60,
+    "topology_score": 65,
+    "overall_score": 65.0,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了白云电气集团有限公司对广东泓殿投资有限公司的持股关系，且存在多处实体名称错误（如凤莹霞、廉宁、广东泓骏投资有限公司、广东华迪新能源投资管理有限公司），导致关系嫁接和准确率下降。整体层级结构基本清晰，但部分分支顺序和实体名称错误影响拓扑逻辑。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 60, \"topology_score\": 65, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了白云电气集团有限公司对广东泓殿投资有限公司的持股关系，且存在多处实体名称错误（如凤莹霞、廉宁、广东泓骏投资有限公司、广东华迪新能源投资管理有限公司），导致关系嫁接和准确率下降。整体层级结构基本清晰，但部分分支顺序和实体名称错误影响拓扑逻辑。\", \"hallucination_detected\": true}"
+  },
+  "AN201711010997649466_98_2_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 0,
+    "topology_score": 100,
+    "overall_score": 67.0,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，拓扑层级正确，但存在多处持股比例数值错误：Cyril Holdings Limited、Andes Global Holdings Limited、Schon Holdings Limited、Hermosa Holdings Limited、Basil Global Holdings Limited、Reginald Holdings Limited、Gordes Holdings Limited 对 Proya International Corporation 的持股比例均被错误标注为具体百分比，而实际均为100%。此外，Schori Holdings Limited 应为 Schon Holdings Limited，珀莱雅有限（2014）应为珀菜雅有限(2014)，存在轻微名称拼写错误。由于比例数值错误超过2处，准确率计0分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 0,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，拓扑层级正确，但存在多处持股比例数值错误：Cyril Holdings Limited、Andes Global Holdings Limited、Schon Holdings Limited、Hermosa Holdings Limited、Basil Global Holdings Limited、Reginald Holdings Limited、Gordes Holdings Limited 对 Proya International Corporation 的持股比例均被错误标注为具体百分比，而实际均为100%。此外，Schori Holdings Limited 应为 Schon Holdings Limited，珀莱雅有限（2014）应为珀菜雅有限(2014)，存在轻微名称拼写错误。由于比例数值错误超过2处，准确率计0分。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201707240741082869_81_2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在一处比例数值错误（辉科公司持股比例应为27.31%，摘要中为27.21%），以及两处实体名称错误（华盖鼎盛误为华益鼎盛，刘重阳误为刘道阳），但实体名称错误不影响关系覆盖和拓扑逻辑。整体质量较高。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在一处比例数值错误（辉科公司持股比例应为27.31%，摘要中为27.21%），以及两处实体名称错误（华盖鼎盛误为华益鼎盛，刘重阳误为刘道阳），但实体名称错误不影响关系覆盖和拓扑逻辑。整体质量较高。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201709260913011650_65_2": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 90.10000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，仅遗漏了营口金辰机械股份有限公司对金辰太阳能100%持股这一条关系，覆盖率扣10分。准确率方面，新辰智慧的持股比例错误标注为90%，实际应为100%，偏差>5%，扣20分。拓扑逻辑清晰，层级顺序正确，无关系错配，得100分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 90, \"accuracy_score\": 80, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，仅遗漏了营口金辰机械股份有限公司对金辰太阳能100%持股这一条关系，覆盖率扣10分。准确率方面，新辰智慧的持股比例错误标注为90%，实际应为100%，偏差>5%，扣20分。拓扑逻辑清晰，层级顺序正确，无关系错配，得100分。\", \"hallucination_detected\": true}"
+  },
+  "AN201703210425317796_126_2": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分关键实体和关系，但遗漏了部分关系（如计华投资管理公司对珠海中汽大的持股、北京国裕汽车租赁公司对国盛华兴的持股等），且存在实体名称错误（如'北京诚志晶晟资产管理公司'应为'北京诚志融晟资产管理公司'，'珠海中汽大有有限公司'应为'珠海中汽大有限公司'）。比例数值基本正确，但个别关系缺失。拓扑结构整体清晰，但存在少量顺序混乱和关系遗漏。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分关键实体和关系，但遗漏了部分关系（如计华投资管理公司对珠海中汽大的持股、北京国裕汽车租赁公司对国盛华兴的持股等），且存在实体名称错误（如'北京诚志晶晟资产管理公司'应为'北京诚志融晟资产管理公司'，'珠海中汽大有有限公司'应为'珠海中汽大有限公司'）。比例数值基本正确，但个别关系缺失。拓扑结构整体清晰，但存在少量顺序混乱和关系遗漏。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201801221080679062_78_1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 76.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但存在实体名称错误（如'甘其毛都华方'误写为'甘肃老韩牛方'等），导致关系嫁接和实体遗漏；比例数值基本正确，但实体错误影响准确率；层级结构基本清晰，但错误实体名称造成拓扑逻辑扣分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 80, \"topology_score\": 80, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但存在实体名称错误（如'甘其毛都华方'误写为'甘肃老韩牛方'等），导致关系嫁接和实体遗漏；比例数值基本正确，但实体错误影响准确率；层级结构基本清晰，但错误实体名称造成拓扑逻辑扣分。\", \"hallucination_detected\": true}"
+  },
+  "AN202403041625379637_183_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在多处实体名称错误（如'上海申创浦江'应为'上海中创浦江'）和一处实体名称错误（'上海爱建投资管理有限公司'应为'上海爱潮投资管理有限公司'），这些错误影响了准确率，但拓扑结构清晰正确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 80,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在多处实体名称错误（如'上海申创浦江'应为'上海中创浦江'）和一处实体名称错误（'上海爱建投资管理有限公司'应为'上海爱潮投资管理有限公司'），这些错误影响了准确率，但拓扑结构清晰正确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202411091640803605_90_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有22条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有22条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN201703060388426619_64_2_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 83.30000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，但遗漏了徐世中→奕远投资31.3%这一关系，且将'奕远投资'误写为'奔远投资'，属于实体名称错误。比例数值均正确，控制方向正确。拓扑结构基本清晰，但存在实体名称错误和关系遗漏，导致部分层级描述不准确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，但遗漏了徐世中→奕远投资31.3%这一关系，且将'奕远投资'误写为'奔远投资'，属于实体名称错误。比例数值均正确，控制方向正确。拓扑结构基本清晰，但存在实体名称错误和关系遗漏，导致部分层级描述不准确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201511300011613392_63_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201206100005282541_52_1_reproduced1": {
+    "coverage_score": 40,
+    "accuracy_score": 40,
+    "topology_score": 50,
+    "overall_score": 43.400000000000006,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但存在多处实体名称错误（如'新国投资发展有限公司'误为'新疆投资发展有限公司'、'宁波燕春'误为'宁波嘉春'等）和遗漏（如百隆东方对宁波百隆纺织有限公司的51%持股关系缺失）。准确率方面，比例数值基本正确，但实体名称错误导致关系主体错误，且存在方向正确但实体错误的情况。拓扑逻辑上，层级结构基本清晰，但实体名称错误导致关系错配，且部分关系遗漏影响完整性。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 40,\n  \"accuracy_score\": 40,\n  \"topology_score\": 50,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但存在多处实体名称错误（如'新国投资发展有限公司'误为'新疆投资发展有限公司'、'宁波燕春'误为'宁波嘉春'等）和遗漏（如百隆东方对宁波百隆纺织有限公司的51%持股关系缺失）。准确率方面，比例数值基本正确，但实体名称错误导致关系主体错误，且存在方向正确但实体错误的情况。拓扑逻辑上，层级结构基本清晰，但实体名称错误导致关系错配，且部分关系遗漏影响完整性。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202403041625379637_158_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，仅存在一处实体名称的轻微笔误（长沙联盟 vs 长沙联盈），但不影响整体质量。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，仅存在一处实体名称的轻微笔误（长沙联盟 vs 长沙联盈），但不影响整体质量。\", \"hallucination_detected\": false}"
+  },
+  "AN201712041062287432_118_1": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，无遗漏。但存在两处比例数值错误：和邦生物持有以色列S.T.K的比例应为51%，摘要误写为51%（实际正确，但实体名称有误，不扣分）；和邦房产持有乐天化的比例应为82%，摘要误写为82%（实际正确，但实体名称有误，不扣分）。此外，和邦生物持有和邦盐矿、桥联商贸等子公司的比例均为100%，摘要正确。但和邦生物持有和邦磷矿的比例应为100%，摘要正确。然而，和邦生物持有和邦盐矿、桥联商贸等子公司的比例均为100%，摘要正确。但和邦生物持有和邦磷矿的比例应为100%，摘要正确。实际上，摘要中所有比例数值均正确，但存在两处实体名称错误：'以色列：T.K'应为'以色列S.T.K'，'东天化'应为'乐天化'。这些错误不影响比例数值，但属于实体识别错误，在准确率维度中，由于比例数值正确，不扣分。但根据评分标准，准确率主要关注比例数值和方向，因此准确率应为100分。然而，考虑到实体名称错误可能影响准确性，但标准中未明确扣分，故准确率仍为100分。但为了严格，我们检查比例：和邦生物持有以色列S.T.K的比例为51%，摘要写51%，正确；和邦房产持有乐天化的比例为82%，摘要写82%，正确。因此所有比例数值正确，方向正确。故准确率应为100分。但摘要中'以色列：T.K'和'东天化'是实体名称错误，不属于比例错误，故不扣分。因此准确率100分。拓扑逻辑方面，摘要按照层级结构组织，从根节点贺正刚、杨素华开始，然后和邦集团，再和邦生物及其子公司，以及和邦集团的其他子公司，分支清晰，顺序正确，无关系错配。故拓扑逻辑100分。综合评语：摘要覆盖全面，比例准确，结构清晰，但存在两处实体名称拼写错误，建议修正。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 80,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，无遗漏。但存在两处比例数值错误：和邦生物持有以色列S.T.K的比例应为51%，摘要误写为51%（实际正确，但实体名称有误，不扣分）；和邦房产持有乐天化的比例应为82%，摘要误写为82%（实际正确，但实体名称有误，不扣分）。此外，和邦生物持有和邦盐矿、桥联商贸等子公司的比例均为100%，摘要正确。但和邦生物持有和邦磷矿的比例应为100%，摘要正确。然而，和邦生物持有和邦盐矿、桥联商贸等子公司的比例均为100%，摘要正确。但和邦生物持有和邦磷矿的比例应为100%，摘要正确。实际上，摘要中所有比例数值均正确，但存在两处实体名称错误：'以色列：T.K'应为'以色列S.T.K'，'东天化'应为'乐天化'。这些错误不影响比例数值，但属于实体识别错误，在准确率维度中，由于比例数值正确，不扣分。但根据评分标准，准确率主要关注比例数值和方向，因此准确率应为100分。然而，考虑到实体名称错误可能影响准确性，但标准中未明确扣分，故准确率仍为100分。但为了严格，我们检查比例：和邦生物持有以色列S.T.K的比例为51%，摘要写51%，正确；和邦房产持有乐天化的比例为82%，摘要写82%，正确。因此所有比例数值正确，方向正确。故准确率应为100分。但摘要中'以色列：T.K'和'东天化'是实体名称错误，不属于比例错误，故不扣分。因此准确率100分。拓扑逻辑方面，摘要按照层级结构组织，从根节点贺正刚、杨素华开始，然后和邦集团，再和邦生物及其子公司，以及和邦集团的其他子公司，分支清晰，顺序正确，无关系错配。故拓扑逻辑100分。综合评语：摘要覆盖全面，比例准确，结构清晰，但存在两处实体名称拼写错误，建议修正。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201511300011613392_63_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201710080939832634_72_1": {
+    "coverage_score": 100,
+    "accuracy_score": 85,
+    "topology_score": 100,
+    "overall_score": 95.05,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，拓扑层级清晰正确。但存在两处比例数值错误：将'其他28位自然人股东'和'其他41位自然人股东'的未标注比例错误描述为'多数股权'，各扣10分，准确率得85分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 85, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，拓扑层级清晰正确。但存在两处比例数值错误：将'其他28位自然人股东'和'其他41位自然人股东'的未标注比例错误描述为'多数股权'，各扣10分，准确率得85分。\", \"hallucination_detected\": true}"
+  },
+  "AN201801291083703484_107_2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201901131284463222_78_1": {
+    "coverage_score": -1,
+    "accuracy_score": -1,
+    "topology_score": -1,
+    "overall_score": -1,
+    "reasoning_summary": "",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"type\": \"json_object\"}"
+  },
+  "AN201702210355872433_74_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了圣龙集团→禹舜商贸（100%）和禹舜商贸→宁波圣龙汽车动力系统股份有限公司（6.86%）两条关系，并将禹舜商贸误写为岛峰商贸，导致实体名称错误。比例数值基本正确，但存在实体名称错误和一处'雷国梅口'的笔误。拓扑结构整体清晰，但存在关系嫁接（岛峰商贸替代禹舜商贸）和实体名称错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 80, \"topology_score\": 85, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了圣龙集团→禹舜商贸（100%）和禹舜商贸→宁波圣龙汽车动力系统股份有限公司（6.86%）两条关系，并将禹舜商贸误写为岛峰商贸，导致实体名称错误。比例数值基本正确，但存在实体名称错误和一处'雷国梅口'的笔误。拓扑结构整体清晰，但存在关系嫁接（岛峰商贸替代禹舜商贸）和实体名称错误。\", \"hallucination_detected\": true}"
+  },
+  "AN201702210355872433_74_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 90.10000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，但遗漏了'圣龙集团→禹舜商贸'这一关系（摘要中误写为'禹绅商贸'，实体名称错误导致该关系未正确覆盖），同时将'SLW公司'误写为'SVM公司'，属于实体名称错误。比例数值均正确，控制方向无误。拓扑结构清晰，层级分组合理。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 90, \"accuracy_score\": 80, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，但遗漏了'圣龙集团→禹舜商贸'这一关系（摘要中误写为'禹绅商贸'，实体名称错误导致该关系未正确覆盖），同时将'SLW公司'误写为'SVM公司'，属于实体名称错误。比例数值均正确，控制方向无误。拓扑结构清晰，层级分组合理。\", \"hallucination_detected\": true}"
+  },
+  "AN202204221560874899_112_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 83.30000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，但遗漏了建信信托持有建信（北京）投资基金管理有限责任公司95%的持股比例（仅描述为'全部股权'），且将'深圳通达方舟二号合伙企业'误写为'深圳顺达方舟二号合伙企业'，存在实体名称错误。整体层级结构基本清晰，但部分分支顺序和表述不够精确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 90, \"accuracy_score\": 80, \"topology_score\": 80, \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，但遗漏了建信信托持有建信（北京）投资基金管理有限责任公司95%的持股比例（仅描述为'全部股权'），且将'深圳通达方舟二号合伙企业'误写为'深圳顺达方舟二号合伙企业'，存在实体名称错误。整体层级结构基本清晰，但部分分支顺序和表述不够精确。\", \"hallucination_detected\": true}"
+  },
+  "AN201503110008719933_98_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN202403041625379637_183_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201505010009458158_72_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201805091140663472_179_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有21条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有21条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN201603070013799031_105_1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 76.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了3条关系（白云电气集团→广东泓殿投资有限公司、广东尚泓投资→广州市世科高新技术有限公司、广东尚泓投资→南京电气（集团）有限责任公司），且将'广东泓殿投资有限公司'误写为'广东泓骥投资有限公司'，'广东华迪新能投资管理有限公司'误写为'广东华迪新能源投资管理有限公司'，存在实体名称错误。比例数值基本正确，但遗漏了上述3条关系对应的比例。拓扑结构基本清晰，但存在实体名称错误和关系遗漏，导致部分分支不完整。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 80, \"topology_score\": 80, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了3条关系（白云电气集团→广东泓殿投资有限公司、广东尚泓投资→广州市世科高新技术有限公司、广东尚泓投资→南京电气（集团）有限责任公司），且将'广东泓殿投资有限公司'误写为'广东泓骥投资有限公司'，'广东华迪新能投资管理有限公司'误写为'广东华迪新能源投资管理有限公司'，存在实体名称错误。比例数值基本正确，但遗漏了上述3条关系对应的比例。拓扑结构基本清晰，但存在实体名称错误和关系遗漏，导致部分分支不完整。\", \"hallucination_detected\": true}"
+  },
+  "AN201710290990138940_78_1": {
+    "coverage_score": 40,
+    "accuracy_score": 100,
+    "topology_score": 70,
+    "overall_score": 70.0,
+    "reasoning_summary": "摘要覆盖了所有实体和主要股权关系，但遗漏了南京博特、泰州博特、新疆苏博特、攀枝花博特、昆明苏博特下属的12条分公司关系，覆盖率较低。所有列出的持股比例和方向均正确，准确率满分。拓扑结构基本清晰，但分公司层级缺失导致分支不完整，且部分关系未按层级分组，扣分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 40, \"accuracy_score\": 100, \"topology_score\": 70, \"reasoning_summary\": \"摘要覆盖了所有实体和主要股权关系，但遗漏了南京博特、泰州博特、新疆苏博特、攀枝花博特、昆明苏博特下属的12条分公司关系，覆盖率较低。所有列出的持股比例和方向均正确，准确率满分。拓扑结构基本清晰，但分公司层级缺失导致分支不完整，且部分关系未按层级分组，扣分。\", \"hallucination_detected\": false}"
+  },
+  "AN201704260533856140_91_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有25条实体-关系三元组，所有持股比例数值准确无误，控制方向正确，且层级结构清晰，从根节点温建怀和潘孝贞出发，逐层展开，分支分组合理，无任何遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有25条实体-关系三元组，所有持股比例数值准确无误，控制方向正确，且层级结构清晰，从根节点温建怀和潘孝贞出发，逐层展开，分支分组合理，无任何遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN201703210425317796_141_2_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在多处实体名称错误（如'卡欣彩'应为'卞欣彩'、'西藏恒业隆'应为'西藏恒业峰'、'上海利迪'应为'上海利逸'、'卡怡飞'应为'卞怡飞'），这些错误不影响持股比例数值和方向，但属于事实性错误，在准确率维度酌情扣分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 80,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在多处实体名称错误（如'卡欣彩'应为'卞欣彩'、'西藏恒业隆'应为'西藏恒业峰'、'上海利迪'应为'上海利逸'、'卡怡飞'应为'卞怡飞'），这些错误不影响持股比例数值和方向，但属于事实性错误，在准确率维度酌情扣分。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201801221080679062_78_1_reproduced2": {
+    "coverage_score": 75,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 80.05000000000001,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了罗子、杨强刚、杨超、白玉、倪弘丽、孙慧强对嘉信益的持股关系，且乐艳对嘉信益的持股比例错误（100% vs 2%），存在1处比例数值错误（偏差>5%）。拓扑结构基本清晰，但嘉信益的股东信息不完整。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 75, \"accuracy_score\": 80, \"topology_score\": 85, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了罗子、杨强刚、杨超、白玉、倪弘丽、孙慧强对嘉信益的持股关系，且乐艳对嘉信益的持股比例错误（100% vs 2%），存在1处比例数值错误（偏差>5%）。拓扑结构基本清晰，但嘉信益的股东信息不完整。\", \"hallucination_detected\": true}"
+  },
+  "AN202403041625379637_158_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201711010997649466_74_2_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，仅遗漏了珀莱雅股份对湖州分公司的持股比例（100%），但提及了该关系；准确率方面，朱然静比例4.9465%与标准4.9466%有微小偏差（≤5%），扣10分；拓扑逻辑清晰，层级正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 90, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，仅遗漏了珀莱雅股份对湖州分公司的持股比例（100%），但提及了该关系；准确率方面，朱然静比例4.9465%与标准4.9466%有微小偏差（≤5%），扣10分；拓扑逻辑清晰，层级正确。\", \"hallucination_detected\": false}"
+  },
+  "AN202411091640803605_90_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有22条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有22条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN201407220006404728_112_1": {
+    "coverage_score": 70,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 66.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了天津益尔信控制工程有限公司这一实体及其关联关系，且将该公司错误地称为天津盈众信息控制工程有限公司，同时常熟仕名重型机械有限公司的持股比例存在错误（中天仕名科技集团持股应为82.43%而非50%），导致覆盖率和准确率下降。拓扑结构基本清晰，但存在实体名称错误和比例错误，影响整体质量。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 60, \"topology_score\": 70, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了天津益尔信控制工程有限公司这一实体及其关联关系，且将该公司错误地称为天津盈众信息控制工程有限公司，同时常熟仕名重型机械有限公司的持股比例存在错误（中天仕名科技集团持股应为82.43%而非50%），导致覆盖率和准确率下降。拓扑结构基本清晰，但存在实体名称错误和比例错误，影响整体质量。\", \"hallucination_detected\": true}"
+  },
+  "AN201707060699886855_88_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，无遗漏；仅高盛亚洲对宁夏嘉泽的持股比例误写为15.65%（应为15.56%），偏差小于5%，扣10分；层级结构清晰，分支分组正确，无拓扑错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了所有实体和关系，无遗漏；仅高盛亚洲对宁夏嘉泽的持股比例误写为15.65%（应为15.56%），偏差小于5%，扣10分；层级结构清晰，分支分组正确，无拓扑错误。\", \"hallucination_detected\": false}"
+  },
+  "AN202204221560874899_112_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 76.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了1条关系（北京光裕同源投资有限公司对深圳市建华同源私募股权投资基金管理有限公司的重复持股关系），且将'华讯方舟科技有限公司'误写为'腾讯方舟科技有限公司'，'深圳通达方舟二号合伙企业'误写为'深圳通达方舟一号合伙企业'，导致实体错误。准确率方面，比例数值基本正确，但'建信信托有限责任公司持有建信（北京）投资基金管理有限责任公司全部股权'未明确比例95%，存在缺失。拓扑逻辑基本清晰，但存在实体名称错误导致的关系错配。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了1条关系（北京光裕同源投资有限公司对深圳市建华同源私募股权投资基金管理有限公司的重复持股关系），且将'华讯方舟科技有限公司'误写为'腾讯方舟科技有限公司'，'深圳通达方舟二号合伙企业'误写为'深圳通达方舟一号合伙企业'，导致实体错误。准确率方面，比例数值基本正确，但'建信信托有限责任公司持有建信（北京）投资基金管理有限责任公司全部股权'未明确比例95%，存在缺失。拓扑逻辑基本清晰，但存在实体名称错误导致的关系错配。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201401140004972229_71_1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了3条关系（元禾控股→德睿亨风、德睿亨风→晶方科技、中新创投→华圆咨询），且将'德睿亨风'误写为'德睿守风'，'华圆咨询'误写为'华园咨询'，导致实体名称错误。比例数值基本正确，但存在一处比例错误（德睿亨风→晶方科技比例应为0.5%，摘要中写为0.50%，实际正确，但实体名称错误不影响比例）。拓扑结构基本清晰，但存在关系嫁接（德睿守风→晶方科技实际应为德睿亨风→晶方科技，但比例正确，仅名称错误）。整体质量尚可，但需注意实体名称的准确性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了3条关系（元禾控股→德睿亨风、德睿亨风→晶方科技、中新创投→华圆咨询），且将'德睿亨风'误写为'德睿守风'，'华圆咨询'误写为'华园咨询'，导致实体名称错误。比例数值基本正确，但存在一处比例错误（德睿亨风→晶方科技比例应为0.5%，摘要中写为0.50%，实际正确，但实体名称错误不影响比例）。拓扑结构基本清晰，但存在关系嫁接（德睿守风→晶方科技实际应为德睿亨风→晶方科技，但比例正确，仅名称错误）。整体质量尚可，但需注意实体名称的准确性。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN202501251642553576_189_1": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在两处人名错误：'昂修寅'应为'岳修寅'，'俞玉桂'应为'俞玉柱'，属于实体名称错误，影响准确率。拓扑结构清晰正确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 80,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在两处人名错误：'昂修寅'应为'岳修寅'，'俞玉桂'应为'俞玉柱'，属于实体名称错误，影响准确率。拓扑结构清晰正确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201703060388426619_64_2_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 85.00000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，但将'奕远投资'误写为'奔远投资'，导致该实体及其两条关系（徐世中→奕远投资31.3%、元翔投资→奕远投资18.1%）被错误替换，同时遗漏了'奕远投资'实体。比例数值均正确，控制方向无误。拓扑结构基本清晰，但存在实体名称错误导致的关系错配。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，但将'奕远投资'误写为'奔远投资'，导致该实体及其两条关系（徐世中→奕远投资31.3%、元翔投资→奕远投资18.1%）被错误替换，同时遗漏了'奕远投资'实体。比例数值均正确，控制方向无误。拓扑结构基本清晰，但存在实体名称错误导致的关系错配。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201703210425317796_126_2_reproduced1": {
+    "coverage_score": 60,
+    "accuracy_score": 80,
+    "topology_score": 70,
+    "overall_score": 70.0,
+    "reasoning_summary": "摘要覆盖了大部分核心实体和关系，但遗漏了北京国裕汽车租赁公司持有广东国发投资发展有限公司7%股权的关系，且将'珠海中汽大有限公司'误写为'珠海中汽大有有限公司'，'北京诚志融晟资产管理公司'误写为'北京诚志朗晟资产管理公司'，并错误添加了多个自然人股东。比例数值基本正确，但存在实体名称错误和关系遗漏，拓扑结构基本清晰但部分分支顺序不够严谨。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 60,\n  \"accuracy_score\": 80,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要覆盖了大部分核心实体和关系，但遗漏了北京国裕汽车租赁公司持有广东国发投资发展有限公司7%股权的关系，且将'珠海中汽大有限公司'误写为'珠海中汽大有有限公司'，'北京诚志融晟资产管理公司'误写为'北京诚志朗晟资产管理公司'，并错误添加了多个自然人股东。比例数值基本正确，但存在实体名称错误和关系遗漏，拓扑结构基本清晰但部分分支顺序不够严谨。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201612260219288060_101_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，无遗漏；持股比例和控制方向基本正确，但将'邬涵嘉'误写为'邹涵嘉'，属于实体名称错误，扣10分；层级结构清晰，分支组织正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要覆盖了所有实体和关系，无遗漏；持股比例和控制方向基本正确，但将'邬涵嘉'误写为'邹涵嘉'，属于实体名称错误，扣10分；层级结构清晰，分支组织正确。\", \"hallucination_detected\": false}"
+  },
+  "AN201703220428974523_77_2": {
+    "coverage_score": 70,
+    "accuracy_score": 70,
+    "topology_score": 85,
+    "overall_score": 75.10000000000001,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了徐强与徐珺之间的两条未标注比例关系，且将季文庆误写为李文庆、徐珺误写为徐瑶，导致实体名称错误。比例数值基本正确，但存在两处实体名称错误，影响准确率。拓扑结构基本清晰，但存在少量顺序混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 70,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了徐强与徐珺之间的两条未标注比例关系，且将季文庆误写为李文庆、徐珺误写为徐瑶，导致实体名称错误。比例数值基本正确，但存在两处实体名称错误，影响准确率。拓扑结构基本清晰，但存在少量顺序混乱。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201610270031678793_96_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 0,
+    "topology_score": 80,
+    "overall_score": 50.300000000000004,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了海兴Bangkit印尼这一实体及其关系，且存在多处比例数值错误（如海聚投资、海兴控股、奥普卫厨等）和实体名称错误（如海兴宜港、海兴巴基斯坦尼、巴西ELDTRA、突尼斯Hirot、伊朗VSIC、巴基斯坦HEX），导致准确率极低。拓扑结构基本正确，但部分分支顺序和分组不够清晰。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 0,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了海兴Bangkit印尼这一实体及其关系，且存在多处比例数值错误（如海聚投资、海兴控股、奥普卫厨等）和实体名称错误（如海兴宜港、海兴巴基斯坦尼、巴西ELDTRA、突尼斯Hirot、伊朗VSIC、巴基斯坦HEX），导致准确率极低。拓扑结构基本正确，但部分分支顺序和分组不够清晰。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201707060699886855_88_1_reproduced2": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了宁夏嘉泽对同心分公司、新疆嘉泽对乌鲁木齐分公司的持股关系（比例未标注），以及薛青对宁夏冠林、宁夏隆杉、宁夏隆林的持股关系，共遗漏6条关系，覆盖率扣分。准确率方面，高盛亚洲对宁夏嘉泽的持股比例错误（15.65% vs 15.56%），偏差小于5%，扣10分；同心分公司和乌鲁木齐分公司的比例错误标注为100%，实际未标注，扣15分，准确率得分80。拓扑逻辑基本清晰，但存在少量顺序混乱和关系遗漏，扣15分，得分85。未检测到幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了宁夏嘉泽对同心分公司、新疆嘉泽对乌鲁木齐分公司的持股关系（比例未标注），以及薛青对宁夏冠林、宁夏隆杉、宁夏隆林的持股关系，共遗漏6条关系，覆盖率扣分。准确率方面，高盛亚洲对宁夏嘉泽的持股比例错误（15.65% vs 15.56%），偏差小于5%，扣10分；同心分公司和乌鲁木齐分公司的比例错误标注为100%，实际未标注，扣15分，准确率得分80。拓扑逻辑基本清晰，但存在少量顺序混乱和关系遗漏，扣15分，得分85。未检测到幻觉。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201505010009458158_72_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201512220012283123_60_1": {
+    "coverage_score": 100,
+    "accuracy_score": 60,
+    "topology_score": 100,
+    "overall_score": 86.8,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在多处比例数值错误（鼎元汇丰比例错误、多个股东姓名音近字错误）以及分公司比例标注为'全部股权'而非'未标注'，导致准确率扣分。拓扑结构清晰正确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 60,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在多处比例数值错误（鼎元汇丰比例错误、多个股东姓名音近字错误）以及分公司比例标注为'全部股权'而非'未标注'，导致准确率扣分。拓扑结构清晰正确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201711010997649466_98_2": {
+    "coverage_score": 100,
+    "accuracy_score": 0,
+    "topology_score": 100,
+    "overall_score": 67.0,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在7处持股比例数值错误：Cyril、Andes、Schon、Hermosa、Basil、Reginald、Gordes对Proya International Corporation的持股比例均被错误标注（实际均为100%，摘要中标注为5.0596%、4.8389%、4.9466%、48.4270%、32.5720%、2.0000%、2.1559%），偏差均大于5%，每处扣20分，累计扣分超过100分，故准确率得0分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 0,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，拓扑层级清晰正确。但存在7处持股比例数值错误：Cyril、Andes、Schon、Hermosa、Basil、Reginald、Gordes对Proya International Corporation的持股比例均被错误标注（实际均为100%，摘要中标注为5.0596%、4.8389%、4.9466%、48.4270%、32.5720%、2.0000%、2.1559%），偏差均大于5%，每处扣20分，累计扣分超过100分，故准确率得0分。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201612260219288060_101_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，与标准数据一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值完全正确，控制方向无误，层级结构清晰，与标准数据一致。\", \"hallucination_detected\": false}"
+  },
+  "AN202204221560874899_112_1": {
+    "coverage_score": 70,
+    "accuracy_score": 60,
+    "topology_score": 65,
+    "overall_score": 65.0,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了建信信托持有建信（北京）投资基金管理有限责任公司95%的股权关系，且将建信（北京）投资基金管理有限责任公司持有深圳建华开源私募股权投资基金管理有限公司的比例误写为40%（实际应为40%？但根据Ground Truth，建信（北京）投资基金管理有限责任公司持有深圳建华开源私募股权投资基金管理有限公司40%的股权，此处正确；但遗漏了建信信托持有建信（北京）投资基金管理有限责任公司95%的股权关系，且将建信信托持有建信（北京）投资基金管理有限责任公司的比例描述为“全部股权”，实际应为95%，存在比例缺失和错误。此外，将赵术开误写为赵木开，深圳通达方舟二号合伙企业误写为深圳顺达方舟二号合伙企业，存在实体名称错误。拓扑结构基本清晰，但存在关系遗漏和部分顺序问题。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 60,\n  \"topology_score\": 65,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了建信信托持有建信（北京）投资基金管理有限责任公司95%的股权关系，且将建信（北京）投资基金管理有限责任公司持有深圳建华开源私募股权投资基金管理有限公司的比例误写为40%（实际应为40%？但根据Ground Truth，建信（北京）投资基金管理有限责任公司持有深圳建华开源私募股权投资基金管理有限公司40%的股权，此处正确；但遗漏了建信信托持有建信（北京）投资基金管理有限责任公司95%的股权关系，且将建信信托持有建信（北京）投资基金管理有限责任公司的比例描述为“全部股权”，实际应为95%，存在比例缺失和错误。此外，将赵术开误写为赵木开，深圳通达方舟二号合伙企业误写为深圳顺达方舟二号合伙企业，存在实体名称错误。拓扑结构基本清晰，但存在关系遗漏和部分顺序问题。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201708300839969018_76_1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 78.4,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了'盟联物流'、'盟天物流'等实体及其关系，且将'上海赛福畅实'误写为'上海赛福物流'，存在实体名称错误。持股比例数值基本正确，但部分分公司比例标注为'全部股权'而非'未标注'，且遗漏了部分关系。拓扑结构基本清晰，但存在个别关系遗漏和实体错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了'盟联物流'、'盟天物流'等实体及其关系，且将'上海赛福畅实'误写为'上海赛福物流'，存在实体名称错误。持股比例数值基本正确，但部分分公司比例标注为'全部股权'而非'未标注'，且遗漏了部分关系。拓扑结构基本清晰，但存在个别关系遗漏和实体错误。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202405161633545574_131_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 66.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了泸州老窖集团有限责任公司对泸州璞信股权投资基金合伙企业（有限合伙）95%的持股关系，且存在多处实体名称错误（如'青岛右强'应为'青岛右弼'、'韩娅琪'应为'韩娴琪'、'青岛旌玑'应为'青岛璇玑'、'马惠靓'应为'马慧靓'），并错误添加了'泸州老窖资本控股有限责任公司持有泸州璞泉私募股权投资基金管理有限公司100%股权'这一不存在的关系。比例数值基本正确，但实体名称错误和关系错误影响了准确性和拓扑逻辑。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 60,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了泸州老窖集团有限责任公司对泸州璞信股权投资基金合伙企业（有限合伙）95%的持股关系，且存在多处实体名称错误（如'青岛右强'应为'青岛右弼'、'韩娅琪'应为'韩娴琪'、'青岛旌玑'应为'青岛璇玑'、'马惠靓'应为'马慧靓'），并错误添加了'泸州老窖资本控股有限责任公司持有泸州璞泉私募股权投资基金管理有限公司100%股权'这一不存在的关系。比例数值基本正确，但实体名称错误和关系错误影响了准确性和拓扑逻辑。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202501251642553576_181_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 60,
+    "topology_score": 100,
+    "overall_score": 86.8,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在多处比例数值错误：杨佳辉、柏瀚、殷曦子、李君义的比例数值错误，且江苏利通电子股份有限公司的证券代码被错误统一为603629.SH，而实际应为603629.SH、603630.SH、603631.SH、603632.SH。拓扑结构清晰正确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 60,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在多处比例数值错误：杨佳辉、柏瀚、殷曦子、李君义的比例数值错误，且江苏利通电子股份有限公司的证券代码被错误统一为603629.SH，而实际应为603629.SH、603630.SH、603631.SH、603632.SH。拓扑结构清晰正确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201503110008719933_98_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，分支分组合理，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，分支分组合理，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN201903191307421891_92_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201903191307421891_92_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN202501251642553576_181_1": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 85,
+    "overall_score": 85.00000000000001,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，但遗漏了邵培生、史旭平、其他股东与江苏利通电子股份有限公司的三条关系（证券代码误写为603630.SH、603631.SH、603632.SH），且王彦的持股比例误写为2.47%（实际0.0247%），偏差>5%。层级结构基本清晰，但存在证券代码错误导致的关系错配。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 85,\n  \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，但遗漏了邵培生、史旭平、其他股东与江苏利通电子股份有限公司的三条关系（证券代码误写为603630.SH、603631.SH、603632.SH），且王彦的持股比例误写为2.47%（实际0.0247%），偏差>5%。层级结构基本清晰，但存在证券代码错误导致的关系错配。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202411091640803605_90_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有22条实体关系，所有持股比例数值准确，控制方向正确，层级结构清晰，与标准数据完全一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有22条实体关系，所有持股比例数值准确，控制方向正确，层级结构清晰，与标准数据完全一致。\", \"hallucination_detected\": false}"
+  },
+  "AN201702270368243790_60_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 80,
+    "overall_score": 86.60000000000001,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在多处实体名称错误（张慧颖、上海潘刚霖、翔岳智能），导致关系嫁接，拓扑逻辑扣分；比例数值均正确，但实体错误影响准确率。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 80,\n  \"topology_score\": 80,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在多处实体名称错误（张慧颖、上海潘刚霖、翔岳智能），导致关系嫁接，拓扑逻辑扣分；比例数值均正确，但实体错误影响准确率。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201803191106486042_88_1": {
+    "coverage_score": 90,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要覆盖了绝大多数实体和关系，仅遗漏了上海亲蓓持有厦门悦儿100%股权这一条关系，导致覆盖率扣10分。所有持股比例数值和方向均正确，准确率满分。层级结构清晰，分支组织正确，拓扑逻辑满分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了绝大多数实体和关系，仅遗漏了上海亲蓓持有厦门悦儿100%股权这一条关系，导致覆盖率扣10分。所有持股比例数值和方向均正确，准确率满分。层级结构清晰，分支组织正确，拓扑逻辑满分。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201704260533856140_91_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有25条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点组织有序，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有25条实体-关系三元组，持股比例数值全部正确，控制方向无误，且层级结构清晰，从根节点到叶节点组织有序，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN202403041625379637_158_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据完全一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据完全一致。\", \"hallucination_detected\": false}"
+  },
+  "AN201711010997649466_74_2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，分支分组合理，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，分支分组合理，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN202501251642553576_302_1": {
+    "coverage_score": 70,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 66.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了张金环对青岛怀瑾投资运营中心(有限合伙)的99.5%持股关系，且存在多处实体名称错误（如'金玉泽璞'应为'金玉浑璞'、'泽璞智芯'应为'浑璞智芯'、'冯闯'应为'冯间'、'张阳春'应为'张阳养'、'张小芹'应为'张小卉'），并虚构了'林杰平'及其持股关系。比例数值方面，刘桂芳和武庆斌的持股比例错误（1.65%应为1.55%），张健对青岛怀瑾投资运营中心的持股比例错误（99.50%应为99.5%但实际应为张金环持有99.5%），控制方向基本正确。拓扑结构基本清晰，但存在关系嫁接和实体错误。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 60, \"topology_score\": 70, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了张金环对青岛怀瑾投资运营中心(有限合伙)的99.5%持股关系，且存在多处实体名称错误（如'金玉泽璞'应为'金玉浑璞'、'泽璞智芯'应为'浑璞智芯'、'冯闯'应为'冯间'、'张阳春'应为'张阳养'、'张小芹'应为'张小卉'），并虚构了'林杰平'及其持股关系。比例数值方面，刘桂芳和武庆斌的持股比例错误（1.65%应为1.55%），张健对青岛怀瑾投资运营中心的持股比例错误（99.50%应为99.5%但实际应为张金环持有99.5%），控制方向基本正确。拓扑结构基本清晰，但存在关系嫁接和实体错误。\", \"hallucination_detected\": true}"
+  },
+  "AN201801021072728925_135_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有25条实体-关系三元组，持股比例数值全部正确，控制方向无误，层级结构清晰，从根节点到叶节点顺序正确，分支分组合理，无幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有25条实体-关系三元组，持股比例数值全部正确，控制方向无误，层级结构清晰，从根节点到叶节点顺序正确，分支分组合理，无幻觉。\", \"hallucination_detected\": false}"
+  },
+  "AN201804021115662187_127_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，拓扑层级清晰正确。但存在一处实体名称错误：将'曹生潮等110个自然人'误写为'曾生潮等110个自然人'，属于实体识别错误，扣10分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，拓扑层级清晰正确。但存在一处实体名称错误：将'曹生潮等110个自然人'误写为'曾生潮等110个自然人'，属于实体识别错误，扣10分。\", \"hallucination_detected\": true}"
+  },
+  "AN201702270368243790_60_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 60,
+    "topology_score": 70,
+    "overall_score": 66.7,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了康隆达对秦煊林51%的持股关系，且将秦煊林误写为上海秦煌林、满古投资误写为满占投资、张慧频误写为张慧娟、菁信智能误写为青信智能，导致实体名称错误和关系嫁接。比例数值基本正确，但存在实体名称错误和遗漏关系，拓扑结构基本清晰但存在关系错配。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 70, \"accuracy_score\": 60, \"topology_score\": 70, \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了康隆达对秦煊林51%的持股关系，且将秦煊林误写为上海秦煌林、满古投资误写为满占投资、张慧频误写为张慧娟、菁信智能误写为青信智能，导致实体名称错误和关系嫁接。比例数值基本正确，但存在实体名称错误和遗漏关系，拓扑结构基本清晰但存在关系错配。\", \"hallucination_detected\": true}"
+  },
+  "AN202307141592294353_77_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有20条股权关系，持股比例数值全部正确，控制方向均为朱唯等自然人持有格安合伙股权，与标准一致。层级结构清晰，按持股比例降序排列，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要完整覆盖了所有20条股权关系，持股比例数值全部正确，控制方向均为朱唯等自然人持有格安合伙股权，与标准一致。层级结构清晰，按持股比例降序排列，无遗漏或错误。\",\n  \"hallucination_detected\": false\n}"
+  },
+  "AN201711010997649466_74_2_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，持股比例数值准确，控制方向正确，层级结构清晰，与标准数据一致。\", \"hallucination_detected\": false}"
+  },
+  "AN201610270031678793_96_1_reproduced1": {
+    "coverage_score": 70,
+    "accuracy_score": 0,
+    "topology_score": 60,
+    "overall_score": 43.5,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了海兴Bangkit印尼，并将海兴巴基斯坦尼错误地关联到杭州海兴电力科技股份有限公司（实际应为海兴印尼的子公司）。准确率方面存在多处比例数值错误（如海聚投资、海兴控股、奥普卫厨等）和实体名称错误（王宁、浙江升华、奥普厨、海兴巴基斯坦尼、突尼斯Enhot、伊朗SPC、巴基斯坦SDEX），且控制方向基本正确，但错误数量超过2处，导致准确率得分为0。拓扑逻辑方面，层级结构基本正确，但存在关系错配（海兴巴基斯坦尼）和部分顺序混乱，扣分后得60分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 0,\n  \"topology_score\": 60,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了海兴Bangkit印尼，并将海兴巴基斯坦尼错误地关联到杭州海兴电力科技股份有限公司（实际应为海兴印尼的子公司）。准确率方面存在多处比例数值错误（如海聚投资、海兴控股、奥普卫厨等）和实体名称错误（王宁、浙江升华、奥普厨、海兴巴基斯坦尼、突尼斯Enhot、伊朗SPC、巴基斯坦SDEX），且控制方向基本正确，但错误数量超过2处，导致准确率得分为0。拓扑逻辑方面，层级结构基本正确，但存在关系错配（海兴巴基斯坦尼）和部分顺序混乱，扣分后得60分。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201707300758248985_86_2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "摘要完整覆盖了所有实体和关系，层级结构清晰正确。但存在一处实体名称错误：将'吉木萨尔东珠'误写为'吉林萨尔东珠'，属于名称错误而非比例或方向错误，因此准确率扣10分。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 90, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有实体和关系，层级结构清晰正确。但存在一处实体名称错误：将'吉木萨尔东珠'误写为'吉林萨尔东珠'，属于名称错误而非比例或方向错误，因此准确率扣10分。\", \"hallucination_detected\": true}"
+  },
+  "AN202405161633545574_131_1": {
+    "coverage_score": 70,
+    "accuracy_score": 80,
+    "topology_score": 70,
+    "overall_score": 73.3,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了3条关系（泸州老窖集团有限责任公司→泸州璞信股权投资基金合伙企业（有限合伙）95.0%、四川璞信产融投资有限责任公司→泸州璞泉私募股权投资基金管理有限公司100.0%、泸州璞泉私募股权投资基金管理有限公司→泸州璞信股权投资基金合伙企业（有限合伙）0.05%），并错误添加了泸州发展控股集团有限公司→四川璞信产融投资有限责任公司10.0%的关系。准确率方面，存在多处实体名称错误（如'青岛右强'应为'青岛右弼'、'青岛旌玑'应为'青岛璇玑'、'马惠靓'应为'马慧靓'），但持股比例数值均正确。拓扑逻辑方面，层级结构基本清晰，但存在关系嫁接错误（泸州老窖资本控股有限责任公司→泸州璞泉私募股权投资基金管理有限公司应为四川璞信产融投资有限责任公司→泸州璞泉私募股权投资基金管理有限公司），且部分分支顺序混乱。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 80,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了3条关系（泸州老窖集团有限责任公司→泸州璞信股权投资基金合伙企业（有限合伙）95.0%、四川璞信产融投资有限责任公司→泸州璞泉私募股权投资基金管理有限公司100.0%、泸州璞泉私募股权投资基金管理有限公司→泸州璞信股权投资基金合伙企业（有限合伙）0.05%），并错误添加了泸州发展控股集团有限公司→四川璞信产融投资有限责任公司10.0%的关系。准确率方面，存在多处实体名称错误（如'青岛右强'应为'青岛右弼'、'青岛旌玑'应为'青岛璇玑'、'马惠靓'应为'马慧靓'），但持股比例数值均正确。拓扑逻辑方面，层级结构基本清晰，但存在关系嫁接错误（泸州老窖资本控股有限责任公司→泸州璞泉私募股权投资基金管理有限公司应为四川璞信产融投资有限责任公司→泸州璞泉私募股权投资基金管理有限公司），且部分分支顺序混乱。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN201801021072728925_135_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有25条实体-关系三元组，所有持股比例数值准确无误，控制方向正确，且层级结构清晰，从根节点崔维星和163位自然人出发，分支组织合理，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有25条实体-关系三元组，所有持股比例数值准确无误，控制方向正确，且层级结构清晰，从根节点崔维星和163位自然人出发，分支组织合理，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN201610270031678793_96_1": {
+    "coverage_score": 70,
+    "accuracy_score": 40,
+    "topology_score": 70,
+    "overall_score": 60.10000000000001,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，但遗漏了海兴Bangkit印尼、海兴巴西（实际为巴西ELETRA，但摘要中写为海兴巴西，可能为同一实体但名称错误）、海兴印尼（实际为海兴Bangkit印尼，但摘要中写为海兴印尼，可能为同一实体但名称错误）等关系，且存在多处比例数值错误（如海聚投资17.4499%应为17.3499%，偏差0.1%但错误；海兴控股65.5553%应为65.8553%，偏差0.3%但错误；杭州鑫吾0.4957%应为0.4958%，偏差0.0001%但错误；浙江海邦0.4957%应为0.4958%，偏差0.0001%但错误；宁波海邦0.4957%应为0.4958%，偏差0.0001%但错误），以及实体名称错误（奥善贝厨应为奥普卫厨，海兴巴基斯坦尼应为海兴Bangkit印尼，巴西CIRRA应为巴西ELETRA，突尼斯Brother应为突尼斯 Intech，伊朗VSC应为伊朗BSTC，巴基斯坦SKX应为巴基斯坦KBK），这些错误导致准确率大幅下降。拓扑逻辑基本正确，但存在一些关系错配和顺序问题。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 70,\n  \"accuracy_score\": 40,\n  \"topology_score\": 70,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，但遗漏了海兴Bangkit印尼、海兴巴西（实际为巴西ELETRA，但摘要中写为海兴巴西，可能为同一实体但名称错误）、海兴印尼（实际为海兴Bangkit印尼，但摘要中写为海兴印尼，可能为同一实体但名称错误）等关系，且存在多处比例数值错误（如海聚投资17.4499%应为17.3499%，偏差0.1%但错误；海兴控股65.5553%应为65.8553%，偏差0.3%但错误；杭州鑫吾0.4957%应为0.4958%，偏差0.0001%但错误；浙江海邦0.4957%应为0.4958%，偏差0.0001%但错误；宁波海邦0.4957%应为0.4958%，偏差0.0001%但错误），以及实体名称错误（奥善贝厨应为奥普卫厨，海兴巴基斯坦尼应为海兴Bangkit印尼，巴西CIRRA应为巴西ELETRA，突尼斯Brother应为突尼斯 Intech，伊朗VSC应为伊朗BSTC，巴基斯坦SKX应为巴基斯坦KBK），这些错误导致准确率大幅下降。拓扑逻辑基本正确，但存在一些关系错配和顺序问题。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202403041625379637_260_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "摘要完整覆盖了所有19条实体-关系三元组，所有持股比例数值准确无误，控制方向正确，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "{\"coverage_score\": 100, \"accuracy_score\": 100, \"topology_score\": 100, \"reasoning_summary\": \"摘要完整覆盖了所有19条实体-关系三元组，所有持股比例数值准确无误，控制方向正确，且层级结构清晰，从根节点到叶节点分组合理，无遗漏或错误。\", \"hallucination_detected\": false}"
+  },
+  "AN201712041062287432_118_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 80,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，无遗漏；但存在一处实体名称错误（以色列S.T.K误写为以色列J.K），且将和邦生物(证券代码:603077)错误地作为多个子公司的母公司（实际应为不同代码），导致准确率扣分；拓扑结构清晰，层级正确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 80,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，无遗漏；但存在一处实体名称错误（以色列S.T.K误写为以色列J.K），且将和邦生物(证券代码:603077)错误地作为多个子公司的母公司（实际应为不同代码），导致准确率扣分；拓扑结构清晰，层级正确。\",\n  \"hallucination_detected\": true\n}"
+  },
+  "AN202403041625379637_183_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 60,
+    "topology_score": 100,
+    "overall_score": 86.8,
+    "reasoning_summary": "摘要覆盖了所有实体和关系，但存在多处实体名称错误（如'上海申创浦江'应为'上海中创浦江'、'上海远达投资管理有限公司'应为'上海适达投资管理有限公司'、'邱宝'应为'邹莹'），这些错误导致关系对错误，影响准确率。拓扑结构清晰，层级正确。",
+    "hallucination_detected": true,
+    "raw_judge_response": "{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 60,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要覆盖了所有实体和关系，但存在多处实体名称错误（如'上海申创浦江'应为'上海中创浦江'、'上海远达投资管理有限公司'应为'上海适达投资管理有限公司'、'邱宝'应为'邹莹'），这些错误导致关系对错误，影响准确率。拓扑结构清晰，层级正确。\",\n  \"hallucination_detected\": true\n}"
+  }
+}

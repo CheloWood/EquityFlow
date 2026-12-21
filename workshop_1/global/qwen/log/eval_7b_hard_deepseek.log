@@ -1,0 +1,350 @@
+nohup: ignoring input
+正在初始化 DeepSeek API 客户端...
+DeepSeek 客户端初始化完成！使用模型: deepseek-chat
+正在评估: AN201704260533856140_91_1_reproduced1
+    [debug] finish_reason=stop, content_len=377
+  分数: coverage=30, accuracy=40, topology=30, overall=33.30
+正在评估: AN201901131284463222_78_1_reproduced2
+    [debug] finish_reason=stop, content_len=285
+  分数: coverage=30, accuracy=0, topology=20, overall=16.70
+正在评估: AN201702210355872433_74_1
+    [debug] finish_reason=stop, content_len=323
+  分数: coverage=40, accuracy=60, topology=50, overall=50.00
+正在评估: AN201612260219288060_101_1
+    [debug] finish_reason=stop, content_len=195
+  分数: coverage=100, accuracy=100, topology=100, overall=100.00
+正在评估: AN201903191307421891_92_1
+    [debug] finish_reason=stop, content_len=302
+  分数: coverage=40, accuracy=100, topology=70, overall=70.00
+正在评估: AN201803191106486042_88_1_reproduced2
+    [debug] finish_reason=stop, content_len=399
+  分数: coverage=40, accuracy=80, topology=70, overall=63.40
+正在评估: AN201702270368243790_60_1
+    [debug] finish_reason=stop, content_len=275
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN202411091640803605_78_1
+    [debug] finish_reason=stop, content_len=310
+  分数: coverage=40, accuracy=40, topology=50, overall=43.40
+正在评估: AN201512220012283123_60_1_reproduced1
+    [debug] finish_reason=stop, content_len=233
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201801021072728925_135_1_reproduced2
+    [debug] finish_reason=stop, content_len=268
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN202501251642553576_117_1_reproduced1
+    [debug] finish_reason=stop, content_len=176
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201701040238150399_55_1
+    [debug] finish_reason=stop, content_len=307
+  分数: coverage=40, accuracy=0, topology=0, overall=13.20
+正在评估: AN201703210425317796_126_2_reproduced2
+    [debug] finish_reason=stop, content_len=317
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201709170894997460_65_1
+    [debug] finish_reason=stop, content_len=272
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201206100005282541_52_1
+    [debug] finish_reason=stop, content_len=250
+  分数: coverage=20, accuracy=80, topology=40, overall=46.60
+正在评估: AN202501251642553576_181_1_reproduced2
+    [debug] finish_reason=stop, content_len=352
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202403041625379637_140_1_reproduced2
+    [debug] finish_reason=stop, content_len=253
+  分数: coverage=40, accuracy=40, topology=50, overall=43.40
+正在评估: AN202405161633545574_131_1_reproduced2
+    [debug] finish_reason=stop, content_len=249
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201703210425317796_141_2_reproduced1
+    [debug] finish_reason=stop, content_len=518
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN202411091640803605_78_1_reproduced2
+    [debug] finish_reason=stop, content_len=301
+  分数: coverage=40, accuracy=40, topology=40, overall=40.00
+正在评估: AN202501251642553576_117_1
+    [debug] finish_reason=stop, content_len=292
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201603070013799031_105_1_reproduced1
+    [debug] finish_reason=stop, content_len=346
+  分数: coverage=40, accuracy=100, topology=40, overall=59.80
+正在评估: AN202411091640803605_78_1_reproduced1
+    [debug] finish_reason=stop, content_len=308
+  分数: coverage=40, accuracy=40, topology=50, overall=43.40
+正在评估: AN202501251642553576_189_1_reproduced2
+    [debug] finish_reason=stop, content_len=252
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201704240528362644_87_2
+    [debug] finish_reason=stop, content_len=222
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202403041625379637_140_1
+    [debug] finish_reason=stop, content_len=374
+  分数: coverage=30, accuracy=60, topology=40, overall=43.30
+正在评估: AN201705030551860447_137_1
+    [debug] finish_reason=stop, content_len=286
+  分数: coverage=40, accuracy=80, topology=70, overall=63.40
+正在评估: AN201512220012283123_60_1_reproduced2
+    [debug] finish_reason=stop, content_len=224
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN202403041625379637_138_1
+    [debug] finish_reason=stop, content_len=248
+  分数: coverage=30, accuracy=40, topology=30, overall=33.30
+正在评估: AN201511300011613392_63_1_reproduced2
+    [debug] finish_reason=stop, content_len=220
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN201803191106486042_88_1_reproduced1
+    [debug] finish_reason=stop, content_len=247
+  分数: coverage=40, accuracy=80, topology=70, overall=63.40
+正在评估: AN201505010009458158_72_1_reproduced2
+    [debug] finish_reason=stop, content_len=205
+  分数: coverage=40, accuracy=0, topology=0, overall=13.20
+正在评估: AN201703210425317796_141_2
+    [debug] finish_reason=stop, content_len=338
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201703060388426619_64_2
+    [debug] finish_reason=stop, content_len=254
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201206100005282541_52_1_reproduced2
+    [debug] finish_reason=stop, content_len=280
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201712041062287432_118_1_reproduced2
+    [debug] finish_reason=stop, content_len=323
+  分数: coverage=30, accuracy=40, topology=30, overall=33.30
+正在评估: AN201801221080679062_78_1_reproduced1
+    [debug] finish_reason=stop, content_len=253
+  分数: coverage=30, accuracy=100, topology=70, overall=66.70
+正在评估: AN201708220820696305_84_2
+    [debug] finish_reason=stop, content_len=288
+  分数: coverage=30, accuracy=100, topology=40, overall=56.50
+正在评估: AN201603070013799031_105_1_reproduced2
+    [debug] finish_reason=stop, content_len=365
+  分数: coverage=40, accuracy=100, topology=40, overall=59.80
+正在评估: AN201711010997649466_98_2_reproduced2
+    [debug] finish_reason=stop, content_len=391
+  分数: coverage=40, accuracy=60, topology=50, overall=50.00
+正在评估: AN201707240741082869_81_2
+    [debug] finish_reason=stop, content_len=240
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201709260913011650_65_2
+    [debug] finish_reason=stop, content_len=278
+  分数: coverage=90, accuracy=80, topology=85, overall=85.00
+正在评估: AN201703210425317796_126_2
+    [debug] finish_reason=stop, content_len=187
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201801221080679062_78_1
+    [debug] finish_reason=stop, content_len=241
+  分数: coverage=30, accuracy=100, topology=70, overall=66.70
+正在评估: AN202403041625379637_183_1_reproduced1
+    [debug] finish_reason=stop, content_len=382
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202411091640803605_90_1_reproduced2
+    [debug] finish_reason=stop, content_len=195
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201703060388426619_64_2_reproduced1
+    [debug] finish_reason=stop, content_len=255
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201511300011613392_63_1
+    [debug] finish_reason=stop, content_len=244
+  分数: coverage=40, accuracy=40, topology=30, overall=36.60
+正在评估: AN201206100005282541_52_1_reproduced1
+    [debug] finish_reason=stop, content_len=336
+  分数: coverage=20, accuracy=80, topology=30, overall=43.20
+正在评估: AN202403041625379637_158_1_reproduced1
+    [debug] finish_reason=stop, content_len=235
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN201712041062287432_118_1
+    [debug] finish_reason=stop, content_len=350
+  分数: coverage=30, accuracy=40, topology=30, overall=33.30
+正在评估: AN201511300011613392_63_1_reproduced1
+    [debug] finish_reason=stop, content_len=372
+  分数: coverage=30, accuracy=60, topology=40, overall=43.30
+正在评估: AN201710080939832634_72_1
+    [debug] finish_reason=stop, content_len=206
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201801291083703484_107_2
+    [debug] finish_reason=stop, content_len=324
+  分数: coverage=40, accuracy=40, topology=30, overall=36.60
+正在评估: AN201901131284463222_78_1
+    [debug] finish_reason=stop, content_len=282
+  分数: coverage=20, accuracy=0, topology=0, overall=6.60
+正在评估: AN201702210355872433_74_1_reproduced1
+    [debug] finish_reason=stop, content_len=179
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201702210355872433_74_1_reproduced2
+    [debug] finish_reason=stop, content_len=232
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN202204221560874899_112_1_reproduced1
+    [debug] finish_reason=stop, content_len=263
+  分数: coverage=30, accuracy=40, topology=30, overall=33.30
+正在评估: AN201503110008719933_98_1_reproduced1
+    [debug] finish_reason=stop, content_len=195
+  分数: coverage=20, accuracy=30, topology=20, overall=23.30
+正在评估: AN202403041625379637_183_1
+    [debug] finish_reason=stop, content_len=219
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201505010009458158_72_1_reproduced1
+    [debug] finish_reason=stop, content_len=331
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201805091140663472_179_1
+    [debug] finish_reason=stop, content_len=263
+  分数: coverage=40, accuracy=0, topology=20, overall=20.00
+正在评估: AN201603070013799031_105_1
+    [debug] finish_reason=stop, content_len=330
+  分数: coverage=30, accuracy=100, topology=40, overall=56.50
+正在评估: AN201710290990138940_78_1
+    [debug] finish_reason=stop, content_len=179
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201704260533856140_91_1
+    [debug] finish_reason=stop, content_len=195
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201703210425317796_141_2_reproduced2
+    [debug] finish_reason=stop, content_len=367
+  分数: coverage=30, accuracy=0, topology=20, overall=16.70
+正在评估: AN201801221080679062_78_1_reproduced2
+    [debug] finish_reason=stop, content_len=244
+  分数: coverage=30, accuracy=100, topology=60, overall=63.30
+正在评估: AN202403041625379637_158_1
+    [debug] finish_reason=stop, content_len=276
+  分数: coverage=40, accuracy=70, topology=50, overall=53.30
+正在评估: AN201711010997649466_74_2_reproduced1
+    [debug] finish_reason=stop, content_len=322
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN202411091640803605_90_1
+    [debug] finish_reason=stop, content_len=250
+  分数: coverage=40, accuracy=40, topology=30, overall=36.60
+正在评估: AN201407220006404728_112_1
+    [debug] finish_reason=stop, content_len=187
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201707060699886855_88_1
+    [debug] finish_reason=stop, content_len=201
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202204221560874899_112_1_reproduced2
+    [debug] finish_reason=stop, content_len=259
+  分数: coverage=20, accuracy=40, topology=30, overall=30.00
+正在评估: AN201401140004972229_71_1
+    [debug] finish_reason=stop, content_len=288
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202501251642553576_189_1
+    [debug] finish_reason=stop, content_len=250
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201703060388426619_64_2_reproduced2
+    [debug] finish_reason=stop, content_len=215
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201703210425317796_126_2_reproduced1
+    [debug] finish_reason=stop, content_len=215
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201612260219288060_101_1_reproduced1
+    [debug] finish_reason=stop, content_len=354
+  分数: coverage=100, accuracy=60, topology=80, overall=80.00
+正在评估: AN201703220428974523_77_2
+    [debug] finish_reason=stop, content_len=410
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN201610270031678793_96_1_reproduced2
+    [debug] finish_reason=stop, content_len=228
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201707060699886855_88_1_reproduced2
+    [debug] finish_reason=stop, content_len=199
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201505010009458158_72_1
+    [debug] finish_reason=stop, content_len=314
+  分数: coverage=30, accuracy=0, topology=20, overall=16.70
+正在评估: AN201512220012283123_60_1
+    [debug] finish_reason=stop, content_len=259
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201711010997649466_98_2
+    [debug] finish_reason=stop, content_len=345
+  分数: coverage=30, accuracy=60, topology=50, overall=46.70
+正在评估: AN201612260219288060_101_1_reproduced2
+    [debug] finish_reason=stop, content_len=271
+  分数: coverage=70, accuracy=60, topology=70, overall=66.70
+正在评估: AN202204221560874899_112_1
+    [debug] finish_reason=stop, content_len=262
+  分数: coverage=20, accuracy=40, topology=30, overall=30.00
+正在评估: AN201708300839969018_76_1
+    [debug] finish_reason=stop, content_len=185
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202405161633545574_131_1_reproduced1
+    [debug] finish_reason=stop, content_len=349
+  分数: coverage=30, accuracy=40, topology=30, overall=33.30
+正在评估: AN202501251642553576_181_1_reproduced1
+    [debug] finish_reason=stop, content_len=202
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201503110008719933_98_1
+    [debug] finish_reason=stop, content_len=266
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN201903191307421891_92_1_reproduced1
+    [debug] finish_reason=stop, content_len=299
+  分数: coverage=60, accuracy=80, topology=70, overall=70.00
+正在评估: AN201903191307421891_92_1_reproduced2
+    [debug] finish_reason=stop, content_len=298
+  分数: coverage=40, accuracy=80, topology=70, overall=63.40
+正在评估: AN202501251642553576_181_1
+    [debug] finish_reason=stop, content_len=195
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN202411091640803605_90_1_reproduced1
+    [debug] finish_reason=stop, content_len=193
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201702270368243790_60_1_reproduced2
+    [debug] finish_reason=stop, content_len=317
+  分数: coverage=40, accuracy=60, topology=40, overall=46.60
+正在评估: AN201803191106486042_88_1
+    [debug] finish_reason=stop, content_len=368
+  分数: coverage=30, accuracy=80, topology=70, overall=60.10
+正在评估: AN201704260533856140_91_1_reproduced2
+    [debug] finish_reason=stop, content_len=180
+  分数: coverage=30, accuracy=0, topology=20, overall=16.70
+正在评估: AN202403041625379637_158_1_reproduced2
+    [debug] finish_reason=stop, content_len=339
+  分数: coverage=30, accuracy=60, topology=40, overall=43.30
+正在评估: AN201711010997649466_74_2
+    [debug] finish_reason=stop, content_len=284
+  分数: coverage=30, accuracy=70, topology=50, overall=50.00
+正在评估: AN202501251642553576_302_1
+    [debug] finish_reason=stop, content_len=317
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201801021072728925_135_1_reproduced1
+    [debug] finish_reason=stop, content_len=254
+  分数: coverage=30, accuracy=0, topology=20, overall=16.70
+正在评估: AN201804021115662187_127_1
+    [debug] finish_reason=stop, content_len=241
+  分数: coverage=30, accuracy=100, topology=70, overall=66.70
+正在评估: AN201702270368243790_60_1_reproduced1
+    [debug] finish_reason=stop, content_len=342
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN202307141592294353_77_1
+    [debug] finish_reason=stop, content_len=212
+  分数: coverage=100, accuracy=0, topology=0, overall=33.00
+正在评估: AN201711010997649466_74_2_reproduced2
+    [debug] finish_reason=stop, content_len=337
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN201610270031678793_96_1_reproduced1
+    [debug] finish_reason=stop, content_len=475
+  分数: coverage=20, accuracy=40, topology=30, overall=30.00
+正在评估: AN201707300758248985_86_2
+    [debug] finish_reason=stop, content_len=262
+  分数: coverage=30, accuracy=80, topology=20, overall=43.10
+正在评估: AN202405161633545574_131_1
+    [debug] finish_reason=stop, content_len=202
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN201801021072728925_135_1
+    [debug] finish_reason=stop, content_len=276
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201610270031678793_96_1
+    [debug] finish_reason=stop, content_len=211
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202403041625379637_260_1
+    [debug] finish_reason=stop, content_len=300
+  分数: coverage=40, accuracy=20, topology=30, overall=30.00
+正在评估: AN201712041062287432_118_1_reproduced1
+    [debug] finish_reason=stop, content_len=395
+  分数: coverage=30, accuracy=20, topology=20, overall=23.30
+正在评估: AN202403041625379637_183_1_reproduced2
+    [debug] finish_reason=stop, content_len=184
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+
+===== 评估统计（100分制） =====
+有效样本数: 113
+平均覆盖率得分: 27.43
+平均准确率得分: 31.77
+平均拓扑逻辑得分: 23.85
+平均综合总分 (Coverage×0.33 + Accuracy×0.33 + Topology×0.34): 27.65
+结果已保存至: /data/wufanghao/AAAI_2025/benchmark/workshop_1/global/qwen/result/deepseek/judge_hard_deepseek.json

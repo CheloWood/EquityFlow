@@ -1,0 +1,1424 @@
+{
+  "AN201707060699886855_80_1": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "摘要整体涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要整体涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201702050321202933_71_1": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "整体表现优秀，涵盖了绝大部分关系，仅遗漏了一条关系，且所有比例和方向基本正确，层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"整体表现优秀，涵盖了绝大部分关系，仅遗漏了一条关系，且所有比例和方向基本正确，层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201609260017745386_66_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且在层级结构上较为清晰。然而，存在一些持股比例的数值错误以及方向性错误，导致准确性有所扣分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且在层级结构上较为清晰。然而，存在一些持股比例的数值错误以及方向性错误，导致准确性有所扣分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202406291637057600_95_1": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "总体来看，VLM 生成的摘要基本涵盖了 Ground Truth 中的所有实体和关系，并且在持股比例和控制方向上大部分都保持了准确性，层级结构也清晰正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"总体来看，VLM 生成的摘要基本涵盖了 Ground Truth 中的所有实体和关系，并且在持股比例和控制方向上大部分都保持了准确性，层级结构也清晰正确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703210425317748_70_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "VLM 生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本正确。唯一的不足在于遗漏了一条关系，具体是周涵与南京贝利投资中心（有限合伙）之间的持股关系。此外，层级结构非常清晰，没有出现层级颠倒或关系错配的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM 生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本正确。唯一的不足在于遗漏了一条关系，具体是周涵与南京贝利投资中心（有限合伙）之间的持股关系。此外，层级结构非常清晰，没有出现层级颠倒或关系错配的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201807231169314578_72_1": {
+    "coverage_score": 95,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织方面表现良好。然而，遗漏了一些关键关系，导致覆盖分数较低。在准确性方面，大部分比例和方向是正确的，但存在一些小误差。拓扑逻辑方面，整体表现优秀。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织方面表现良好。然而，遗漏了一些关键关系，导致覆盖分数较低。在准确性方面，大部分比例和方向是正确的，但存在一些小误差。拓扑逻辑方面，整体表现优秀。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701110260306992_54_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "VLM 的摘要总体上涵盖了大部分的实体和关系，但存在一些遗漏和错误。在准确性方面，虽然大多数持股比例基本正确，但存在几处比例偏差超过5%，并且有几处关系方向错误。在拓扑逻辑上，层级结构基本清晰，但有少量顺序颠倒的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM 的摘要总体上涵盖了大部分的实体和关系，但存在一些遗漏和错误。在准确性方面，虽然大多数持股比例基本正确，但存在几处比例偏差超过5%，并且有几处关系方向错误。在拓扑逻辑上，层级结构基本清晰，但有少量顺序颠倒的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_282_1_reproduced2": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，且层级结构清晰，控制方向正确，仅有一处持股比例略有偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，且层级结构清晰，控制方向正确，仅有一处持股比例略有偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701190280291625_64_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要总体上涵盖了大部分Ground Truth中的实体和关系，但遗漏了多个持股比例和股东关系。在准确性方面，持股比例的数值基本正确，但存在方向性错误。层级结构清晰，但部分顺序稍有混乱。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要总体上涵盖了大部分Ground Truth中的实体和关系，但遗漏了多个持股比例和股东关系。在准确性方面，持股比例的数值基本正确，但存在方向性错误。层级结构清晰，但部分顺序稍有混乱。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201704170510444098_72_1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且在持股比例的数值正确性和控制方向上表现优秀。层级结构清晰，描述逻辑准确，仅在个别关系上略有遗漏。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且在持股比例的数值正确性和控制方向上表现优秀。层级结构清晰，描述逻辑准确，仅在个别关系上略有遗漏。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201905201331024096_57_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "VLM生成的摘要整体上覆盖了大部分实体和关系，但存在一些遗漏和错误。具体来说，关于严婧持有常佳90%的股权以及常佳持有广东松炀再生资源股份有限公司39.54%的股权这两条关系在Ground Truth中并未出现，导致覆盖率扣15分。另外，在比例准确性方面，虽然大部分比例值基本正确，但存在一些细微偏差，比如严婧持有广东松炀再生资源股份有限公司的比例被错误地标记为39.54%，而实际应为90.00%，这导致扣10分。在拓扑逻辑上，层级结构基本正确，没有明显的层级顺序颠倒或关系错配的情况，因此保持90分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM生成的摘要整体上覆盖了大部分实体和关系，但存在一些遗漏和错误。具体来说，关于严婧持有常佳90%的股权以及常佳持有广东松炀再生资源股份有限公司39.54%的股权这两条关系在Ground Truth中并未出现，导致覆盖率扣15分。另外，在比例准确性方面，虽然大部分比例值基本正确，但存在一些细微偏差，比如严婧持有广东松炀再生资源股份有限公司的比例被错误地标记为39.54%，而实际应为90.00%，这导致扣10分。在拓扑逻辑上，层级结构基本正确，没有明显的层级顺序颠倒或关系错配的情况，因此保持90分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707240741736797_63_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "VLM生成的摘要仅覆盖了一个主要持股关系，忽略了其他股东及持股比例。在准确率方面，持股比例数值错误（偏差超过5%），且方向错误，导致该摘要无法反映真实股权结构。在拓扑逻辑方面，虽然层级顺序没有明显问题，但缺乏详细信息，导致无法全面展示股权结构。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM生成的摘要仅覆盖了一个主要持股关系，忽略了其他股东及持股比例。在准确率方面，持股比例数值错误（偏差超过5%），且方向错误，导致该摘要无法反映真实股权结构。在拓扑逻辑方面，虽然层级顺序没有明显问题，但缺乏详细信息，导致无法全面展示股权结构。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707240741736797_63_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "该摘要覆盖了Ground Truth中的大部分实体和关系，仅遗漏了一个实体（苏维锋）。在准确性方面，持股比例的数值基本正确，但方向性出现错误，将持股关系描述为被持有的关系。在拓扑逻辑方面，层级顺序较为清晰，但关系方向错误导致层级关系不准确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"该摘要覆盖了Ground Truth中的大部分实体和关系，仅遗漏了一个实体（苏维锋）。在准确性方面，持股比例的数值基本正确，但方向性出现错误，将持股关系描述为被持有的关系。在拓扑逻辑方面，层级顺序较为清晰，但关系方向错误导致层级关系不准确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201804021115662185_105_1_reproduced1": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分的实体和关系，并且在准确性及层级结构上表现良好，仅有一处关系未被明确提及。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分的实体和关系，并且在准确性及层级结构上表现良好，仅有一处关系未被明确提及。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202205231567421544_89_1": {
+    "coverage_score": 75,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 81.75,
+    "reasoning_summary": "总体来看，VLM生成的摘要在层级结构和关系描述上表现良好，但存在一些遗漏和错误。具体而言，摘要遗漏了一些关键的持股关系，并且在某些持股比例和控制方向上出现了错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 75,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要在层级结构和关系描述上表现良好，但存在一些遗漏和错误。具体而言，摘要遗漏了一些关键的持股关系，并且在某些持股比例和控制方向上出现了错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201804121122486186_62_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "VLM生成的摘要总体上覆盖了大部分实体和关系，但存在一些遗漏。在持股比例方面，虽然大部分比例和方向基本正确，但也有几处比例数值错误，且存在个别关系描述不准确的情况。层级结构较为清晰，但个别层级顺序略有混乱。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM生成的摘要总体上覆盖了大部分实体和关系，但存在一些遗漏。在持股比例方面，虽然大部分比例和方向基本正确，但也有几处比例数值错误，且存在个别关系描述不准确的情况。层级结构较为清晰，但个别层级顺序略有混乱。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201504120009168083_94_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 95.0,
+    "reasoning_summary": "VLM生成的摘要完整覆盖了Ground Truth中的所有实体和关系，并且层级结构清晰正确，持股比例也基本准确，仅有一处细微偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM生成的摘要完整覆盖了Ground Truth中的所有实体和关系，并且层级结构清晰正确，持股比例也基本准确，仅有一处细微偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201505170009648501_100_2": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "总体来说，生成的摘要覆盖了绝大部分的实体和关系，并且层级结构清晰，没有明显的错误或混淆。唯一的不足是遗漏了一条关系（广州市昊业宏达发展有限公司与广州越秀产业投资基金管理有限公司之间的关系），导致覆盖率为95分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"总体来说，生成的摘要覆盖了绝大部分的实体和关系，并且层级结构清晰，没有明显的错误或混淆。唯一的不足是遗漏了一条关系（广州市昊业宏达发展有限公司与广州越秀产业投资基金管理有限公司之间的关系），导致覆盖率为95分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412301641477144_267_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM 的生成摘要涵盖了大部分的实体和关系，并且层级结构基本清晰，但存在一些比例和方向的错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 的生成摘要涵盖了大部分的实体和关系，并且层级结构基本清晰，但存在一些比例和方向的错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201906131335002535_97_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上大部分正确，层级结构清晰。仅遗漏了'建德市国资公司'与'浙江新化化工股份有限公司'之间的股权关系以及'江西新信'的控股方，因此覆盖率为90分。在准确性方面，仅发现一个持股比例数值上的轻微偏差（'新成化学'的持股比例为20%，与Ground Truth一致），其余均正确，故得分为95分。在拓扑逻辑方面，层级顺序完全正确，关系明确，没有发现任何错误，因此得分为95分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上大部分正确，层级结构清晰。仅遗漏了'建德市国资公司'与'浙江新化化工股份有限公司'之间的股权关系以及'江西新信'的控股方，因此覆盖率为90分。在准确性方面，仅发现一个持股比例数值上的轻微偏差（'新成化学'的持股比例为20%，与Ground Truth一致），其余均正确，故得分为95分。在拓扑逻辑方面，层级顺序完全正确，关系明确，没有发现任何错误，因此得分为95分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201603170013925780_46_2_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "VLM生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，但存在一些遗漏和错误。层级结构基本清晰，但存在几处层级顺序颠倒的情况。准确性方面，大多数持股比例和控制方向是正确的，但有几处比例数值错误且方向反转。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，但存在一些遗漏和错误。层级结构基本清晰，但存在几处层级顺序颠倒的情况。准确性方面，大多数持股比例和控制方向是正确的，但有几处比例数值错误且方向反转。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201502100008339410_67_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "整体上，VLM 生成的摘要基本涵盖了所有Ground Truth中的实体和关系，且在持股比例和控制方向上表现得非常准确，层级结构也清晰合理。仅有一处关系顺序稍有混乱。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体上，VLM 生成的摘要基本涵盖了所有Ground Truth中的实体和关系，且在持股比例和控制方向上表现得非常准确，层级结构也清晰合理。仅有一处关系顺序稍有混乱。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201710290990138938_120_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了殷琼然在南京毅达资本管理企业（有限合伙）的持股比例。在准确性方面，所有持股比例和控制方向均正确无误。层级结构清晰，无任何层级顺序颠倒或关系错配的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了殷琼然在南京毅达资本管理企业（有限合伙）的持股比例。在准确性方面，所有持股比例和控制方向均正确无误。层级结构清晰，无任何层级顺序颠倒或关系错配的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707040689330877_80_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM生成的摘要完美覆盖了所有Ground Truth中的实体和关系，持股比例和控制方向均完全正确，且层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要完美覆盖了所有Ground Truth中的实体和关系，持股比例和控制方向均完全正确，且层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201610130021844268_65_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要基本覆盖了所有Ground Truth中的实体和关系，并且层级结构清晰，没有明显的层级颠倒或错误的层级关系。然而，在持股比例和控制方向上，存在一些细微的误差，导致准确性略低。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要基本覆盖了所有Ground Truth中的实体和关系，并且层级结构清晰，没有明显的层级颠倒或错误的层级关系。然而，在持股比例和控制方向上，存在一些细微的误差，导致准确性略低。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703280445790256_52_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM 生成的摘要覆盖了大部分实体和关系，层级结构基本正确，但存在一些持股比例和控制方向的错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 生成的摘要覆盖了大部分实体和关系，层级结构基本正确，但存在一些持股比例和控制方向的错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201511300011613392_64_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "VLM 生成的摘要完整且准确地涵盖了 Ground Truth 中的所有实体和关系，并且在层级结构和分支组织上非常清晰，仅有一个持股比例的数值略有偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完整且准确地涵盖了 Ground Truth 中的所有实体和关系，并且在层级结构和分支组织上非常清晰，仅有一个持股比例的数值略有偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201506180009956631_72_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来说，VLM 生成的摘要基本涵盖了 Ground Truth 中的主要实体和关系，并且在层级结构上保持了清晰正确的顺序。然而，遗漏了一些持股关系，导致覆盖率扣分；在持股比例和控制方向上也出现了一定误差，准确性受到一定影响。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来说，VLM 生成的摘要基本涵盖了 Ground Truth 中的主要实体和关系，并且在层级结构上保持了清晰正确的顺序。然而，遗漏了一些持股关系，导致覆盖率扣分；在持股比例和控制方向上也出现了一定误差，准确性受到一定影响。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201806121155214710_135_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了少量关系，且持股比例和控制方向基本准确。层级结构较为清晰，但存在一些顺序颠倒的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了少量关系，且持股比例和控制方向基本准确。层级结构较为清晰，但存在一些顺序颠倒的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201610130021844268_65_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来说，生成的摘要基本涵盖了Ground Truth中的主要实体和关系，并且在层级结构上较为清晰。但存在一些比例数值错误和关系方向上的小问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来说，生成的摘要基本涵盖了Ground Truth中的主要实体和关系，并且在层级结构上较为清晰。但存在一些比例数值错误和关系方向上的小问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_298_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了‘严佳琴’持有宁波钰腾创业投资合伙企业（有限合伙）3.33%的份额，因此扣15分。在准确性方面，所有持股比例和控制方向基本正确，但存在一处比例数值错误（偏差>5%），因此扣20分。在拓扑逻辑方面，层级顺序和分支分组基本正确，仅存在轻微顺序颠倒，因此扣15分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了‘严佳琴’持有宁波钰腾创业投资合伙企业（有限合伙）3.33%的份额，因此扣15分。在准确性方面，所有持股比例和控制方向基本正确，但存在一处比例数值错误（偏差>5%），因此扣20分。在拓扑逻辑方面，层级顺序和分支分组基本正确，仅存在轻微顺序颠倒，因此扣15分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201602230013568677_67_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且所有持股比例和控制方向均正确，同时层级结构清晰准确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且所有持股比例和控制方向均正确，同时层级结构清晰准确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707040689330877_80_1_reproduced1": {
+    "coverage_score": 95,
+    "accuracy_score": 95,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "总体来说，VLM生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，并且在持股比例和层级结构上表现非常准确和清晰。唯一的小问题是遗漏了'其他股东'持有基蛋医药、吉林基蛋、江苏基蛋等的股权信息，但这些遗漏不影响整体逻辑和准确性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 95,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，并且在持股比例和层级结构上表现非常准确和清晰。唯一的小问题是遗漏了'其他股东'持有基蛋医药、吉林基蛋、江苏基蛋等的股权信息，但这些遗漏不影响整体逻辑和准确性。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202403041625379637_235_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要整体上涵盖了大部分实体和关系，但存在一些遗漏和错误。在层级结构方面表现较好，但在比例准确性上存在较多问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要整体上涵盖了大部分实体和关系，但存在一些遗漏和错误。在层级结构方面表现较好，但在比例准确性上存在较多问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201709060862712649_75_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了少数几条关系。在准确性方面，大部分持股比例和方向是正确的，但存在一些细微的比例数值错误和方向错误。总体而言，层级结构清晰且层级顺序正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了少数几条关系。在准确性方面，大部分持股比例和方向是正确的，但存在一些细微的比例数值错误和方向错误。总体而言，层级结构清晰且层级顺序正确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703210425317748_67_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要总体上涵盖了大部分实体和关系，但存在一些遗漏和不准确之处。具体而言，遗漏了柏晨英持有龙蟠有限的10.00%股权，以及苗磊持有龙蟠天津公司的10.00%股权这两条关系。此外，关于汤晓持有龙蟠有限80.00%股权的描述与Ground Truth一致，但关于精工塑业持有龙蟠天津公司100.00%的描述与事实不符，这导致准确性分数较低。在拓扑逻辑方面，描述层次结构清晰且未发现明显的错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要总体上涵盖了大部分实体和关系，但存在一些遗漏和不准确之处。具体而言，遗漏了柏晨英持有龙蟠有限的10.00%股权，以及苗磊持有龙蟠天津公司的10.00%股权这两条关系。此外，关于汤晓持有龙蟠有限80.00%股权的描述与Ground Truth一致，但关于精工塑业持有龙蟠天津公司100.00%的描述与事实不符，这导致准确性分数较低。在拓扑逻辑方面，描述层次结构清晰且未发现明显的错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201704260533856140_73_1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "整体表现优秀，仅在个别地方存在细微问题。覆盖率接近满分，仅遗漏了一条关系；准确性极高，仅有一处比例数值略有偏差（偏差小于5%）；拓扑逻辑清晰，层级结构无明显问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体表现优秀，仅在个别地方存在细微问题。覆盖率接近满分，仅遗漏了一条关系；准确性极高，仅有一处比例数值略有偏差（偏差小于5%）；拓扑逻辑清晰，层级结构无明显问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201502100008339410_67_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要整体涵盖了大部分的实体和关系，但在某些关系上存在错误或遗漏。具体而言，遗漏了南京涌丰持有深圳领修的6.43%股权这一关系，扣15分；另外在准确性上，香港一园持有宁波和圆的2.51%股权表述为宁波和圆持有香港一园，扣30分；在拓扑逻辑上，层级结构基本正确，没有明显混乱，因此保持90分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要整体涵盖了大部分的实体和关系，但在某些关系上存在错误或遗漏。具体而言，遗漏了南京涌丰持有深圳领修的6.43%股权这一关系，扣15分；另外在准确性上，香港一园持有宁波和圆的2.51%股权表述为宁波和圆持有香港一园，扣30分；在拓扑逻辑上，层级结构基本正确，没有明显混乱，因此保持90分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202403041625379637_171_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体而言，VLM生成的摘要覆盖了大部分的实体和关系，并且在层级结构上基本保持了正确的顺序。然而，在一些持股比例和关系方向上存在轻微错误，导致准确性分数较低。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体而言，VLM生成的摘要覆盖了大部分的实体和关系，并且在层级结构上基本保持了正确的顺序。然而，在一些持股比例和关系方向上存在轻微错误，导致准确性分数较低。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_258_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分的实体和关系，并且层级结构较为清晰。然而，存在一些比例数值错误以及控制方向的问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分的实体和关系，并且层级结构较为清晰。然而，存在一些比例数值错误以及控制方向的问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701160272431234_71_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本涵盖了Ground Truth中的大部分实体和关系，但存在一些遗漏和错误。在准确性方面，部分持股比例出现偏差，且有一处关系方向错误。层级结构较为清晰，但在描述中偶尔出现顺序颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本涵盖了Ground Truth中的大部分实体和关系，但存在一些遗漏和错误。在准确性方面，部分持股比例出现偏差，且有一处关系方向错误。层级结构较为清晰，但在描述中偶尔出现顺序颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201702050321202933_71_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 95,
+    "topology_score": 100,
+    "overall_score": 98.35,
+    "reasoning_summary": "VLM 生成的摘要完整且准确地覆盖了所有Ground Truth中的实体和关系，并且在持股比例和控制方向上几乎没有错误，层级结构清晰合理。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 95,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完整且准确地覆盖了所有Ground Truth中的实体和关系，并且在持股比例和控制方向上几乎没有错误，层级结构清晰合理。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201710290990138938_120_1_reproduced1": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰。仅遗漏了一条有限合伙人的关系，且在鄧晓然的拼写上存在小误，影响了轻微的准确性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰。仅遗漏了一条有限合伙人的关系，且在鄧晓然的拼写上存在小误，影响了轻微的准确性。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201811141245673651_94_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要覆盖了大部分实体和关系，仅遗漏了几个小股东的信息，但总体上涵盖了主要的持股关系。持股比例基本准确，但未提及具体的小股东，导致部分关系缺失。层级结构清晰，顺序没有明显颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要覆盖了大部分实体和关系，仅遗漏了几个小股东的信息，但总体上涵盖了主要的持股关系。持股比例基本准确，但未提及具体的小股东，导致部分关系缺失。层级结构清晰，顺序没有明显颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202306301591945004_85_1": {
+    "coverage_score": 95,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体来说，VLM 生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且层级结构清晰，控制方向正确。唯一的问题是关于四川省能源投资集团有限责任公司持有四川发展（控股）有限责任公司的股权比例，该比例在Ground Truth中明确标注为100%，但在摘要中未提及，导致遗漏一条关系。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM 生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且层级结构清晰，控制方向正确。唯一的问题是关于四川省能源投资集团有限责任公司持有四川发展（控股）有限责任公司的股权比例，该比例在Ground Truth中明确标注为100%，但在摘要中未提及，导致遗漏一条关系。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201511300011613392_64_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "摘要基本完整且准确地覆盖了Ground Truth中的所有实体和关系，并且持股比例和控制方向均正确，层级结构清晰，没有发现明显的逻辑错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"摘要基本完整且准确地覆盖了Ground Truth中的所有实体和关系，并且持股比例和控制方向均正确，层级结构清晰，没有发现明显的逻辑错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703210425317748_67_1": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 86.70000000000002,
+    "reasoning_summary": "摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了一条关系，因此覆盖得分为90分。在准确性方面，持股比例和方向大部分正确，但存在一处比例数值错误（偏差>5%），因此得分为80分。在拓扑逻辑上，层级顺序和分支组织基本正确，仅有一处顺序颠倒，因此得分为90分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了一条关系，因此覆盖得分为90分。在准确性方面，持股比例和方向大部分正确，但存在一处比例数值错误（偏差>5%），因此得分为80分。在拓扑逻辑上，层级顺序和分支组织基本正确，仅有一处顺序颠倒，因此得分为90分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202305241587148100_59_1_reproduced2": {
+    "coverage_score": 95,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 95.0,
+    "reasoning_summary": "总体上，VLM生成的摘要全面准确地覆盖了Ground Truth中的所有实体和关系，持股比例和控制方向均正确无误，并且层级结构清晰。仅有一处关系遗漏，即'合肥德轩投资管理有限公司持有合肥瀚和投资合伙企业（有限合伙）0.18% 的股权'这一关系在生成摘要中没有提及。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要全面准确地覆盖了Ground Truth中的所有实体和关系，持股比例和控制方向均正确无误，并且层级结构清晰。仅有一处关系遗漏，即'合肥德轩投资管理有限公司持有合肥瀚和投资合伙企业（有限合伙）0.18% 的股权'这一关系在生成摘要中没有提及。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201505170009648501_100_2_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了‘广州市昊业宏达发展有限公司’与‘广州越秀产业投资基金管理有限公司注册资本:10.000万元’之间的关系，因此扣10分。所有持股比例和控制方向均正确，没有发现错误。层级结构清晰且无混乱现象，扣分较少。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了‘广州市昊业宏达发展有限公司’与‘广州越秀产业投资基金管理有限公司注册资本:10.000万元’之间的关系，因此扣10分。所有持股比例和控制方向均正确，没有发现错误。层级结构清晰且无混乱现象，扣分较少。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703210425317748_67_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 86.70000000000002,
+    "reasoning_summary": "摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了施艳持有的精工塑业10%的股权以及精工塑业持有的龙蟠天津公司90%的股权，因此扣10分。所有持股比例和方向基本正确，仅有少量比例数值稍有偏差，扣10分。层级结构清晰且层级顺序正确，未发现关系错配或嫁接，拓扑逻辑满分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了施艳持有的精工塑业10%的股权以及精工塑业持有的龙蟠天津公司90%的股权，因此扣10分。所有持股比例和方向基本正确，仅有少量比例数值稍有偏差，扣10分。层级结构清晰且层级顺序正确，未发现关系错配或嫁接，拓扑逻辑满分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412131641296429_107_1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，仅遗漏了少量关系，并且在持股比例和控制方向上基本准确。层级结构清晰，关系明确，逻辑性强。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，仅遗漏了少量关系，并且在持股比例和控制方向上基本准确。层级结构清晰，关系明确，逻辑性强。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703290449598386_62_2_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 90,
+    "overall_score": 88.35,
+    "reasoning_summary": "摘要总体上涵盖了Ground Truth中的大多数实体和关系，并且层级结构清晰，没有明显的层级顺序混乱或关系错配。在持股比例方面，大部分数据准确，但存在一些细微偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要总体上涵盖了Ground Truth中的大多数实体和关系，并且层级结构清晰，没有明显的层级顺序混乱或关系错配。在持股比例方面，大部分数据准确，但存在一些细微偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202305241587148100_59_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，并且在准确性及层级结构方面表现优秀。仅遗漏了一些小关系，未出现明显的比例数值错误或控制方向错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，并且在准确性及层级结构方面表现优秀。仅遗漏了一些小关系，未出现明显的比例数值错误或控制方向错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707060699886855_80_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，但存在一些遗漏和错误。在准确性方面，持股比例的数值和控制方向部分正确，但也存在一些偏差。层级结构基本清晰，但有少量顺序颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，但存在一些遗漏和错误。在准确性方面，持股比例的数值和控制方向部分正确，但也存在一些偏差。层级结构基本清晰，但有少量顺序颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201905201331024096_57_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，生成的摘要覆盖了大部分实体和关系，且层级结构较为清晰。但存在一些持股比例和方向的错误，导致准确性略低。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，生成的摘要覆盖了大部分实体和关系，且层级结构较为清晰。但存在一些持股比例和方向的错误，导致准确性略低。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201709060862712649_75_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和关系描述上基本正确，但存在一些比例数值的轻微误差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和关系描述上基本正确，但存在一些比例数值的轻微误差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412301641477144_267_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要基本涵盖了Ground Truth中的大部分实体和关系，且层级结构清晰，但存在一些细节上的误差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要基本涵盖了Ground Truth中的大部分实体和关系，且层级结构清晰，但存在一些细节上的误差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412241641416700_111_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织上表现良好。然而，部分持股比例和关系的方向存在轻微的错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织上表现良好。然而，部分持股比例和关系的方向存在轻微的错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_282_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，摘要基本涵盖了Ground Truth中的大部分实体和关系，但在持股比例的准确性上存在一些小误差，且层级结构基本清晰。缺少了一些持股关系，导致覆盖率略有扣分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，摘要基本涵盖了Ground Truth中的大部分实体和关系，但在持股比例的准确性上存在一些小误差，且层级结构基本清晰。缺少了一些持股关系，导致覆盖率略有扣分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201811141245673651_94_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本覆盖了Ground Truth中的主要实体和关系，但仅提到了控股关系而未提及其他股东，因此扣15分。持股比例和方向基本正确，但未提及具体比例，因此扣20分。层级结构清晰，从青岛海容商用冷链股份有限公司到青岛金汇容工贸有限公司，顺序正确，无混乱或错配现象。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本覆盖了Ground Truth中的主要实体和关系，但仅提到了控股关系而未提及其他股东，因此扣15分。持股比例和方向基本正确，但未提及具体比例，因此扣20分。层级结构清晰，从青岛海容商用冷链股份有限公司到青岛金汇容工贸有限公司，顺序正确，无混乱或错配现象。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707040689330877_80_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 90,
+    "overall_score": 93.30000000000001,
+    "reasoning_summary": "VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，持股比例和控制方向均正确，且层级结构清晰。唯一的小问题是部分关系的比例值在小数点后第四位上略有不同，但这不影响整体准确性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，持股比例和控制方向均正确，且层级结构清晰。唯一的小问题是部分关系的比例值在小数点后第四位上略有不同，但这不影响整体准确性。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_258_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本覆盖了Ground Truth中的主要实体和关系，但存在一些遗漏和错误。具体而言，窦敏英和秦辉的关系未被提及，导致遗漏了两条关系。此外，上海清云图投资合伙企业（有限合伙）持有上海临芯投资管理有限公司31.82%的股权这一错误信息导致准确性扣分。在拓扑逻辑方面，层级顺序基本正确，但关系描述存在误导性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本覆盖了Ground Truth中的主要实体和关系，但存在一些遗漏和错误。具体而言，窦敏英和秦辉的关系未被提及，导致遗漏了两条关系。此外，上海清云图投资合伙企业（有限合伙）持有上海临芯投资管理有限公司31.82%的股权这一错误信息导致准确性扣分。在拓扑逻辑方面，层级顺序基本正确，但关系描述存在误导性。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201709060862712649_75_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，持股比例和控制方向均正确，且层级结构清晰，没有检测到虚构信息。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，持股比例和控制方向均正确，且层级结构清晰，没有检测到虚构信息。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703280445790256_52_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要总体上覆盖了大部分实体和关系，但遗漏了一些重要的持股比例信息。层级结构基本清晰，但存在一些关系上的误述。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要总体上覆盖了大部分实体和关系，但遗漏了一些重要的持股比例信息。层级结构基本清晰，但存在一些关系上的误述。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701110260306992_54_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体来看，VLM生成的摘要覆盖了大部分实体和关系，并且在持股比例和层级结构上基本准确。仅遗漏了几个较小的持股比例关系，以及一个层级顺序上的小颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要覆盖了大部分实体和关系，并且在持股比例和层级结构上基本准确。仅遗漏了几个较小的持股比例关系，以及一个层级顺序上的小颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201410240007406567_62_2": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，且层级结构清晰，关系方向基本正确，持股比例的数值也大多准确。仅有一些细微的遗漏和比例值稍有偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，且层级结构清晰，关系方向基本正确，持股比例的数值也大多准确。仅有一些细微的遗漏和比例值稍有偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201505170009648501_100_2_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要涵盖了大部分实体和关系，但在持股比例和层级结构上存在一定的误差。具体而言，遗漏了1条关系，包括‘广州市国资委’与‘广州市吴业宏达发展有限公司注册资本:100万元’之间的关系；同时在持股比例的准确性上，出现了一处比例数值错误，偏差略大于5%，以及一处方向反转的情况。尽管如此，层级结构的描述较为清晰且没有明显的混乱。因此，综合考虑后，给予较高的拓扑逻辑分数。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要涵盖了大部分实体和关系，但在持股比例和层级结构上存在一定的误差。具体而言，遗漏了1条关系，包括‘广州市国资委’与‘广州市吴业宏达发展有限公司注册资本:100万元’之间的关系；同时在持股比例的准确性上，出现了一处比例数值错误，偏差略大于5%，以及一处方向反转的情况。尽管如此，层级结构的描述较为清晰且没有明显的混乱。因此，综合考虑后，给予较高的拓扑逻辑分数。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201804121122486186_62_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要基本覆盖了Ground Truth中的主要实体和关系，但在细节上存在一些问题。层级结构基本清晰，但个别关系描述出现错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要基本覆盖了Ground Truth中的主要实体和关系，但在细节上存在一些问题。层级结构基本清晰，但个别关系描述出现错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707060699886855_80_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 86.70000000000002,
+    "reasoning_summary": "摘要整体涵盖了大部分的实体和关系，并且在层级结构和关系方向上基本正确。然而，有几个关系的比例数值存在轻微错误，导致准确性得分较低。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要整体涵盖了大部分的实体和关系，并且在层级结构和关系方向上基本正确。然而，有几个关系的比例数值存在轻微错误，导致准确性得分较低。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201605190014935820_85_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要整体涵盖了大部分的Ground Truth实体和关系，但在一些持股比例和控制方向上存在轻微错误。层级结构基本清晰，但个别层级顺序存在颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要整体涵盖了大部分的Ground Truth实体和关系，但在一些持股比例和控制方向上存在轻微错误。层级结构基本清晰，但个别层级顺序存在颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202205231567421544_80_1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在准确性上表现优秀，层级结构清晰合理。唯一的问题是遗漏了一条关系，导致覆盖率为90分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在准确性上表现优秀，层级结构清晰合理。唯一的问题是遗漏了一条关系，导致覆盖率为90分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701120263455370_58_2_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM 的摘要基本涵盖了 Ground Truth 中的所有实体和关系，并且层级结构清晰。然而，存在一些持股比例的小误差以及个别关系的方向性错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 的摘要基本涵盖了 Ground Truth 中的所有实体和关系，并且层级结构清晰。然而，存在一些持股比例的小误差以及个别关系的方向性错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201708060779939468_85_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本涵盖了Ground Truth中的所有实体和关系，但在个别持股比例和控制方向上存在一些误差。层级结构清晰，但部分顺序稍显混乱。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本涵盖了Ground Truth中的所有实体和关系，但在个别持股比例和控制方向上存在一些误差。层级结构清晰，但部分顺序稍显混乱。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201710080939832632_50_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本涵盖了Ground Truth中的主要实体和关系，但遗漏了一些重要信息，例如鲁华、励构投资与上海风语筑展示股份有限公司之间的股权关系以及伍华军与上海风语筑展示股份有限公司的关系。在准确性方面，比例数值基本正确，但存在一些表述不清晰的问题，比如‘宋华国等48名自然人合伙人’的持股比例表述较为模糊。在拓扑逻辑上，层级结构总体清晰，但存在轻微的顺序颠倒问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本涵盖了Ground Truth中的主要实体和关系，但遗漏了一些重要信息，例如鲁华、励构投资与上海风语筑展示股份有限公司之间的股权关系以及伍华军与上海风语筑展示股份有限公司的关系。在准确性方面，比例数值基本正确，但存在一些表述不清晰的问题，比如‘宋华国等48名自然人合伙人’的持股比例表述较为模糊。在拓扑逻辑上，层级结构总体清晰，但存在轻微的顺序颠倒问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501021641516272_63_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 90,
+    "overall_score": 88.35,
+    "reasoning_summary": "总体来说，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上大部分是正确的。仅遗漏了许弘与恒力集团有限公司之间的关系，以及时磊与许弘之间的一个关系。层级结构和分支组织基本清晰，没有明显的层级颠倒或关系错配。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上大部分是正确的。仅遗漏了许弘与恒力集团有限公司之间的关系，以及时磊与许弘之间的一个关系。层级结构和分支组织基本清晰，没有明显的层级颠倒或关系错配。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412241641416700_96_1_reproduced1": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "整体上，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上大多准确。唯一的扣分点在于有一处关系略有混淆，导致总体覆盖率达到95分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体上，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上大多准确。唯一的扣分点在于有一处关系略有混淆，导致总体覆盖率达到95分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201609260017745386_66_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本涵盖了Ground Truth中的所有实体和关系，但存在一些比例数值错误和方向性问题。层级结构较为清晰，但存在一些顺序颠倒的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本涵盖了Ground Truth中的所有实体和关系，但存在一些比例数值错误和方向性问题。层级结构较为清晰，但存在一些顺序颠倒的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412241641416700_96_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "整体表现优秀，仅在覆盖率上扣5分，因为缺少了齐睿毅与江苏华电句容发电有限公司之间的关系。其他信息完全准确且层级结构清晰。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体表现优秀，仅在覆盖率上扣5分，因为缺少了齐睿毅与江苏华电句容发电有限公司之间的关系。其他信息完全准确且层级结构清晰。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202205231567421544_146_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 90,
+    "overall_score": 88.35,
+    "reasoning_summary": "摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了益流实业持有江苏索特16.04%的股权这一条关系。在持股比例和控制方向上，大部分信息准确，但存在一些小的偏差，例如‘益流实业持有上海并购基金16.20%的股权’与实际不符，实际应该是‘上海并购基金持有益流实业16.20%的股权’。此外，吕家芳持有江苏索特1.60%的股权，而非持有上海曦今1.60%的股权。在层级结构上，整体排列清晰，顺序没有明显问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了益流实业持有江苏索特16.04%的股权这一条关系。在持股比例和控制方向上，大部分信息准确，但存在一些小的偏差，例如‘益流实业持有上海并购基金16.20%的股权’与实际不符，实际应该是‘上海并购基金持有益流实业16.20%的股权’。此外，吕家芳持有江苏索特1.60%的股权，而非持有上海曦今1.60%的股权。在层级结构上，整体排列清晰，顺序没有明显问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201906131335002535_97_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "VLM生成的摘要基本涵盖了Ground Truth中提供的所有实体和关系，仅有少量遗漏（如“馨瑞香料”与“滨海新化”的关系）。持股比例和控制方向均准确无误，仅有一个持股比例（浙江新伽玛）未提及具体数值，但并未影响整体理解。层级结构清晰，所有关系描述准确，未发现层级颠倒或关系错配的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM生成的摘要基本涵盖了Ground Truth中提供的所有实体和关系，仅有少量遗漏（如“馨瑞香料”与“滨海新化”的关系）。持股比例和控制方向均准确无误，仅有一个持股比例（浙江新伽玛）未提及具体数值，但并未影响整体理解。层级结构清晰，所有关系描述准确，未发现层级颠倒或关系错配的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_258_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要涵盖了大部分的实体和关系，并且层级结构较为清晰。然而，存在一些持股比例和关系方向上的不准确性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要涵盖了大部分的实体和关系，并且层级结构较为清晰。然而，存在一些持股比例和关系方向上的不准确性。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501131641904010_75_1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体来看，VLM 生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确。唯一的不足在于遗漏了两个关系，分别是中央汇金投资有限责任公司持有中国建设银行股份有限公司 57.14% 股权，以及中国建设银行股份有限公司持有中央汇金投资有限责任公司 37.52% 股权。此外，层级结构清晰，没有发现明显的层级颠倒或关系错配的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来看，VLM 生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确。唯一的不足在于遗漏了两个关系，分别是中央汇金投资有限责任公司持有中国建设银行股份有限公司 57.14% 股权，以及中国建设银行股份有限公司持有中央汇金投资有限责任公司 37.52% 股权。此外，层级结构清晰，没有发现明显的层级颠倒或关系错配的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202306081590573045_90_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "摘要总体涵盖了大部分的实体和关系，并且层级结构清晰、准确，仅在个别持股比例上出现细微偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"摘要总体涵盖了大部分的实体和关系，并且层级结构清晰、准确，仅在个别持股比例上出现细微偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201905201331024096_57_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 86.70000000000002,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了主要的股权关系，并且在层级结构上基本正确，但遗漏了一些重要的持股关系。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了主要的股权关系，并且在层级结构上基本正确，但遗漏了一些重要的持股关系。\",\n  \"hallucination_detected\": false\n}\n```\n\n### 解释：\n1. **覆盖率（Coverage）**：\n   - VLM 摘要正确提到了马佳持有广东松炀再生资源股份有限公司 90.00% 的股权，以及广东松炀再生资源股份有限公司持有汕头市松炀新材料特种纸有限公司 100.00% 的股权。此外，还遗漏了以下关系：\n     - 马佳持有许佳 90.00% 的股权。\n     - 马佳持有华茜毅 90.00% 的股权。\n     - 许佳持有广东松炀再生资源股份有限公司 6.71% 的股权。\n     - 卫妍持有广东松炀再生资源股份有限公司 4.62% 的股权。\n     - 鲁涛华持有广东松炀再生资源"
+  },
+  "AN202209041578017549_167_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，但在某些细节上有所遗漏和不准确。具体来说，在覆盖率方面，遗漏了多个关系，特别是涉及君和润博与其他实体之间的关系。在准确率方面，某些持股比例存在小幅度偏差，以及个别关系的方向性错误。在拓扑逻辑方面，整体结构较为清晰，但个别层级顺序稍有混乱。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，但在某些细节上有所遗漏和不准确。具体来说，在覆盖率方面，遗漏了多个关系，特别是涉及君和润博与其他实体之间的关系。在准确率方面，某些持股比例存在小幅度偏差，以及个别关系的方向性错误。在拓扑逻辑方面，整体结构较为清晰，但个别层级顺序稍有混乱。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201804021115662185_105_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "整体上，VLM生成的摘要覆盖了大部分实体和关系，并且在层级结构和分支组织上表现良好。虽然存在一些比例和方向的小错误，但总体准确性较高。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体上，VLM生成的摘要覆盖了大部分实体和关系，并且在层级结构和分支组织上表现良好。虽然存在一些比例和方向的小错误，但总体准确性较高。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201906131335002535_97_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织方面表现得非常清晰。仅有一处遗漏（浙江新伽玛和新成化学的持股关系未提及），因此覆盖率为90分。准确性方面，所有比例和方向都基本正确，仅有一个比例数值（浙江新伽玛的持股比例为51%，与Ground Truth中的51.0%略有差异）略有偏差，因此得分为85分。拓扑逻辑上，层级顺序和分支组织都非常清晰，没有发现明显的错误，因此得分为95分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织方面表现得非常清晰。仅有一处遗漏（浙江新伽玛和新成化学的持股关系未提及），因此覆盖率为90分。准确性方面，所有比例和方向都基本正确，仅有一个比例数值（浙江新伽玛的持股比例为51%，与Ground Truth中的51.0%略有差异）略有偏差，因此得分为85分。拓扑逻辑上，层级顺序和分支组织都非常清晰，没有发现明显的错误，因此得分为95分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703290449598386_62_2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "VLM生成的摘要基本覆盖了所有Ground Truth中的实体和关系，仅遗漏了‘其他34名自然人股东’及其对应的持股比例，因此扣10分。在准确性方面，所有持股比例均正确且方向一致，未发现任何错误。在拓扑逻辑上，层级结构清晰，顺序正确，没有关系错配或嫁接的情况。总体表现优秀。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要基本覆盖了所有Ground Truth中的实体和关系，仅遗漏了‘其他34名自然人股东’及其对应的持股比例，因此扣10分。在准确性方面，所有持股比例均正确且方向一致，未发现任何错误。在拓扑逻辑上，层级结构清晰，顺序正确，没有关系错配或嫁接的情况。总体表现优秀。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_298_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，持股比例的数值和控制方向均完全正确，并且层级结构和分支组织描述清晰正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，持股比例的数值和控制方向均完全正确，并且层级结构和分支组织描述清晰正确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201702270368243794_54_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "整体表现优秀，仅在少数几处存在细微问题。覆盖率接近满分，准确率和拓扑逻辑均表现良好。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体表现优秀，仅在少数几处存在细微问题。覆盖率接近满分，准确率和拓扑逻辑均表现良好。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201804021115662185_105_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "VLM生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，但在某些细节上存在偏差。具体而言，许子雅持有创东方富凯14.08%的股权，而VLM错误地将其表示为1.95%，导致准确性得分有所下降。此外，在层级结构上，VLM将吴文持有创东方富本的4.85%的股权这一关系描述正确，但其持有的江西沃格光电股份有限公司的股权比例被误置为2.99%，影响了层级结构的完整性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"VLM生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，但在某些细节上存在偏差。具体而言，许子雅持有创东方富凯14.08%的股权，而VLM错误地将其表示为1.95%，导致准确性得分有所下降。此外，在层级结构上，VLM将吴文持有创东方富本的4.85%的股权这一关系描述正确，但其持有的江西沃格光电股份有限公司的股权比例被误置为2.99%，影响了层级结构的完整性。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_356_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，但存在一定的遗漏和不准确之处。在层级结构上，大部分关系排列合理，但仍有部分顺序颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，但存在一定的遗漏和不准确之处。在层级结构上，大部分关系排列合理，但仍有部分顺序颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707040692328131_84_1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 90,
+    "overall_score": 90.0,
+    "reasoning_summary": "总体来看，VLM 生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确。层级结构清晰，没有明显的层级颠倒或关系错配的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM 生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，并且在持股比例和控制方向上基本准确。层级结构清晰，没有明显的层级颠倒或关系错配的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201410240007406567_62_2_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM 生成的摘要涵盖了大部分的实体和关系，但存在一些遗漏和不准确之处。在层级结构上，整体逻辑较为清晰，但在持股比例和控制方向上出现了几处误差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 生成的摘要涵盖了大部分的实体和关系，但存在一些遗漏和不准确之处。在层级结构上，整体逻辑较为清晰，但在持股比例和控制方向上出现了几处误差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501021641516272_63_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本覆盖了Ground Truth中的所有实体和关系，但遗漏了一些具体持股比例，且存在一些方向性错误。层级结构基本清晰，但部分顺序颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本覆盖了Ground Truth中的所有实体和关系，但遗漏了一些具体持股比例，且存在一些方向性错误。层级结构基本清晰，但部分顺序颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201504120009168083_94_1_reproduced1": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体来说，VLM生成的摘要涵盖了大部分实体和关系，并且在层级结构上保持了清晰的层级顺序，仅有一处关系遗漏。持股比例和方向基本准确，仅有一个比例值略有偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM生成的摘要涵盖了大部分实体和关系，并且在层级结构上保持了清晰的层级顺序，仅有一处关系遗漏。持股比例和方向基本准确，仅有一个比例值略有偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201710080939832632_50_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "摘要整体涵盖了大部分Ground Truth中的实体和关系，仅有少数遗漏和小误差。股权比例基本准确，层级结构清晰，仅有个别细节上的小问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"摘要整体涵盖了大部分Ground Truth中的实体和关系，仅有少数遗漏和小误差。股权比例基本准确，层级结构清晰，仅有个别细节上的小问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201506180009956631_72_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，但存在一些遗漏和错误。在覆盖率方面，遗漏了一些关键持股比例和关系，导致扣分。在准确性方面，出现了一些比例数值错误和方向反转的问题，但误差较小，扣分适中。在拓扑逻辑方面，层级结构基本正确，没有明显的乱序或错配问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，但存在一些遗漏和错误。在覆盖率方面，遗漏了一些关键持股比例和关系，导致扣分。在准确性方面，出现了一些比例数值错误和方向反转的问题，但误差较小，扣分适中。在拓扑逻辑方面，层级结构基本正确，没有明显的乱序或错配问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412241641416700_96_1": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 90,
+    "overall_score": 93.30000000000001,
+    "reasoning_summary": "总体上，VLM 生成的摘要涵盖了所有实体和关系，并且在层级结构和分支组织方面表现良好。唯一的扣分点在于准确性方面，有一处持股比例的数值略微偏离，偏差小于5%，因此扣10分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 生成的摘要涵盖了所有实体和关系，并且在层级结构和分支组织方面表现良好。唯一的扣分点在于准确性方面，有一处持股比例的数值略微偏离，偏差小于5%，因此扣10分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201702060322510641_80_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本涵盖了Ground Truth中的大部分实体和关系，但存在一些遗漏和错误。在准确性方面，大多数比例值基本正确，但存在几处偏差较大的错误。在拓扑逻辑上，层级结构基本保持了正确的顺序，但有几处关系描述错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本涵盖了Ground Truth中的大部分实体和关系，但存在一些遗漏和错误。在准确性方面，大多数比例值基本正确，但存在几处偏差较大的错误。在拓扑逻辑上，层级结构基本保持了正确的顺序，但有几处关系描述错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703280445790256_52_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体来说，VLM 生成的摘要覆盖了大部分的实体和关系，并且在层级结构上基本正确，仅有一处层级顺序颠倒。持股比例的数值和控制方向大部分正确，仅有两处比例数值错误（偏差均小于5%）。没有检测到幻觉。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM 生成的摘要覆盖了大部分的实体和关系，并且在层级结构上基本正确，仅有一处层级顺序颠倒。持股比例的数值和控制方向大部分正确，仅有两处比例数值错误（偏差均小于5%）。没有检测到幻觉。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202306081590573045_67_1_reproduced1": {
+    "coverage_score": 100,
+    "accuracy_score": 95,
+    "topology_score": 100,
+    "overall_score": 98.35,
+    "reasoning_summary": "VLM生成的摘要完全涵盖了Ground Truth中的所有实体和关系，持股比例的数值正确且方向完全一致，层级结构清晰且无混乱。仅有一个关系中的具体名称有误，将\"恒晋同盛\"误写为\"恒普同盛\"，此问题不影响整体准确性。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 95,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要完全涵盖了Ground Truth中的所有实体和关系，持股比例的数值正确且方向完全一致，层级结构清晰且无混乱。仅有一个关系中的具体名称有误，将\\\"恒晋同盛\\\"误写为\\\"恒普同盛\\\"，此问题不影响整体准确性。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701120263455370_58_2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM生成的摘要完全覆盖了Ground Truth中的所有实体和关系，所有持股比例和控制方向均准确无误，且层级结构清晰，与Ground Truth完全一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要完全覆盖了Ground Truth中的所有实体和关系，所有持股比例和控制方向均准确无误，且层级结构清晰，与Ground Truth完全一致。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701190280291625_64_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要基本涵盖了Ground Truth中的主要股权结构，但存在一些遗漏和不准确之处。在层级结构方面表现较好，但在持股比例和方向上存在较多问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要基本涵盖了Ground Truth中的主要股权结构，但存在一些遗漏和不准确之处。在层级结构方面表现较好，但在持股比例和方向上存在较多问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201708130798758646_93_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM 生成的摘要涵盖了大部分实体和关系，并且在层级结构上基本保持了正确的顺序。然而，存在一些遗漏和准确性问题。具体而言，遗漏了拉萨香塘与恒鼎基业之间的关系以及冯宇霞与北京昭衍新药研究中心股份有限公司之间的关系。此外，在准确性方面，冯宇霞持有周志文的比例（38.1069%）与实际相反，应该是周志文持有冯宇霞；顾晓磊与顾美芳之间的关系也出现错误，应该是顾美芳持有顾晓磊。这些错误导致了准确性分数的扣分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 生成的摘要涵盖了大部分实体和关系，并且在层级结构上基本保持了正确的顺序。然而，存在一些遗漏和准确性问题。具体而言，遗漏了拉萨香塘与恒鼎基业之间的关系以及冯宇霞与北京昭衍新药研究中心股份有限公司之间的关系。此外，在准确性方面，冯宇霞持有周志文的比例（38.1069%）与实际相反，应该是周志文持有冯宇霞；顾晓磊与顾美芳之间的关系也出现错误，应该是顾美芳持有顾晓磊。这些错误导致了准确性分数的扣分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201702050321202933_71_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要总体上涵盖了Ground Truth中的大部分实体和关系，但遗漏了部分持股比例和控制方向，且在层级结构中存在轻微的顺序颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要总体上涵盖了Ground Truth中的大部分实体和关系，但遗漏了部分持股比例和控制方向，且在层级结构中存在轻微的顺序颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202209041578017549_167_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本涵盖了Ground Truth中的大部分实体和关系，但存在一些遗漏和错误。在准确性方面，部分持股比例存在偏差，且控制方向出现错误。在拓扑逻辑上，层级结构较为清晰，但存在一些顺序颠倒的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本涵盖了Ground Truth中的大部分实体和关系，但存在一些遗漏和错误。在准确性方面，部分持股比例存在偏差，且控制方向出现错误。在拓扑逻辑上，层级结构较为清晰，但存在一些顺序颠倒的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201811141245673651_94_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM 生成的摘要完美覆盖了Ground Truth中的所有实体和关系，持股比例数值准确无误，且层级结构清晰正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完美覆盖了Ground Truth中的所有实体和关系，持股比例数值准确无误，且层级结构清晰正确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_298_1_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM生成的摘要全面覆盖了Ground Truth中的所有实体和关系，持股比例数值正确且方向一致，层级结构清晰且完全正确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要全面覆盖了Ground Truth中的所有实体和关系，持股比例数值正确且方向一致，层级结构清晰且完全正确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202403041625379637_133_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要涵盖了主要的持股关系，但遗漏了多个具体股东及其持股比例。同时，比例数值基本正确，但未提及具体持股股东，导致信息不完整。层级结构清晰，但缺乏具体持股股东的信息。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要涵盖了主要的持股关系，但遗漏了多个具体股东及其持股比例。同时，比例数值基本正确，但未提及具体持股股东，导致信息不完整。层级结构清晰，但缺乏具体持股股东的信息。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201707060699886855_106_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分实体和关系，但在某些持股比例和方向上存在误差。层级结构基本正确，但个别关系描述存在混淆。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分实体和关系，但在某些持股比例和方向上存在误差。层级结构基本正确，但个别关系描述存在混淆。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201708080783159558_66_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM 生成的摘要涵盖了大部分实体和关系，但存在一些遗漏和不准确之处。在层级结构上表现较好，但持股比例和控制方向存在明显错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 生成的摘要涵盖了大部分实体和关系，但存在一些遗漏和不准确之处。在层级结构上表现较好，但持股比例和控制方向存在明显错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703210425317748_70_1": {
+    "coverage_score": 95,
+    "accuracy_score": 95,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "VLM生成的摘要总体上覆盖了Ground Truth中的大部分实体和关系，并且在持股比例和控制方向上非常准确，层级结构清晰。仅遗漏了一条关系，且没有发现任何比例数值错误、控制方向反转或关系错配的问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 95,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要总体上覆盖了Ground Truth中的大部分实体和关系，并且在持股比例和控制方向上非常准确，层级结构清晰。仅遗漏了一条关系，且没有发现任何比例数值错误、控制方向反转或关系错配的问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201702270368243794_54_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分实体和关系，并且层级结构较为清晰。但在某些细节上存在比例和方向上的错误，导致整体准确率和拓扑逻辑略有减分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分实体和关系，并且层级结构较为清晰。但在某些细节上存在比例和方向上的错误，导致整体准确率和拓扑逻辑略有减分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201401090004932785_101_2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要整体涵盖了大部分实体和关系，但遗漏了一些关系。在持股比例和控制方向上，大部分信息准确，但也存在一些比例数值错误和方向性问题。层级结构基本清晰，但存在少量顺序颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要整体涵盖了大部分实体和关系，但遗漏了一些关系。在持股比例和控制方向上，大部分信息准确，但也存在一些比例数值错误和方向性问题。层级结构基本清晰，但存在少量顺序颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201804121122486186_62_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分的实体和关系，但在细节上存在一些不足。虽然大部分关系和实体都得到了提及，但遗漏了一些关键关系，导致在覆盖率上扣了15分。准确性方面，持股比例基本正确，但出现了方向性的错误，扣了20分。拓扑逻辑部分表现良好，层级结构清晰，扣了5分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分的实体和关系，但在细节上存在一些不足。虽然大部分关系和实体都得到了提及，但遗漏了一些关键关系，导致在覆盖率上扣了15分。准确性方面，持股比例基本正确，但出现了方向性的错误，扣了20分。拓扑逻辑部分表现良好，层级结构清晰，扣了5分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703210425317748_70_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体上，VLM 生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且层级结构清晰，关系方向基本正确。唯一的扣分项在于准确性上，有几处持股比例略有偏差，但未超过5%，以及一个方向上的错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM 生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且层级结构清晰，关系方向基本正确。唯一的扣分项在于准确性上，有几处持股比例略有偏差，但未超过5%，以及一个方向上的错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201410240007406567_62_2_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，并且层级结构较为清晰。然而，存在一些细节上的问题，例如遗漏了一些关系和持股比例的数值误差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要基本涵盖了Ground Truth中的主要实体和关系，并且层级结构较为清晰。然而，存在一些细节上的问题，例如遗漏了一些关系和持股比例的数值误差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202306081590573045_67_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且所有持股比例的数值和方向都完全正确，层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且所有持股比例的数值和方向都完全正确，层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202209041578017549_167_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体上，VLM 的生成摘要覆盖了大部分 Ground Truth 中的实体和关系，并且层级结构清晰，仅在一些细节上存在轻微的不准确或遗漏。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM 的生成摘要覆盖了大部分 Ground Truth 中的实体和关系，并且层级结构清晰，仅在一些细节上存在轻微的不准确或遗漏。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202403041625379637_246_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构上保持了清晰的顺序，但存在少量比例错误和关系描述错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且在层级结构上保持了清晰的顺序，但存在少量比例错误和关系描述错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201612080172019834_49_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体表现优秀，基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了一条关系，持股比例和控制方向基本正确，层级结构清晰，但存在一处持股比例的小偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体表现优秀，基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了一条关系，持股比例和控制方向基本正确，层级结构清晰，但存在一处持股比例的小偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201612290221111416_78_1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体上，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上表现良好，层级结构清晰，仅有一处层级顺序轻微颠倒。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上表现良好，层级结构清晰，仅有一处层级顺序轻微颠倒。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201603170013925780_46_2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "总体来说，VLM 生成的摘要覆盖了绝大部分实体和关系，并且在层级结构和分支组织上表现得非常清晰和准确。仅有一处遗漏，即未提及“无锡赛福天”持有“江苏赛福天”的66.93%股权，导致覆盖分数扣10分。此外，所有持股比例和控制方向均准确无误，但因遗漏一处实体关系而扣15分。在拓扑逻辑方面，VLM 完美地展示了从根到叶的层级结构，没有发现任何错误或混乱。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"总体来说，VLM 生成的摘要覆盖了绝大部分实体和关系，并且在层级结构和分支组织上表现得非常清晰和准确。仅有一处遗漏，即未提及“无锡赛福天”持有“江苏赛福天”的66.93%股权，导致覆盖分数扣10分。此外，所有持股比例和控制方向均准确无误，但因遗漏一处实体关系而扣15分。在拓扑逻辑方面，VLM 完美地展示了从根到叶的层级结构，没有发现任何错误或混乱。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201906161335286527_90_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，生成的摘要覆盖了大部分的实体和关系，但在某些细节上存在不准确之处。具体而言，在覆盖率方面，遗漏了多个关系，主要涉及未标注的持股比例和一些较小的持股比例，因此扣了15分；在准确率方面，比例值和方向存在一定的误差，例如五院持有新加坡卫星私人有限公司的股权比例错误，以及卫通香港与亚太卫星之间的持股比例重复，因此扣了20分；在拓扑逻辑方面，整体结构基本清晰，层级顺序和关系较为准确，但个别地方的顺序稍有混乱，因此扣了15分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，生成的摘要覆盖了大部分的实体和关系，但在某些细节上存在不准确之处。具体而言，在覆盖率方面，遗漏了多个关系，主要涉及未标注的持股比例和一些较小的持股比例，因此扣了15分；在准确率方面，比例值和方向存在一定的误差，例如五院持有新加坡卫星私人有限公司的股权比例错误，以及卫通香港与亚太卫星之间的持股比例重复，因此扣了20分；在拓扑逻辑方面，整体结构基本清晰，层级顺序和关系较为准确，但个别地方的顺序稍有混乱，因此扣了15分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202205231567421544_80_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要整体涵盖了大部分的实体和关系，但存在一些遗漏和轻微的不准确性。层级结构基本正确，但有几处比例数值和方向出现了误差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要整体涵盖了大部分的实体和关系，但存在一些遗漏和轻微的不准确性。层级结构基本正确，但有几处比例数值和方向出现了误差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201704260533856140_73_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要基本覆盖了Ground Truth中的大部分实体和关系，但遗漏了一些关系，例如余林雅与金牌厨柜之间的关系，以及云明与多个子公司的关系。此外，个别持股比例出现了一定程度的偏差，如汤洋昊的持股比例略有误差。层级结构总体清晰，未发现严重的层级颠倒或关系错配情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要基本覆盖了Ground Truth中的大部分实体和关系，但遗漏了一些关系，例如余林雅与金牌厨柜之间的关系，以及云明与多个子公司的关系。此外，个别持股比例出现了一定程度的偏差，如汤洋昊的持股比例略有误差。层级结构总体清晰，未发现严重的层级颠倒或关系错配情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201611220121437031_65_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分的实体和关系，但存在一些遗漏和错误。在覆盖率方面，缺失了翁康与麦迪美创之间的持股关系，以及麦迪美创与苏州麦迪斯顿医疗科技股份有限公司之间的持股关系。此外，在持股比例和控制方向上，有几处比例数值不准确，包括孙莉、朱丽华、傅洪、汪建华、WI Harper 和 JAFCO 的持股比例，偏差在5%-10%之间。在拓扑逻辑方面，层级顺序基本保持正确，没有明显的颠倒，但有几处关系描述不准确，导致部分关系嫁接问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分的实体和关系，但存在一些遗漏和错误。在覆盖率方面，缺失了翁康与麦迪美创之间的持股关系，以及麦迪美创与苏州麦迪斯顿医疗科技股份有限公司之间的持股关系。此外，在持股比例和控制方向上，有几处比例数值不准确，包括孙莉、朱丽华、傅洪、汪建华、WI Harper 和 JAFCO 的持股比例，偏差在5%-10%之间。在拓扑逻辑方面，层级顺序基本保持正确，没有明显的颠倒，但有几处关系描述不准确，导致部分关系嫁接问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201710290990138938_120_1": {
+    "coverage_score": 95,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且层级结构清晰，控制方向正确，仅存在轻微的持股比例数值错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且层级结构清晰，控制方向正确，仅存在轻微的持股比例数值错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201711191052425910_64_1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了蒋建琪与陆家华之间的关系（即蒋建琪100%持有陆家华）。在准确性方面，所有持股比例的数值均正确且方向也完全一致，没有发现任何比例数值错误或方向反转的情况。在拓扑逻辑上，层级顺序完全正确，分支分组也清晰合理，没有发现层级顺序颠倒或关系错配的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，仅遗漏了蒋建琪与陆家华之间的关系（即蒋建琪100%持有陆家华）。在准确性方面，所有持股比例的数值均正确且方向也完全一致，没有发现任何比例数值错误或方向反转的情况。在拓扑逻辑上，层级顺序完全正确，分支分组也清晰合理，没有发现层级顺序颠倒或关系错配的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412131641296429_107_1_reproduced1": {
+    "coverage_score": 95,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 95.0,
+    "reasoning_summary": "整体表现非常出色，涵盖了绝大部分关系，并且在准确性及层级结构上几乎完美。仅有一处关系遗漏，即'无锡微研和兴投资合伙企业（有限合伙）持有无锡微研 10.00% 的股权'这一关系未提及。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体表现非常出色，涵盖了绝大部分关系，并且在准确性及层级结构上几乎完美。仅有一处关系遗漏，即'无锡微研和兴投资合伙企业（有限合伙）持有无锡微研 10.00% 的股权'这一关系未提及。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201511300011613392_64_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 93.4,
+    "reasoning_summary": "VLM生成的摘要完整涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要完整涵盖了Ground Truth中的所有实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201603170013925780_46_2_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体来说，VLM 生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，持股比例和控制方向基本正确，层级结构清晰且逻辑合理。唯一的不足之处在于漏掉了'广东科创'持有'江苏赛福天'的12%股权这一关系。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM 生成的摘要覆盖了绝大部分Ground Truth中的实体和关系，持股比例和控制方向基本正确，层级结构清晰且逻辑合理。唯一的不足之处在于漏掉了'广东科创'持有'江苏赛福天'的12%股权这一关系。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201609220017713126_54_2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "VLM 生成的摘要完全涵盖了 Ground Truth 中的所有实体和关系，持股比例和控制方向均准确无误，且层级结构清晰明确，符合股权结构的逻辑顺序。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完全涵盖了 Ground Truth 中的所有实体和关系，持股比例和控制方向均准确无误，且层级结构清晰明确，符合股权结构的逻辑顺序。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701110260306992_54_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "VLM生成的摘要基本涵盖了Ground Truth中所有的实体和关系，且层级结构清晰，关系明确。仅遗漏了方爱和上海志享之间的关系，以及任刚和上海志享之间的关系。此外，所有持股比例和控制方向均正确，没有发现任何比例数值错误或方向反转的情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM生成的摘要基本涵盖了Ground Truth中所有的实体和关系，且层级结构清晰，关系明确。仅遗漏了方爱和上海志享之间的关系，以及任刚和上海志享之间的关系。此外，所有持股比例和控制方向均正确，没有发现任何比例数值错误或方向反转的情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202205231567421544_80_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，且层级结构清晰，控制方向正确。个别持股比例存在微小偏差，但整体表现良好。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，且层级结构清晰，控制方向正确。个别持股比例存在微小偏差，但整体表现良好。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202306081590573045_113_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "摘要整体上涵盖了大部分实体和关系，但在层级关系中存在一些顺序颠倒的问题，并且在准确性方面有几处持股比例的数值错误和方向性问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"摘要整体上涵盖了大部分实体和关系，但在层级关系中存在一些顺序颠倒的问题，并且在准确性方面有几处持股比例的数值错误和方向性问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201806101154512389_71_1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，并且持股比例和控制方向基本准确，层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，并且持股比例和控制方向基本准确，层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202412131641296429_107_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM 生成的摘要基本涵盖了所有实体和关系，但存在少量遗漏和比例错误。层级结构较为清晰，但有一处控制方向错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM 生成的摘要基本涵盖了所有实体和关系，但存在少量遗漏和比例错误。层级结构较为清晰，但有一处控制方向错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202204221560874899_126_1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，持股比例和控制方向基本正确，并且层级结构清晰。仅遗漏了一条关系，且未发现比例数值错误、方向反转或拓扑逻辑上的严重问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要覆盖了大部分Ground Truth中的实体和关系，持股比例和控制方向基本正确，并且层级结构清晰。仅遗漏了一条关系，且未发现比例数值错误、方向反转或拓扑逻辑上的严重问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201703290449598386_62_2_reproduced2": {
+    "coverage_score": 100,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 96.7,
+    "reasoning_summary": "VLM生成的摘要完全涵盖了Ground Truth中的所有实体和关系，并且层级结构清晰、层级顺序正确，未发现任何比例数值错误或方向性错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要完全涵盖了Ground Truth中的所有实体和关系，并且层级结构清晰、层级顺序正确，未发现任何比例数值错误或方向性错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501251642553576_282_1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体表现优秀，仅遗漏了钰浩金控无锡有限公司与上海佳客投资有限公司之间的关系，以及钰浩金控无锡有限公司与青岛钰鑫股权投资合伙企业（有限合伙）之间的关系方向。此外，所有持股比例均正确且方向一致，层级结构清晰且准确。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体表现优秀，仅遗漏了钰浩金控无锡有限公司与上海佳客投资有限公司之间的关系，以及钰浩金控无锡有限公司与青岛钰鑫股权投资合伙企业（有限合伙）之间的关系方向。此外，所有持股比例均正确且方向一致，层级结构清晰且准确。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201606140015217338_69_2": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且所有持股比例和控制方向均完全正确，同时层级结构清晰，与Ground Truth一致。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且所有持股比例和控制方向均完全正确，同时层级结构清晰，与Ground Truth一致。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201710080939832632_50_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "整体表现优秀，涵盖了绝大部分关系，仅遗漏了'宏鹰投资'持有上海风语筑展示股份有限公司3.1%股权这一条关系，且存在一处持股比例的小误差（辛浩鹰与李晖的持股比例之和超过总比例）。层级结构清晰，未发现关系错配或嫁接情况。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体表现优秀，涵盖了绝大部分关系，仅遗漏了'宏鹰投资'持有上海风语筑展示股份有限公司3.1%股权这一条关系，且存在一处持股比例的小误差（辛浩鹰与李晖的持股比例之和超过总比例）。层级结构清晰，未发现关系错配或嫁接情况。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201808281184138671_79_2_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在层级结构和控制方向上表现良好。仅缺少了两个关系，但总体准确性较高，且层级顺序非常清晰。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，并且在层级结构和控制方向上表现良好。仅缺少了两个关系，但总体准确性较高，且层级顺序非常清晰。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201502100008339410_67_1_reproduced2": {
+    "coverage_score": 95,
+    "accuracy_score": 90,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "VLM生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织上非常清晰正确。仅遗漏了少量关系，且持股比例和控制方向基本准确，只有少数比例数值存在轻微偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 95,\n  \"accuracy_score\": 90,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要总体上涵盖了大部分Ground Truth中的实体和关系，并且在层级结构和分支组织上非常清晰正确。仅遗漏了少量关系，且持股比例和控制方向基本准确，只有少数比例数值存在轻微偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201503100008697085_71_1": {
+    "coverage_score": 100,
+    "accuracy_score": 100,
+    "topology_score": 100,
+    "overall_score": 100.0,
+    "reasoning_summary": "VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且准确无误地描述了江苏立霸实业股份有限公司持有宜兴市海力贸易有限公司100%的股权。摘要清晰地展现了层级结构，没有遗漏任何实体和关系，也没有出现比例数值错误或控制方向错误。因此，所有维度均达到满分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 100,\n  \"accuracy_score\": 100,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM 生成的摘要完全覆盖了Ground Truth中的所有实体和关系，并且准确无误地描述了江苏立霸实业股份有限公司持有宜兴市海力贸易有限公司100%的股权。摘要清晰地展现了层级结构，没有遗漏任何实体和关系，也没有出现比例数值错误或控制方向错误。因此，所有维度均达到满分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202501021641516272_63_1_reproduced1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，但存在一些遗漏和不准确之处。在层级结构上表现较好，但在个别持股比例上出现偏差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，但存在一些遗漏和不准确之处。在层级结构上表现较好，但在个别持股比例上出现偏差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201609260017745386_66_1": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "张帆持有汇发国际 23.7415% 的股权，汇发国际持有汇顶科技 53.8390% 的股权，这两项关系基本准确，但缺少了其他股东如汇持科技、朱星火、杨奇志、惠邦投资等与汇顶科技的关系。易易非凡、汇顶美国、汇芯科技、汇顶香港和金慧通这些公司关系全部正确，但汇发国际和张帆之间的关系被错误地描述为持有关系，导致层级关系出现错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"张帆持有汇发国际 23.7415% 的股权，汇发国际持有汇顶科技 53.8390% 的股权，这两项关系基本准确，但缺少了其他股东如汇持科技、朱星火、杨奇志、惠邦投资等与汇顶科技的关系。易易非凡、汇顶美国、汇芯科技、汇顶香港和金慧通这些公司关系全部正确，但汇发国际和张帆之间的关系被错误地描述为持有关系，导致层级关系出现错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201806101154512389_71_1_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体表现非常优秀，仅个别持股比例略有偏差，且层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体表现非常优秀，仅个别持股比例略有偏差，且层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201504120009168083_94_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且层级结构较为清晰。但存在一些遗漏和准确性问题，具体体现在持股比例和方向上的误差。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分Ground Truth中的实体和关系，并且层级结构较为清晰。但存在一些遗漏和准确性问题，具体体现在持股比例和方向上的误差。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202305241587148100_59_1": {
+    "coverage_score": 90,
+    "accuracy_score": 90,
+    "topology_score": 95,
+    "overall_score": 91.70000000000002,
+    "reasoning_summary": "总体来说，VLM 生成的摘要覆盖了大部分的实体和关系，并且在层级结构和分支组织上非常清晰。仅有一些小的遗漏和轻微的比例误差，但整体表现优秀。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 90,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来说，VLM 生成的摘要覆盖了大部分的实体和关系，并且在层级结构和分支组织上非常清晰。仅有一些小的遗漏和轻微的比例误差，但整体表现优秀。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202306081590573045_67_1_reproduced2": {
+    "coverage_score": 85,
+    "accuracy_score": 80,
+    "topology_score": 90,
+    "overall_score": 85.05000000000001,
+    "reasoning_summary": "总体来看，VLM 生成的摘要基本涵盖了所有实体和关系，仅遗漏了两个关系，因此获得了85分的覆盖率。在准确性方面，虽然大部分比例数值都是正确的，但存在一处比例数值错误（偏差超过5%），因此扣去了20分。在拓扑逻辑方面，层级顺序和分支组织基本正确，没有发现明显的层级混乱或关系错配，因此获得了90分。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 85,\n  \"accuracy_score\": 80,\n  \"topology_score\": 90,\n  \"reasoning_summary\": \"总体来看，VLM 生成的摘要基本涵盖了所有实体和关系，仅遗漏了两个关系，因此获得了85分的覆盖率。在准确性方面，虽然大部分比例数值都是正确的，但存在一处比例数值错误（偏差超过5%），因此扣去了20分。在拓扑逻辑方面，层级顺序和分支组织基本正确，没有发现明显的层级混乱或关系错配，因此获得了90分。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201701120263455370_58_2_reproduced2": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "摘要整体涵盖了Ground Truth中的主要实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰无误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"摘要整体涵盖了Ground Truth中的主要实体和关系，并且在持股比例和控制方向上基本准确，层级结构清晰无误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201806101154512389_71_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 95,
+    "overall_score": 93.35000000000001,
+    "reasoning_summary": "整体表现优秀，仅在个别持股比例上存在微小偏差，且层级结构清晰，未发现层级颠倒或关系错配现象。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"整体表现优秀，仅在个别持股比例上存在微小偏差，且层级结构清晰，未发现层级颠倒或关系错配现象。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN202205231567421544_119_1": {
+    "coverage_score": 90,
+    "accuracy_score": 95,
+    "topology_score": 100,
+    "overall_score": 95.05000000000001,
+    "reasoning_summary": "VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了一村资本有限公司与一村挚耕之间的关系，因此扣10分。所有持股比例和控制方向均正确，仅一村资本有限公司持有上海一村股权投资有限公司（普通合伙人）的比例略高于Ground Truth（99.00% vs 99.0），扣5分。层级结构清晰且完全正确，未发现任何关系错配或乱序问题。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 95,\n  \"topology_score\": 100,\n  \"reasoning_summary\": \"VLM生成的摘要基本涵盖了Ground Truth中的所有实体和关系，仅遗漏了一村资本有限公司与一村挚耕之间的关系，因此扣10分。所有持股比例和控制方向均正确，仅一村资本有限公司持有上海一村股权投资有限公司（普通合伙人）的比例略高于Ground Truth（99.00% vs 99.0），扣5分。层级结构清晰且完全正确，未发现任何关系错配或乱序问题。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201704260533856140_73_1_reproduced1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且层级结构清晰，关系明确。但在持股比例和控制方向上出现了一些小误差，主要表现为比例数值的微小偏差和方向上的细微错误。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体来看，VLM生成的摘要基本覆盖了Ground Truth中的所有实体和关系，并且层级结构清晰，关系明确。但在持股比例和控制方向上出现了一些小误差，主要表现为比例数值的微小偏差和方向上的细微错误。\",\n  \"hallucination_detected\": false\n}\n```"
+  },
+  "AN201612010144646724_69_1": {
+    "coverage_score": 90,
+    "accuracy_score": 85,
+    "topology_score": 95,
+    "overall_score": 90.05000000000001,
+    "reasoning_summary": "总体上，VLM生成的摘要涵盖了大部分的实体和关系，并且在层级结构和分支组织方面表现良好。虽然存在一些小的遗漏和细微的准确性问题，但整体质量较高。",
+    "hallucination_detected": false,
+    "raw_judge_response": "```json\n{\n  \"coverage_score\": 90,\n  \"accuracy_score\": 85,\n  \"topology_score\": 95,\n  \"reasoning_summary\": \"总体上，VLM生成的摘要涵盖了大部分的实体和关系，并且在层级结构和分支组织方面表现良好。虽然存在一些小的遗漏和细微的准确性问题，但整体质量较高。\",\n  \"hallucination_detected\": false\n}\n```"
+  }
+}

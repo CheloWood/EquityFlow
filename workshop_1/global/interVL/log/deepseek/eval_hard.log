@@ -1,0 +1,290 @@
+nohup: ignoring input
+正在初始化 DeepSeek API 客户端...
+DeepSeek 客户端初始化完成！使用模型: deepseek-chat
+正在评估: AN201704260533856140_91_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201901131284463222_78_1_reproduced2
+    [debug] finish_reason=stop, content_len=220
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201702210355872433_74_1
+    [debug] finish_reason=stop, content_len=242
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201612260219288060_101_1
+    [debug] finish_reason=stop, content_len=190
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201903191307421891_92_1
+    [debug] finish_reason=stop, content_len=259
+  分数: coverage=30, accuracy=0, topology=20, overall=16.70
+正在评估: AN201803191106486042_88_1_reproduced2
+    [debug] finish_reason=stop, content_len=259
+  分数: coverage=60, accuracy=40, topology=50, overall=50.00
+正在评估: AN201702270368243790_60_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202411091640803605_78_1
+    [debug] finish_reason=stop, content_len=204
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201512220012283123_60_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201801021072728925_135_1_reproduced2
+    [debug] finish_reason=stop, content_len=289
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202501251642553576_117_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201701040238150399_55_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201703210425317796_126_2_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201709170894997460_65_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201206100005282541_52_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202501251642553576_181_1_reproduced2
+    [debug] finish_reason=stop, content_len=195
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202403041625379637_140_1_reproduced2
+    [debug] finish_reason=stop, content_len=391
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202405161633545574_131_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201703210425317796_141_2_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202411091640803605_78_1_reproduced2
+    [debug] finish_reason=stop, content_len=187
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN202501251642553576_117_1
+    [debug] finish_reason=stop, content_len=310
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201603070013799031_105_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202411091640803605_78_1_reproduced1
+    [debug] finish_reason=stop, content_len=206
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202501251642553576_189_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201704240528362644_87_2
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_140_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201705030551860447_137_1
+    [debug] finish_reason=stop, content_len=295
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201512220012283123_60_1_reproduced2
+    [debug] finish_reason=stop, content_len=246
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN202403041625379637_138_1
+    [debug] finish_reason=stop, content_len=278
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201511300011613392_63_1_reproduced2
+    [debug] finish_reason=stop, content_len=231
+  分数: coverage=40, accuracy=60, topology=40, overall=46.60
+正在评估: AN201803191106486042_88_1_reproduced1
+    [debug] finish_reason=stop, content_len=344
+  分数: coverage=40, accuracy=60, topology=50, overall=50.00
+正在评估: AN201505010009458158_72_1_reproduced2
+    [debug] finish_reason=stop, content_len=272
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201703210425317796_141_2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201703060388426619_64_2
+    [debug] finish_reason=stop, content_len=254
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201206100005282541_52_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201712041062287432_118_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201801221080679062_78_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201708220820696305_84_2
+    [debug] finish_reason=stop, content_len=215
+  分数: coverage=90, accuracy=80, topology=100, overall=90.10
+正在评估: AN201603070013799031_105_1_reproduced2
+    [debug] finish_reason=stop, content_len=270
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201711010997649466_98_2_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201707240741082869_81_2
+    [debug] finish_reason=stop, content_len=208
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201709260913011650_65_2
+    [debug] finish_reason=stop, content_len=190
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201703210425317796_126_2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201801221080679062_78_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_183_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202411091640803605_90_1_reproduced2
+    [debug] finish_reason=stop, content_len=315
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201703060388426619_64_2_reproduced1
+    [debug] finish_reason=stop, content_len=234
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201511300011613392_63_1
+    [debug] finish_reason=stop, content_len=265
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201206100005282541_52_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_158_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201712041062287432_118_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201511300011613392_63_1_reproduced1
+    [debug] finish_reason=stop, content_len=266
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201710080939832634_72_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201801291083703484_107_2
+    [debug] finish_reason=stop, content_len=351
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201901131284463222_78_1
+    [debug] finish_reason=stop, content_len=261
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201702210355872433_74_1_reproduced1
+    [debug] finish_reason=stop, content_len=291
+  分数: coverage=30, accuracy=20, topology=20, overall=23.30
+正在评估: AN201702210355872433_74_1_reproduced2
+    [debug] finish_reason=stop, content_len=210
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN202204221560874899_112_1_reproduced1
+    [debug] finish_reason=stop, content_len=232
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201503110008719933_98_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_183_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201505010009458158_72_1_reproduced1
+    [debug] finish_reason=stop, content_len=309
+  分数: coverage=40, accuracy=30, topology=20, overall=29.90
+正在评估: AN201805091140663472_179_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201603070013799031_105_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201710290990138940_78_1
+    [debug] finish_reason=stop, content_len=250
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201704260533856140_91_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201703210425317796_141_2_reproduced2
+    [debug] finish_reason=stop, content_len=222
+  JSON 解析错误: Extra data: line 2 column 1 (char 24)
+正在评估: AN201801221080679062_78_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_158_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201711010997649466_74_2_reproduced1
+    [debug] finish_reason=stop, content_len=235
+  分数: coverage=40, accuracy=0, topology=30, overall=23.40
+正在评估: AN202411091640803605_90_1
+    [debug] finish_reason=stop, content_len=260
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201407220006404728_112_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201707060699886855_88_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202204221560874899_112_1_reproduced2
+    [debug] finish_reason=stop, content_len=194
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201401140004972229_71_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202501251642553576_189_1
+    [debug] finish_reason=stop, content_len=280
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201703060388426619_64_2_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201703210425317796_126_2_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201612260219288060_101_1_reproduced1
+    [debug] finish_reason=stop, content_len=256
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201703220428974523_77_2
+    [debug] finish_reason=stop, content_len=203
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201610270031678793_96_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201707060699886855_88_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201505010009458158_72_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201512220012283123_60_1
+    [debug] finish_reason=stop, content_len=213
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201711010997649466_98_2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201612260219288060_101_1_reproduced2
+    [debug] finish_reason=stop, content_len=213
+  分数: coverage=30, accuracy=0, topology=20, overall=16.70
+正在评估: AN202204221560874899_112_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201708300839969018_76_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202405161633545574_131_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202501251642553576_181_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201503110008719933_98_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201903191307421891_92_1_reproduced1
+    [debug] finish_reason=stop, content_len=327
+  分数: coverage=30, accuracy=0, topology=0, overall=9.90
+正在评估: AN201903191307421891_92_1_reproduced2
+    [debug] finish_reason=stop, content_len=267
+  分数: coverage=40, accuracy=0, topology=20, overall=20.00
+正在评估: AN202501251642553576_181_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202411091640803605_90_1_reproduced1
+    [debug] finish_reason=stop, content_len=264
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201702270368243790_60_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201803191106486042_88_1
+    [debug] finish_reason=stop, content_len=334
+  分数: coverage=40, accuracy=30, topology=40, overall=36.70
+正在评估: AN201704260533856140_91_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_158_1_reproduced2
+  警告: 摘要为空或过短，跳过
+正在评估: AN201711010997649466_74_2
+    [debug] finish_reason=stop, content_len=210
+  分数: coverage=40, accuracy=0, topology=30, overall=23.40
+正在评估: AN202501251642553576_302_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201801021072728925_135_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201804021115662187_127_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201702270368243790_60_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202307141592294353_77_1
+    [debug] finish_reason=stop, content_len=230
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201711010997649466_74_2_reproduced2
+    [debug] finish_reason=stop, content_len=321
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201610270031678793_96_1_reproduced1
+    [debug] finish_reason=stop, content_len=197
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201707300758248985_86_2
+    [debug] finish_reason=stop, content_len=318
+  分数: coverage=30, accuracy=40, topology=20, overall=29.90
+正在评估: AN202405161633545574_131_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201801021072728925_135_1
+    [debug] finish_reason=stop, content_len=264
+  分数: coverage=0, accuracy=0, topology=0, overall=0.00
+正在评估: AN201610270031678793_96_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_260_1
+  警告: 摘要为空或过短，跳过
+正在评估: AN201712041062287432_118_1_reproduced1
+  警告: 摘要为空或过短，跳过
+正在评估: AN202403041625379637_183_1_reproduced2
+  警告: 摘要为空或过短，跳过
+
+===== 评估统计（100分制） =====
+有效样本数: 52
+平均覆盖率得分: 16.35
+平均准确率得分: 6.92
+平均拓扑逻辑得分: 8.85
+平均综合总分 (Coverage×0.33 + Accuracy×0.33 + Topology×0.34): 10.69
+结果已保存至: /data/wufanghao/AAAI_2025/benchmark/workshop_1/global/interVL/result/deepseek/judge_hard.json

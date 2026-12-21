@@ -1,0 +1,67 @@
+{
+  "AN201505050009483966_64_2": [
+    {
+      "name": "Life science Intellgence Co, Ltd.",
+      "bbox": [
+        389.0,
+        723.0,
+        918.0,
+        750.0
+      ]
+    },
+    {
+      "name": "Fank Kung, Edgar Engleman, Albert Cha",
+      "bbox": [
+        355.0,
+        47.0,
+        945.0,
+        76.0
+      ]
+    },
+    {
+      "name": "有限合伙人",
+      "bbox": [
+        49.0,
+        244.0,
+        213.0,
+        272.0
+      ]
+    },
+    {
+      "name": "有限合伙人",
+      "bbox": [
+        1099.0,
+        233.0,
+        1267.0,
+        268.0
+      ]
+    },
+    {
+      "name": "Vivo Ventures Fund VI, L. P.",
+      "bbox": [
+        75.0,
+        486.0,
+        494.0,
+        508.0
+      ]
+    },
+    {
+      "name": "Vivo Ventures Vl,AffiliatesFund, L. P.",
+      "bbox": [
+        803.0,
+        457.0,
+        1259.0,
+        526.0
+      ]
+    },
+    {
+      "name": "Vivo Ventures VI.LLC(普通合伙人)",
+      "bbox": [
+        500.0,
+        223.0,
+        833.0,
+        287.0
+      ]
+    }
+  ]
+}
